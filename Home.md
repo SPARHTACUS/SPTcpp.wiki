@@ -14,7 +14,9 @@ Este wiki serve como manual do usuário, onde será apresentado como utilizar mo
 ## Visão Geral do Modelo
 O modelo SPARHTACUS II é composto por dois módulos, ou submodelos, nomeados como 1A e 1B. O módulo 1A, implementado em C++ e compilado em Windows e Linux, pode ser instanciado (ou executado) para se resolver cada uma das etapas da cadeia de planejamento do ONS, desde o médio ao curtíssimo prazo. O módulo 1A também permite uma ampla flexibilização nos horizontes das etapas de planejamento. Isto é, desde que sejam utilizados o algoritmo de solução e os dados apropriados para o problema, uma etapa de planejamento pode ser definida com os mais diversos horizontes de planejamento e períodos de tomada de decisão, podendo inclusive abranger todas as etapas de planejamento do setor em um único estudo. Isso torna possível que, por exemplo, um estudo de médio prazo seja configurado com decisões se-manais, diárias e/ou horárias e inclusão de toda a complexidade de restrições usualmente em-pregada no curto e curtíssimo prazo. 
 
+O módulo 1B foi desenvolvido para a exploração de técnicas avançadas de programação matemática com foco na resolução de problemas com as características da etapa de curtíssimo prazo e inclusão do unit commitment hidráulico (o qual não é contemplado pelo modelo DESSEM). Nesse contexto, o módulo 1B foi implementado em Python devido à maior facilidade e dinamismo em prototipação computacional.
 
+Na figura abaixo é ilustrado uma cadeia de etapas do módulo 1A denominadas PD, CP e MP, com as respectivas modelagens, além do acoplamento com o módulo 1B.
 <img src="https://user-images.githubusercontent.com/72265173/167473782-f9721010-459b-4225-a4b0-1c32ea3608f5.png" width="577" height="376">
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
