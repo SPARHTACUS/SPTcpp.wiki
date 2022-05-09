@@ -17,6 +17,7 @@ O modelo SPARHTACUS II é composto por dois módulos, ou submodelos, nomeados co
 O módulo 1B foi desenvolvido para a exploração de técnicas avançadas de programação matemática com foco na resolução de problemas com as características da etapa de curtíssimo prazo e inclusão do unit commitment hidráulico (o qual não é contemplado pelo modelo DESSEM). Nesse contexto, o módulo 1B foi implementado em Python devido à maior facilidade e dinamismo em prototipação computacional.
 
 Na figura abaixo é ilustrado uma cadeia de etapas do módulo 1A denominadas PD, CP e MP, com as respectivas modelagens, além do acoplamento com o módulo 1B.
+
 <img src="https://user-images.githubusercontent.com/72265173/167473782-f9721010-459b-4225-a4b0-1c32ea3608f5.png" width="577" height="376">
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
