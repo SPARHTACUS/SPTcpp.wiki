@@ -8,7 +8,7 @@ Os requisitos para execução do modelo SPARHTACUS (SPT) são:
   * Decks oficiais do CEPEL (NEWAVE, DECOMP e DESSEM);
 
 
-O SPT usa como referência os DECKs dos modelos oficiais disponibilizados pela CCEE. 
+O SPT usa como referência os DECKs dos modelos oficiais disponibilizados pela [CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792). 
 
 No entanto, o modelo utiliza um conjunto de dados de entrada em **formato próprio**, sendo necessária a conversão dos DECKs oficiais.
 
@@ -18,7 +18,7 @@ O fluxograma de execução do modelo é mostrado a seguir:
 
 De forma geral, o fluxograma funciona da seguinte maneira: 
 
-Se não possuir os dados de entrada no formato do SPT, é necessário realizar a **conversão** do deck do CEPEL.
+Se não possuir os dados de entrada no formato do SPT, é necessário realizar a **conversão** do deck da CCEE.
 
 No momento da conversão dos dados, é possível alterar e adicionar dados extras a partir de um diretório de pré-configuração. Através dele é possível sobrescrever arquivos e até mesmo inserir o parque hidrelétrico de etapas de menor horizonte de planejamento. Na **pré-configuração**, o usuário pode alterar a decomposição do problema, alterar o número de estágios, data inicial, entre outros atributos. No entando, estes dados também podem ser alterados nos arquivos gerados após a conversão do deck oficial. 
 
