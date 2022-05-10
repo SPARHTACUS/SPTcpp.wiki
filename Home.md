@@ -22,52 +22,27 @@ Na figura abaixo é ilustrado uma cadeia de etapas do módulo SPTcpp denominadas
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Objetivos
+## Características e Inovações do Modelo
 
-O modelo SPARHTACUS busca representar de forma mais realista o sistema energético e elétrico, assim como suas dinâmicas. 
+O modelo SPARHTACUS II (SPT) busca representar de forma mais realista as etapas de planejamento eletroenergético, assim como suas dinâmicas. Apesar de já existirem modelos comerciais e acadêmicos com este fim, muitos dos desenvolvimentos e abordagens utilizadas no modelo são originais e inovadoras. 
 
-O modelo utiliza métodos de eficiência computacional como a paralelização assíncrona, técnicas de redução de cenários baseada na distância aninhada e outras abordagens para reduzir o número de variáveis de estado. Todo ganho em eficiência computacional é revertido na melhora da modelagem dos componentes do problema. Estratégias alternativas de solução também são consideradas.
+Além disso, todo ganho em eficiência computacional é revertido na melhora da modelagem dos componentes do problema. Assim, o modelo emprega métodos de eficiência computacional como a paralelização assíncrona e técnicas de redução de cenários baseada na distância aninhada.
 
-Um grande ganho do modelo é na representação das hidrelétricas, que são individualizadas já na etapa de médio prazo.
+A seguir são citadas algumas inovações do modelo:
 
-Todos os arquivos do modelo SPT tem a extensão .csv e podem ser **facilmente acessados e alterados**.
-
-Com base nos modelos oficiais, são mostradas as contribuições de cada submodelo do SPT:
-
-**Médio Prazo**
-  * Representar a operação usinas hidrelétricas de forma individualizada, assim como sua afluência, função de produção hidrelétrica como linear por partes ou produtibilidade constante.
-
-  * Propostas para evitar afluências negativas.
-
-
-**Curto Prazo**
-  * Melhorar a discretização do modelo na primeira semana, tornando-a horária. Além disso, utilizar patamares de carga sequencias e detalhar as restrições hidráulicas e termelétricas.
-  * Incluir a incerteza das afluências à partir da segunda semana. O modelo não possui etapa mensal.
-
-
-**Programação Diária**
-
-**Programação Diária - não linear**
-  * Analisar o impacto das não linearidades no problema diário, como a modelagem da rede AC //x// DC e a função de produção não linear //x// linear por partes. 
-
-
-
-
+* Todos os arquivos do modelo SPT tem a extensão .csv e podem ser **facilmente acessados e alterados**;
+* Estrutura de dados simplificada e padronizada;
+* O modelo é muito flexível na entrada de períodos, que também é feito de forma padronizada;
+* Transparência e auditabilidade dos dados: O usuário tem acesso à todos os dados que estão sendo inseridos diretamente na formulação do problema. Além disso, é possível imprimir todas as equações utilizadas pelo modelo;
+* Flexibilidade na hora de montar o problema. O usuário pode definir a decomposição do problema alterando os períodos de otimização, de tomada de decisão e do processo estocástico;
+* Múltiplo instanciamento da etapas de planejamento;
+* Diferentes estratégias para acoplar as etapas de planejamento, estaticamente e dinamicamente;
+* Limite de tempo na etapa recursiva da PDDE;
+* _Unit Commitment_ hidráulico e diferentes estratégias de decomposição no curtíssimo prazo;
+* Confiabilidade: Na ocorrência de uma falha na hora da execução do modeo, uma pilha de exceções indicará todos os métodos e funções que foram chamadas durante o evento;
+* Pode ser executado em Windows e Linux. Em relação aos _solvers_, podem ser utilizados o CLP (utilizado nos modelos oficiais) e o Gurobi;
+* Representação individualizada das hidrelétricas já na etapa de médio prazo. Afluência por reservatório equivalente ou por usina e função de produção hidrelétrica modelada por funções lineares por partes ou produtibilidade constante;
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-
-## Pilares de Desenvolvimento 
-
-**Transparência** - O usuário tem acesso à todos os dados que estão sendo inseridos na formulação do problema. Além disso, é possível imprimir todas as equações utilizadas pelo modelo.
-
-
-**Confiabilidade** - O modelo foi desenvolvido de maneira a minimizar paradas sem explicações. Na ocorrência de uma falha, uma pilha de exceções indicará todos os métodos e funções que foram chamadas durante o evento. 
-
-
-**Escalabilidade Metodológica** - A ideia é que o SPARHTACUS possa utilizar diferentes //solvers// para resolução do problema. Atualmente, pode ser utilizado o //solver// gratuito CLP, que é o utilizado nos modelos oficiais, e o Gurobi. (Simplex na programação diária - futuramente)
-
-
-**Eficiência** - O modelo utiliza o processamento paralelo, que é basicamente a utilização de várias unidades de processamento (CPUs) para realizar trabalhos computacionais. Além disso, pode ser executado tanto em Windows quanto em Linux, dando liberdade de escolha ao usuário
-
 
 
 
