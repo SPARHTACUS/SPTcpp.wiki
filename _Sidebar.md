@@ -4,8 +4,7 @@
 
   * [Visão Geral do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki#vis%C3%A3o-geral-do-modelo)
 
-  * [Objetivos](https://github.com/SPARHTACUS/SPTcpp/wiki#objetivos)
+  * [Características e Inovações do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki#caracter%C3%ADsticas-e-inova%C3%A7%C3%B5es-do-modelo)
 
-  * [Pilares de Desenvolvimento](https://github.com/SPARHTACUS/SPTcpp/wiki#pilares-de-desenvolvimento)
 
 * [Requisitos e Execução Básica do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Requisitos-e-Execu%C3%A7%C3%A3o-B%C3%A1sica-do-Modelo#requisitos-e-execu%C3%A7%C3%A3o-b%C3%A1sica-do-modelo)
