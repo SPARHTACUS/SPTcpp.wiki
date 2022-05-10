@@ -1,3 +1,3 @@
-#Execução de um caso
+# Execução de um caso
 
-##Gerando Processo Estocástico Novo
+## Gerando Novo Processo Estocástico MP
