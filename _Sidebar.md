@@ -23,3 +23,5 @@
 
   * [Tipos de Atributos](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#tipos-de-atributo)
 
+* [Conversão dos Decks Oficiais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais)
+
