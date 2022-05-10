@@ -17,4 +17,9 @@
 
 
 
-* [Tipos de Arquivos e Dados](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados)
+* [Tipos de Arquivos e Dados](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#tipos-de-arquivos-e-dados)
+
+  * [Operacional e Premissa](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#operacional-e-premissa)
+
+  * [Tipos de Atributos](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#tipos-de-atributo)
+
