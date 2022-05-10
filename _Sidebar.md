@@ -11,4 +11,10 @@
 
 * [Escopos Temporais](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#escopos-temporais-do-modelo-sparhtacus)
 
+  * [Periodo](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#per%C3%ADodo)
+
+  * [Escopos Temporais](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#escopos-temporais)
+
+
+
 * [Tipos de Arquivos e Dados](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados)
