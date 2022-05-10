@@ -25,3 +25,6 @@
 
 * [Conversão dos Decks Oficiais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais)
 
+* [Execução de Casos](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#execu%C3%A7%C3%A3o-de-um-caso)
+
+
