@@ -8,3 +8,5 @@
 
 
 * [Requisitos e Execução Básica do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Requisitos-e-Execu%C3%A7%C3%A3o-B%C3%A1sica-do-Modelo#requisitos-e-execu%C3%A7%C3%A3o-b%C3%A1sica-do-modelo)
+
+* [Escopos Temporais](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#escopos-temporais-do-modelo-sparhtacus)
