@@ -2,9 +2,11 @@
 
 Caso o usuário utilize os DECKs oficiais, é necessário se realizar a conversão dos dados para que possam ser executados pelo modelo SPARHTACUS II. Os DECKs do NEWAVE, DECOMP e DESSEM podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos.
 
+Os procedimentos realizados a seguir foram todos feitos no Windows, mas a mesma lógica se aplica ao se trabalhar no Linux.
+
+
 É indicado ao usuário adicionar um diretório contendo o executável do SPARHTACUS II como um _path_ nas variáveis de ambiente, para facilitar na hora de chamar o executável.
 
-Os procedimentos realizados a seguir foram todos feitos no Windows, mas a mesma lógica se aplica ao se trabalhar no Linux.
 
 ## Médio Prazo
 Para realizar a conversão do DECK do Newave, os seguintes passos devem ser seguidos:
