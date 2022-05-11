@@ -4,8 +4,9 @@ Caso o usuário utilize os DECKs oficiais, é necessário se realizar a convers�
 
 Os procedimentos realizados a seguir foram todos feitos no Windows, mas a mesma lógica se aplica ao se trabalhar no Linux.
 
+O método para se realizar a conversão dos dados de qualquer etapa de planejamento é análogo. Na conversão dos dados de médio prazo serão mostradas algumas questões em detalhe, que são similares na conversão de dados de qualquer etapa.
 
-É indicado ao usuário adicionar um diretório contendo o executável do SPARHTACUS II como um _path_ nas variáveis de ambiente, para facilitar na hora de chamar o executável.
+É indicado ao usuário adicionar um diretório contendo o executável do SPARHTACUS II como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 
 ## Médio Prazo
