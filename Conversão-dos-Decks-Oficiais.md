@@ -27,7 +27,7 @@ Se o método para execução do .bat foi o duplo clique, a janela de conversão 
 
 ![prompt_conversao](https://user-images.githubusercontent.com/72265173/167722781-ef89c13a-5cf6-41ae-85fe-cc5ec3bc8563.PNG)
 
-Na etapa de MP o modelo SPARHTACUS II gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo.
+Na etapa de MP o modelo SPARHTACUS II gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo. Caso o usuário não tenha interesse em gerar uma nova árvore de cenários, a janela de execução pode ser fechada no instante que aparecer a mensagem de instanciamento de novo processo estocástico.
 
 Os dados de entrada do médio prazo no formato SPT são adicionados no mesmo diretório raíz em uma pasta chamada “DadosEntradaMP”. A imagem abaixo ilustra como fica o diretório ao final destes 4 passos.
 
@@ -37,6 +37,8 @@ Os dados de entrada do médio prazo no formato SPT são adicionados no mesmo dir
 Como é visto na imagem acima, o arquivo SPTMP_STATUS.txt é criado. Ele pode apresentar três tipos de mensagem, informando o status da execução do modelo, neste caso, a conversão de dados. Caso o modelo finalizar com exceção, ele apresentará uma pilha de exceções permitindo uma maior clareza do motivo do erro.
 
 ![status](https://user-images.githubusercontent.com/72265173/167721414-6f57dc5b-4944-44ab-aa96-803e59382f00.png)
+
+Dentro do diretório "DadosEntrada" estão dispostos todos os arquivos do tipo Operacional, que entram diretamente na formulação do modelo, além de dois diretórios, um contendo o processo estocástico (se foi gerado) e o outro com os arquivos do tipo Premissa utilizados para gerar os arquivos operacionais e o próprio processo estocástico.
 
 ## Curto Prazo
 A conversão de dados do DECOMP possui um procedimento similar à conversão do NEWAVE, porém alguns pontos devem ser ressaltados. Assim, de maneira geral o procedimento a ser realizado é o seguinte: 
@@ -50,6 +52,18 @@ No caso do curto prazo, a pasta ao final da conversão fica como mostrado abaixo
 
 
 ### Dados Adicionais
+No âmbito do curto prazo o modelo pode receber dados adicionais que não constam no deck de entrada disponibilizado pelo CEPEL, como a função de produção das hidrelétricas (FPHs) modeladas por funções lineares por partes e o histórico de vazões passadas.
+
+Em relação à FPH, o modelo pode converter o deck do DECOMP e calcular as FPHs com produtibilidade constante ou então considerar as mesmas funções lineares por partes geradas pelo modelo oficial. Esta informação por sua vez está presente apenas no deck de saída, sendo necessário rodar o modelo oficial para ser obtida. 
+
+Em relação às afluências, em uma conversão “simples” no diretório DadosSaida é gerado um arquivo contendo as afluências de cada usina hidrelétrica, conforme presente no deck original. Dados adicionais de vazão podem ser lidos pelo modelo ao se realizar a conversão de um deck. Dessa forma, serão impressos um arquivo com a tendência hidrológica e previsão de vazão e outro com o registro do histórico de vazões passadas. Esse procedimento é **primordial** para estudos com acoplamento entre o CP e MP, através da pré-configuração. No modelo SPTcpp, o Médio Prazo pode utilizar o parque hidrelétrico do Curto Prazo (ou da Programação Diária), mas para isso precisa do histórico de afluência de todas as usinas, para que o processo estocástico seja gerado.
+
+Os arquivos utilizados para fazer os procedimentos descritos são:
+* avl_cortespha_dec.rvX - considerar FPH do DECOMP
+* vazoes.dat e prevs.RVx - gerar arquivos com a tendência hidrológica e histórico de afluências
+
+Para entrar com estes dados adicionais, é necessário ter o respectivo arquivo em um diretório chamado DadosAdicionais, dentro do diretório raíz (DadosEntradaDECOMP).
+
 
 # Pré-configuração
 ## Defluência Viajante
