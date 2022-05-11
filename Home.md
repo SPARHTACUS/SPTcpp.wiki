@@ -19,7 +19,7 @@ Este wiki serve como manual do usuário, onde será apresentado como utilizar mo
 
 ## Características e Inovações do SPTcpp
 
-O SPTcpp busca representar de forma mais precisa e realista as etapas de planejamento eletroenergético, assim como suas dinâmicas. Apesar de já existirem modelos comerciais e acadêmicos com este fim, muitos dos desenvolvimentos e abordagens utilizadas no modelo são originais e inovadoras. 
+O SPTcpp permite representar de forma mais precisa e realista as etapas de planejamento eletroenergético, assim como suas dinâmicas. Apesar de já existirem modelos comerciais e acadêmicos com este fim, muitos dos desenvolvimentos e abordagens utilizadas no modelo são originais e inovadoras. 
 
 A seguir são citadas algumas inovações do modelo:
 
