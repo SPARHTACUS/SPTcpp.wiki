@@ -49,9 +49,6 @@ No caso do curto prazo, a pasta ao final da conversão fica como mostrado abaixo
 ![pasta_cp](https://user-images.githubusercontent.com/72265173/167724939-04c58198-af6d-4510-a652-ef8c3ee887d9.PNG)
 
 
-
-
-
 ### Dados Adicionais
 
 # Pré-configuração
