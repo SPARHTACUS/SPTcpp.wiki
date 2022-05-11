@@ -1,9 +1,9 @@
 # Tipos de Arquivos e Dados
-Os arquivos de entrada e saída são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o _Microsoft Excel. Nestes arquivos, **O separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. Vale salientar que isso não ocorre com os modelos oficiais (NEWAVE, DESSEM e DECOMP), sendo que na maioria dos casos cada modelo possui uma série de padrões específicos e, muitas vezes, os arquivos de entrada estão em formato binário.
+Os arquivos de entrada e saída são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o Microsoft Excel. Vale salientar que isso não ocorre com os modelos oficiais (NEWAVE, DESSEM e DECOMP), sendo que na maioria dos casos cada modelo possui uma série de padrões específicos e, muitas vezes, os arquivos de entrada estão em formato binário. 
 
-Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
+Nos arquivos do SPT, **o separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
 
-Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020, mas ao se fazer alguma alteração do arquivo no Excel, ele muda a data automaticamente para jan/20, formato não suportado pelo modelo. **Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo** com os dados neste formato.
+Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020, mas ao se abrir o arquivo no Excel, ele muda a data automaticamente para jan/20, formato não suportado pelo modelo. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
 
 ## Operacional e Premissa
 
@@ -24,6 +24,7 @@ Os dados do modelo podem ser de dois tipo: Operacional e Premissa.
  O arquivo (premissa) contendo o valor da demanda média em cada submercado e o arquivo (premissa) que contém o valor percentual de quanto essa demanda média varia em cada patamar de carga formam o arquivo (operacional) de demanda média por submercado e por patamar.
 
 
+
 <img src="https://user-images.githubusercontent.com/72265173/167696918-c7c242aa-93cf-48a7-b28f-d6ffad2b802b.png">
 
 
@@ -39,11 +40,11 @@ De maneira geral, foram definidas três estruturas arquivos, aos quais diferem n
 
 **Atributo Comum**
 
-Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1 para cada instância. Caso o arquivo possua apenas uma instância, os atributos estarão dispostos na vertical (1). Caso o arquivo possua mais de uma instância, os atributos estarão na horizontal (2).
+Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1 para cada instância. Caso o arquivo possua apenas uma instância, os atributos estarão dispostos na vertical (Exemplo 1). Caso o arquivo possua mais de uma instância, os atributos estarão na horizontal (Exemplo 2).
 
 **Exemplo 1)**: O arquivo DADOS_AttComumOperacional. Neste caso, a instância é "dados". A imagem é de um estudo de médio prazo.
 
-![attcomumdados](https://user-images.githubusercontent.com/72265173/167697807-08ef347c-f7da-4952-8456-cb72a65b0c43.PNG)
+![dados_attcomum](https://user-images.githubusercontent.com/72265173/167902606-aad16dcd-681d-47b4-89fa-76d15b0a1296.PNG)
 
 
 **Exemplo 2)**: O arquivo HIDRELETRICA_AttComumOperacional. Existem 163 instâncias no arquivo, que imprime diversos atributos das usinas hidrelétricas consideradas pelo modelo no MP. Em diferentes estudos como de MP e PD, as usinas hidrelétricas consideradas são diferentes, então estes atributos em seus respectivos arquivos e diretórios serão diferentes.
