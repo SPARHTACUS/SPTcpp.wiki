@@ -1,6 +1,6 @@
 # Sobre o SPARHTACUS
 
-O modelo computacional SPARHTACUS II (**S**tochastic **P**rogramming **A**lgorithm fo**R** **H**ydro**T**ermal **A**llocation via **CU**ts and **S**ampling) foi concebido no âmbito do projeto de P&D ANEEL PD-07427-0318/2018. Foi desenvolvido pela Norus Energy e pelo LABPLAN/UFSC e financiado pela Norte Energia S.A. 
+O modelo computacional SPARHTACUS II (**S**tochastic **P**rogramming **A**lgorithm fo**R** **H**ydro**T**ermal **A**llocation via **CU**ts and **S**ampling) foi concebido no âmbito do projeto de P&D ANEEL PD-07427-0318/2018. Foi desenvolvido pela Norus e pelo LABPLAN/UFSC e financiado pela Norte Energia S.A. 
 
 O SPARHTACUS II é um software compreendido como um sistema computacional que incorpora técnicas de programação matemática – algumas existentes e outras desenvolvidas no projeto – para a solução do problema do planejamento eletroenergético brasileiro. O SPARHTACUS II é um modelo de alto desempenho e grande porte de programação estocástica multiestágio linear inteira-mista, em que decisões eletro-energéticas são tomadas ao se tratar todas as etapas de planejamento, incluindo a programação diária de maneira integrada. Busca-se um maior alinhamento entre a representação computacional das etapas do SIN com a operação real do setor elétrico. Com a maior precisão na representação das etapas de planejamento, os resultados computacionais obtidos tendem a melhor sinalizar aos agentes e ao operador do sistema a realidade operativa a ser defrontada pelo setor.
 
