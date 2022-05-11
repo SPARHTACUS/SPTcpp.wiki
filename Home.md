@@ -30,7 +30,7 @@ Além disso, todo ganho em eficiência computacional é revertido na melhora da 
 
 A seguir são citadas algumas inovações do modelo:
 
-* Todos os arquivos do modelo SPT tem a extensão .csv e podem ser **facilmente acessados e alterados**;
+* Todos os arquivos do modelo SPT tem a extensão .csv e podem ser facilmente acessados e alterados;
 * Estrutura de dados simplificada e padronizada;
 * O modelo é muito flexível na entrada de períodos, que também é feito de forma padronizada;
 * Transparência e auditabilidade dos dados: O usuário tem acesso à todos os dados que estão sendo inseridos diretamente na formulação do problema. Além disso, é possível imprimir todas as equações utilizadas pelo modelo;
