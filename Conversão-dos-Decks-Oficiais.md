@@ -12,10 +12,10 @@ O método para se realizar a conversão dos dados de qualquer etapa de planejame
 ## Médio Prazo
 Para realizar a conversão do DECK do Newave, os seguintes passos devem ser seguidos:
 
-1. Criar um diretório que contenha um diretório com os arquivos do DECK do NEWAVE e um script .bat que serve para chamar o modelo.
-2. Renomear o diretório contendo o DECK para “DadosEntradaNEWAVE” (não é case sensitive).
+1. Criar um diretório que contenha um diretório com os arquivos do DECK do NEWAVE e um script .bat que serve para chamar o modelo. Se preferir, o usuário pode chamar o modelo diretamente do _prompt_ de comando;
+2. Renomear o diretório contendo o DECK para “DadosEntradaNEWAVE” (não é case sensitive);
 3. Dentro do script, chamar o executável e o argumentos -nick **NOME** -deck NW -stop 1. Caso se opte por executar o deck em seguida, alterar para -stop 0.
-4. Por fim, dar dois cliques no arquivo de script para executá-lo.
+4. Por fim, dar dois cliques no arquivo de script para executá-lo. 
 
 O **NOME** é o nome a ser adicionado à "DadosEntrada" para compor o diretório de referência. Por exemplo, ao se repassar “-nick MP” o modelo estará referenciado ao diretório de entrada “DadosEntradaMP”. Caso nenhum argumento seja repassado, o diretório de estrada a ser referenciado é “DadosEntrada”. Além de mudar a referência dos dados de entrada, uso de “-nick NOME” também implica que o diretório “DadosSaidaNOME” seja criado com os arquivos de saída do modelo. Caso o argumento não seja utilizado, o diretório padrão a ser criado para os dados de saída é “Dados-Saida”.
  
@@ -23,18 +23,18 @@ A imagem abaixo mostra no detalhe o script .bat:
 
 ![script](https://user-images.githubusercontent.com/72265173/167718905-65457948-0bc0-41ec-85a2-34154acf58b5.PNG)
 
-Ao se executar o modelo, no _prompt_ de comando é mostrado o andamento da conversão.
+Se o método para execução do .bat foi o duplo clique, a janela de conversão fechará automaticamente ao se encerrar a execução do modelo e o status final da conversão pode ser visto no status.txt. Se for chamado via _prompt, a janela de execução permanece aberta. De qualquer forma, ao se executar o modelo é mostrado o andamento da conversão, ao qual vai sendo atualizado atualizado. 
 
 ![prompt_conversao](https://user-images.githubusercontent.com/72265173/167722781-ef89c13a-5cf6-41ae-85fe-cc5ec3bc8563.PNG)
 
-Na etapa de MP o modelo SPARHTACUS II gera uma árvore de cenários com 20 aberturas com estágio. Entretanto um novo processo estocástico, com diferentes parametrizações, pode ser instanciado na hora de executar um estudo.
+Na etapa de MP o modelo SPARHTACUS II gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo.
 
 Os dados de entrada do médio prazo no formato SPT são adicionados no mesmo diretório raíz em uma pasta chamada “DadosEntradaMP”. A imagem abaixo ilustra como fica o diretório ao final destes 4 passos.
 
 ![dados_pos_conv](https://user-images.githubusercontent.com/72265173/167721263-4474f57e-82ef-4070-94bd-bc70dbc6c776.PNG)
 
 
-Como é visto na imagem acima, o arquivo SPTMP_STATUS.txt é criado. Ele pode apresentar três tipos de mensagem, informando o status da conversão (ou execução). Caso o modelo finalizar com exceção, ele apresentará uma pilha de exceções permitindo uma maior clareza do motivo do erro.
+Como é visto na imagem acima, o arquivo SPTMP_STATUS.txt é criado. Ele pode apresentar três tipos de mensagem, informando o status da execução do modelo, neste caso, a conversão de dados. Caso o modelo finalizar com exceção, ele apresentará uma pilha de exceções permitindo uma maior clareza do motivo do erro.
 
 ![status](https://user-images.githubusercontent.com/72265173/167721414-6f57dc5b-4944-44ab-aa96-803e59382f00.png)
 
