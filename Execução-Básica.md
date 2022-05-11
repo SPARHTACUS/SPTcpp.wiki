@@ -1,8 +1,4 @@
-# Requisitos e Execução Básica do Modelo
-
-Os requisitos para execução do modelo SPARHTACUS II podem ser encontradas no [README](https://github.com/SPARHTACUS/SPTcpp/blob/main/README.md) deste repositório.
-
-Será disponibilizado no [site do projeto](https://sparhtacus.com/) decks prontos para o usuário realizar a execução de estudos. 
+Em [sparhtacus.com/decks](https://sparhtacus.com/decks) decks prontos para o usuário realizar a execução de estudos. 
 
 O SPT usa como referência os DECKs dos modelos oficiais disponibilizados pela [CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou pelo ONS através do [portal SINTEGRE](https://sintegre.ons.org.br). No entanto, o modelo utiliza um conjunto de dados de entrada em [formato próprio](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#tipos-de-arquivos-e-dados), sendo necessária a conversão dos DECKs oficiais.
 
