@@ -24,7 +24,7 @@ O SPTcpp permite representar de forma mais precisa e realista as etapas de plane
 A seguir são citadas algumas inovações do modelo:
 
 * Estrutura de dados simplificada e padronizada para a utilização em todas as etapas do planejamento eletroenergético;
-* Todos os arquivos do modelo SPT tem a extensão .csv e podem ser **facilmente acessados e alterados**;
+* Todos os arquivos do modelo SPT possuem extensão .csv e podem ser **facilmente acessados e alterados**;
 * Transparência e auditabilidade: 
   * Toda a formulação a ser resolvida pelos resolvedores (seja de programação linear, programação linear inteira mista) pode ser impressa e conferida pelo usuário; 
   * Todo o pré-processamento (ou processamento interno) foi elaborado de maneira que se resulte em arquivos a serem lidos pelo programa cujos seus valores sejam diretamente atribuído à formulação do problema. Com isso, o valor de cada coeficiente de uma equação, por exemplo, possui uma origem direta em um arquivo de entrada;
