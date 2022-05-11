@@ -23,7 +23,7 @@ A imagem abaixo mostra no detalhe o script .bat:
 
 ![script](https://user-images.githubusercontent.com/72265173/167718905-65457948-0bc0-41ec-85a2-34154acf58b5.PNG)
 
-Se o método para execução do .bat foi o duplo clique, a janela de conversão fechará automaticamente ao se encerrar a execução do modelo e o status final da conversão pode ser visto no status.txt. Se for chamado via _prompt, a janela de execução permanece aberta. De qualquer forma, ao se executar o modelo é mostrado o andamento da conversão, ao qual vai sendo atualizado atualizado. 
+Se o método para execução do .bat foi o duplo clique, a janela de conversão fechará automaticamente ao se encerrar a execução do modelo e o status final da conversão pode ser visto no status.txt. Se for chamado via _prompt_, a janela de execução permanece aberta. De qualquer forma, ao se executar o modelo é mostrado o andamento da conversão, ao qual vai sendo atualizado atualizado. 
 
 ![prompt_conversao](https://user-images.githubusercontent.com/72265173/167722781-ef89c13a-5cf6-41ae-85fe-cc5ec3bc8563.PNG)
 
@@ -66,6 +66,8 @@ Para entrar com estes dados adicionais, é necessário ter o respectivo arquivo 
 
 
 # Pré-configuração
+Através da pré-configuração o usuário consegue definir alguns escopos do modelo antes de realizar a conversão de dados. Informações à respeito da decomposição do problema e parametrizações do processo estocástico podem ser alterados. Na verdade, qualquer atributo do arquivo 
+
 ## Defluência Viajante
 ## Pré-comando das GNL
 ## Parque Hidráulico Aprimorado
