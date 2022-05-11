@@ -27,8 +27,8 @@ A seguir são citadas algumas inovações do modelo:
 * Todos os arquivos do modelo SPT possuem extensão .csv e podem ser **facilmente acessados e alterados**;
 * Transparência e auditabilidade: 
   * Toda a formulação a ser resolvida pelos resolvedores (seja de programação linear, programação linear inteira mista) pode ser impressa e conferida pelo usuário; 
-  * Todo o pré-processamento (ou processamento interno) foi elaborado de maneira que se resulte em arquivos a serem lidos pelo programa cujos seus valores sejam diretamente atribuído à formulação do problema. Com isso, o valor de cada coeficiente de uma equação, por exemplo, possui uma origem direta em um arquivo de entrada;
-  * Todo o mecanismo de sorteio é realizado à priori (quando necessário) e seus resultados são impressos como dados de entrada dos algoritmos de solução.
+  * Todo o pré-processamento (ou processamento interno) foi elaborado de maneira a ser realizado à priori e seus resultados são impressos para serem consumidos como dados de entrada pelos algoritmos de solução. Com isso, o valor de cada coeficiente de uma equação, por exemplo, possui uma origem direta em um arquivo de entrada;
+  * Todo o mecanismo de sorteio é realizado à priori (quando necessário) e seus resultados também são impressos para serem consumidos como dados de entrada pelos algoritmos de solução.
 * Flexibilidade na hora de montar o problema. O usuário pode definir a decomposição do problema alterando os períodos de otimização, de tomada de decisão e do processo estocástico;
 * Múltiplo instanciamento da etapas de planejamento;
 * Diferentes estratégias para acoplar as etapas de planejamento, estaticamente e dinamicamente;
