@@ -1,18 +1,24 @@
 # Período
 
-A imagem a seguir é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122022-rev0.
+No modelo **SPTcpp** muitos dados de entrada são atrelados à períodos. O modelo tem um formato especial para a representação de períodos no geral, ao qual é ilustrado no exemplo a seguir. 
+
+A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122022-rev0. Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. Na primeira linha, cada período é um iterador do atributo vetorial _horizonte_estudo_, que se refere à instância 'dados'. 
 
 <img src="https://user-images.githubusercontent.com/72265173/167682841-658afec9-5e9b-4b17-8f50-00aa5351e935.PNG">
 
-Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. O período é um atributo da instância _attvetor_ enquanto o estágio é um atributo de _horizonte_estudo_.
 
-Neste contexto, observa-se que o modelo SPARHTACUS II aceita a entrada de um tipo especial de data. Essa estrutura de período temporal foi elaborada no projeto. 
+Neste contexto, observa-se que o modelo aceita a entrada de um tipo especial de data. Essa estrutura de período temporal foi elaborada no projeto. 
 
-Um **período** no escopo do modelo refere-se à um intervalo de tempo que contempla data inicial e sua duração. Os períodos podem ser valores de atributos ou iteradores de vetores e matrizes.
+Um **período** no escopo do SPTcpp refere-se à um intervalo de tempo que contempla data inicial e sua duração. Os períodos podem ser valores de atributos ou iteradores de vetores e matrizes.
 
 **Estrutura completa do período**: DD/MM/AAAA-hh:mm-**TIPO**
 
-De maneira geral, a estrutura essa estrutura é composta por: i. “DD” correspondem a 2 dígitos numéricos para o dia; ii. “MM” correspondem a 2 dígitos numéricos para o mês; iii. “AAAA” correspondem a 4 dígitos numéricos para o ano; iv. “hh” correspondem a 2 dígitos numéricos para a hora e v. “mm” correspondem a 2 dígitos numéricos para o minuto. Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em portu-guês ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. O campo “TIPO” corresponde ao tipo do período, que pode ser “semanal”, “mensal, “horario” e muitos outros, os quais definem a duração do período. Os tipos de período são valores pré-estabelecidos.
+De maneira geral, a estrutura essa estrutura é composta por: 
+1. “DD” correspondem a 2 dígitos numéricos para o dia; 
+2. “MM” correspondem a 2 dígitos numéricos para o mês; 
+3. “AAAA” correspondem a 4 dígitos numéricos para o ano; 
+4. “hh” correspondem a 2 dígitos numéricos para a hora;
+5. “mm” correspondem a 2 dígitos numéricos para o minuto. Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em português ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. O campo “TIPO” corresponde ao tipo do período, que pode ser “semanal”, “mensal, “horario” e muitos outros, os quais definem a duração do período. Os tipos de período são valores pré-estabelecidos.
 
 **Exemplos**:
 
