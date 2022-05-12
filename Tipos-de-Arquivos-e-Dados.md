@@ -1,17 +1,19 @@
 # Tipos de Arquivos e Dados
-Os arquivos de entrada e saída são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o Microsoft Excel. Vale salientar que isso não ocorre com os modelos oficiais (NEWAVE, DESSEM e DECOMP), sendo que na maioria dos casos cada modelo possui uma série de padrões específicos e, muitas vezes, os arquivos de entrada estão em formato binário. 
+Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o Microsoft Excel. Vale salientar que isso não ocorre com os modelos oficiais (NEWAVE, DESSEM e DECOMP), sendo que na maioria dos casos cada modelo possui uma série de padrões específicos e, muitas vezes, os arquivos de entrada estão em formato binário. 
 
-Nos arquivos do SPT, **o separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
+Nos arquivos do modelo, **o separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. 
+
+> Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
 
 Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020, mas ao se abrir o arquivo no Excel, ele muda a data automaticamente para jan/20, formato não suportado pelo modelo. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
 
 ## Operacional e Premissa
 
-Uma das maiores dificuldades na adoção de modelos computacionais de alta complexida-de, como o caso do SPARHTACUS II, está na validação dos cálculos realizados. Por esse moti-vo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
+Uma das maiores dificuldades na adoção de modelos computacionais de alta complexidade, como o caso do SPARHTACUS II, está na validação dos cálculos realizados. Por esse motivo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
 
 Nesse contexto, os pontos fundamentais a serem assimilados pelo usuário são: i. toda a entrada de dados na formulação do modelo é proveniente dos atributos chamados “Operacionais”; ii. a entrada de dados na formulação é íntegra, sem manipulação ou pré-processamento. 
 
-Os valores de atributos premissas são utilizados quando, na ausência de valores de um de-terminado atributo operacional, o usuário deseja que o modelo realize um pré-cálculo para a composição do valor do atributo operacional não lido. Nesse processo, o modelo realiza o pré-calculo e imprime um arquivo com os valores a comporem os atributos operacionais desejados.
+Os valores de atributos premissas são utilizados quando, na ausência de valores de um determinado atributo operacional, o usuário deseja que o modelo realize um pré-cálculo para a composição do valor do atributo operacional não lido. Nesse processo, o modelo realiza o pré-calculo e imprime um arquivo com os valores a comporem os atributos operacionais desejados.
 
 Os dados do modelo podem ser de dois tipo: Operacional e Premissa.
 
@@ -36,7 +38,7 @@ Os arquivos premissa **TERMELETRICA_AttMatrizPremissa_PorPeriodoPorIdPatamarCarg
 -------------------------------------------------------------------------------------------------------------------
 
 ## Tipos de Atributo
-De maneira geral, foram definidas três estruturas arquivos, aos quais diferem no tipo do atributo a ser informado, podendo ser: i. Atributo Comum (AttComum), para atributos escala-res; ii. Atributo Vetor (AttVetor), para atributos vetoriais e iii. Atributo Matriz (AttMatriz), para atributos matriciais. 
+De maneira geral, foram definidas três estruturas arquivos, aos quais diferem no tipo do atributo a ser informado, podendo ser: i. Atributo Comum (AttComum), para atributos escalares; ii. Atributo Vetor (AttVetor), para atributos vetoriais e iii. Atributo Matriz (AttMatriz), para atributos matriciais. 
 
 **Atributo Comum**
 
