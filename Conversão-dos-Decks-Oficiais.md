@@ -18,6 +18,8 @@ Para realizar a conversão do DECK do Newave, os seguintes passos devem ser segu
 4. Por fim, dar dois cliques no arquivo de script para executá-lo. 
 
 > O **NOME** é o nome a ser adicionado à "DadosEntrada" para compor o diretório de referência. Por exemplo, ao se repassar “-nick MP” o modelo estará referenciado ao diretório de entrada “DadosEntradaMP”. Caso nenhum argumento seja repassado, o diretório de estrada a ser referenciado é “DadosEntrada”. Além de mudar a referência dos dados de entrada, uso de “-nick NOME” também implica que o diretório “DadosSaidaNOME” seja criado com os arquivos de saída do modelo. Caso o argumento não seja utilizado, o diretório padrão a ser criado para os dados de saída é “DadosSaida”.
+
+> O argumento que acompanha -deck é
  
 A imagem abaixo mostra no detalhe o script .bat:
 
