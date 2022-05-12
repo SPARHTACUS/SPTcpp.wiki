@@ -30,6 +30,10 @@
   * [Pré-Configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o)
 
 
-* [Execução de Estudos](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#execu%C3%A7%C3%A3o-de-um-caso)
+* [Execução de Estudos](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos)
+
+* [Auditabilidade](https://github.com/SPARHTACUS/SPTcpp/wiki/Auditabilidade)
+
+* [Funcionalidades](https://github.com/SPARHTACUS/SPTcpp/wiki/Funcionalidades)
 
 
