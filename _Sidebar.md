@@ -1,10 +1,10 @@
 * [Home](https://github.com/SPARHTACUS/SPTcpp/wiki)
 
-* [Sobre o SPARHTACUS](https://github.com/SPARHTACUS/SPTcpp/wiki#sobre-o-sparhtacus)
+* [Sobre o Projeto SPARHTACUS II](https://github.com/SPARHTACUS/SPTcpp/wiki#sobre-o-sparhtacus)
 
-  * [Visão Geral do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki#vis%C3%A3o-geral-do-modelo)
+  * [Visão Geral dos Resultados do Projeto](https://github.com/SPARHTACUS/SPTcpp/wiki#vis%C3%A3o-geral-do-modelo)
 
-  * [Características e Inovações do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki#caracter%C3%ADsticas-e-inova%C3%A7%C3%B5es-do-modelo)
+  * [Características e Inovações do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki#caracter%C3%ADsticas-e-inova%C3%A7%C3%B5es-do-modelo)
 
 
 * [Requisitos e Execução Básica do Modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Requisitos-e-Execu%C3%A7%C3%A3o-B%C3%A1sica-do-Modelo#requisitos-e-execu%C3%A7%C3%A3o-b%C3%A1sica-do-modelo)
