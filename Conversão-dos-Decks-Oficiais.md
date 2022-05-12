@@ -80,6 +80,7 @@ Para se realizar este procedimento, os arquivos a serem inseridos devem já esta
 
 Para se realizar a pré-configuração o usuário deve seguir os seguintes passos:
 1. Criar um diretório nomeado “DadosEntrada**NOME**_PRECONFIG” (não é case sensitive);
+
 ![dir_preconfig](https://user-images.githubusercontent.com/72265173/168096817-4dc638c4-4d70-4cbb-ab97-0b75fdb7da07.PNG)
 
 
@@ -89,14 +90,16 @@ Para se realizar a pré-configuração o usuário deve seguir os seguintes passo
 
 
 ## Exemplo de implementação
-Um ponto crucial da pré-configuração é o acoplamento temporal entre as informações. Para exemplificar isso, supõe-se que usuário deseja converter um deck do NW de 01/2020 e utilizar como pré-configuração a REV0 de 01/2020. Fica à sua escolha definir quais arquivos vão entrar e como alterá-los. Considera-se que o usuário irá inserir o parque hidráulico do CP e o pré-despacho das usinas termelétricas GNL. É importante notar que a data inicial da REV0 do mês em questão é 28/12/2019, sendo assim, deve-se fazer o acoplamento temporal entre as datas inicias dos dois modelos. Abaixo é mostrado o arquivo HIDRELETRICA_DEFLUENCIA_AttVetorOperacional_PorPeriodo. Como é de se esperar, ele vai até o dia 27/12/2019.
+Um ponto crucial da pré-configuração é o acoplamento temporal entre as informações. Para exemplificar isso, supõe-se que usuário deseja converter um deck do NW de 01/2020 e utilizar como pré-configuração a REV0 de 01/2020. Fica à sua escolha definir quais arquivos vão entrar e como alterá-los. Considera-se que o usuário irá inserir o parque hidráulico do CP e o pré-despacho das usinas termelétricas GNL. É importante notar que a data inicial da REV0 do mês em questão é 28/12/2019, sendo assim, deve-se fazer o acoplamento temporal entre as datas inicias dos dois modelos. 
+
+Abaixo é mostrado o arquivo HIDRELETRICA_DEFLUENCIA_AttVetorOperacional_PorPeriodo. Como é de se esperar, ele vai até o dia 27/12/2019.
 
 ![vazao_defluente](https://user-images.githubusercontent.com/72265173/168098466-4af18802-490c-4633-a091-0ff4f201d2f0.PNG)
 
 Abaixo é mostrado o arquivo TERMELETRICA_PRE_COMANDO_codigo_usina_15_AttVetorOperacional_PorPeriodo. O primeiro período tem início em 28/12/2019.
 ![pre_comando](https://user-images.githubusercontent.com/72265173/168098529-2f05b2cb-31d2-4607-9fc8-2156b77277c0.PNG)
 
-O usuário tem duas escolhas: Alterar o período inicial do estudo do MP, ou alterar os arquivos do CP para que iniciem na mesma data. Na primeira alternativa, ao acessar o arquivo DADOS_AttComumOperacional na pasta da pré-configuração, o atributo periodo_referencia deve ser alterado de 01/2020 para 28/12/2019-35dias. Os 35 dias são referentes ao período de 28/12/2019 à 31/01/2020.
+O usuário tem duas escolhas: Alterar o período inicial do estudo do MP, ou alterar os arquivos do CP para que iniciem na mesma data. Na primeira alternativa, ao acessar o arquivo **DADOS_AttComumOperacional** na pasta da pré-configuração, o atributo periodo_referencia deve ser alterado de 01/2020 para 28/12/2019-35dias. Os 35 dias são referentes ao período de 28/12/2019 à 31/01/2020.
 
 Para realizar a outra alternativa, no arquivo de defluência é necessário “complementar” com valores de defluência para períodos diários até 31/12/2019. No arquivo de potência pré-comandada, o período da primeira semana seria 01/2020-4dias. Esse tipo de ajuste é necessário em todos os arquivos.
 
