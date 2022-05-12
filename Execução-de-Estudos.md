@@ -1,3 +1,3 @@
-# Execução de Casos
+# Execução de Estudos
 
 ## Gerando Novo Processo Estocástico MP
