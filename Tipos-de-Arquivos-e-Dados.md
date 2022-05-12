@@ -11,15 +11,20 @@ Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato d
 
 Uma das maiores dificuldades na adoção de modelos computacionais de alta complexidade, como o caso do SPARHTACUS II, está na validação dos cálculos realizados. Por esse motivo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
 
-Nesse contexto, os pontos fundamentais a serem assimilados pelo usuário são: i. toda a entrada de dados na formulação do modelo é proveniente dos atributos chamados “Operacionais”; ii. a entrada de dados na formulação é íntegra, sem manipulação ou pré-processamento. 
+Nesse contexto, os pontos fundamentais a serem assimilados pelo usuário são: 
+1. Toda a entrada de dados na formulação do modelo é proveniente dos atributos chamados “Operacionais”; 
+2. A entrada de dados na formulação é íntegra, sem manipulação ou pré-processamento. 
 
 Os valores de atributos premissas são utilizados quando, na ausência de valores de um determinado atributo operacional, o usuário deseja que o modelo realize um pré-cálculo para a composição do valor do atributo operacional não lido. Nesse processo, o modelo realiza o pré-calculo e imprime um arquivo com os valores a comporem os atributos operacionais desejados.
 
-Os dados do modelo podem ser de dois tipo: Operacional e Premissa.
+Dessa forma, os dois tipos de arquivos no modelo são Operacional e Premissa.
 
 **Operacional**: São dados que de fato estão presentes nas formulações utilizadas pelo modelo. Ao se olhar para o problema, estes são os dados de entrada. Caso o usuário deseja saber todas as informações que foram utilizadas como _input_, deve-se acessar estes arquivos.
 
 **Premissa**: São dados de entrada que foram utilizados para calcular os dados do tipo Operacional. 
+
+A seguir serão apresentados dois exemplos que relacionam estes dois tipos de arquivos.
+
 
 **Exemplo 1)**
 
@@ -38,7 +43,11 @@ Os arquivos premissa **TERMELETRICA_AttMatrizPremissa_PorPeriodoPorIdPatamarCarg
 -------------------------------------------------------------------------------------------------------------------
 
 ## Tipos de Atributo
-De maneira geral, foram definidas três estruturas arquivos, aos quais diferem no tipo do atributo a ser informado, podendo ser: i. Atributo Comum (AttComum), para atributos escalares; ii. Atributo Vetor (AttVetor), para atributos vetoriais e iii. Atributo Matriz (AttMatriz), para atributos matriciais. 
+De maneira geral, foram definidas três estruturas arquivos, aos quais diferem no tipo do atributo a ser informado, podendo ser: 
+
+1.  Atributo Comum (AttComum), para atributos escalares; 
+2.  Atributo Vetor (AttVetor), para atributos vetoriais; 
+3.  Atributo Matriz (AttMatriz), para atributos matriciais.
 
 **Atributo Comum**
 
@@ -81,7 +90,8 @@ Cada instância recebe um ou mais atributo do tipo matriz de tamanho m _x_ n. É
 
 **Exemplo 2)**: Um exemplo de múltiplo instanciamento é o arquivo **HIDRELETRICA_FPH_AttMatrizOperacional_PorPeriodoPorInteiro.csv** onde cada hidrelétrica recebe os atributos matriciais "FC", "QH", "RHS", "SH" e "VH". Onde cada um possui múltiplos iteradores.
 
-![fph](https://user-images.githubusercontent.com/72265173/167904412-7f125b29-240c-4d89-bbed-3193e1a8ba76.PNG)
+![fph](https://user-images.githubusercontent.com/72265173/168076364-65f05cb9-b2cf-4200-9403-c5ad84a4e158.PNG)
+
 
 
 Assim como no formato vetorial, todos os atributos matriciais contidos em um arquivo devem possuir o mesmo tipo de iterador linha e mesmo tipo de iterador coluna.
