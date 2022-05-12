@@ -26,7 +26,7 @@ O processo para realizar a conversão será exemplificado a seguir utilizando o 
 
 > O argumento que acompanha -stop é uma flag que informa se o modelo deve encerrar após a conversão ou seguir para a execução em sequencia. Caso deseja-se encerrar o modelo após a conversão, F = **1**.
 
-Ao se chamar o executável, no _prompt_ de comando é mostrado o andamento da conversão. No mesmo instante é criado um arquivo chamado **status.txt** que é atualizado conforme execução do modelo, neste caso da conversão de dados.
+Ao se chamar o executável, no _prompt_ de comando é mostrado o andamento da conversão. No mesmo instante é criado um arquivo de texto que é atualizado conforme execução do modelo, neste caso da conversão de dados.
 
 > Por conveniência, é indicado ao usuário criar um arquivo script .bat com a linha de comando que chama o executável. No _prompt_ de comando é só chamar o arquivo .bat.
 
@@ -39,7 +39,7 @@ No caso de eventual falha na conversão, é mostrado uma mensagem informando do 
 
 > Na etapa de médio prazo o modelo SPTcpp gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo. Caso o usuário não tenha interesse em gerar uma nova árvore de cenários, a janela de execução pode ser fechada no instante que aparecer a mensagem de instanciamento de novo processo estocástico.
 
-## Arquivo Status.txt
+## Arquivo SPT_status.txt
 Esse arquivo informa o andamento da execução do modelo, podendo apresentar três tipos de mensagem. 
 
 * Status 0: Finalizado com exceção. Neste caso é apresentado uma pilha de exceções permitindo uma maior assertividade para correção do erro.
