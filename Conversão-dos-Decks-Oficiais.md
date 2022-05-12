@@ -1,60 +1,75 @@
 # Conversão dos Decks Oficiais
 
-Caso o usuário utilize os DECKs oficiais, é necessário se realizar a conversão dos dados para que possam ser executados pelo modelo SPARHTACUS II. Os DECKs do NEWAVE, DECOMP e DESSEM podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos.
-
-Os procedimentos realizados a seguir foram todos feitos no Windows, mas a mesma lógica se aplica ao se trabalhar no Linux.
-
-O método para se realizar a conversão dos dados de qualquer etapa de planejamento é análogo. Na conversão dos dados de médio prazo serão mostradas algumas questões em detalhe, que são similares na conversão de dados de qualquer etapa.
-
-É indicado ao usuário adicionar um diretório contendo o executável do SPARHTACUS II como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+O modelo SPTcpp utiliza como base os decks oficiais do CEPEL, porém em formato próprio. A partir dos decks oficiais, o usuário pode realizar a conversão para compatibilidade com o modelo SPTcpp. O procedimento para conversão é simples e análoga para os três modelos da cadeia, sendo necessário apenas o deck oficial e o executável do modelo. 
 
 
-## Médio Prazo
-Para realizar a conversão do DECK do Newave, os seguintes passos devem ser seguidos:
+O processo para realizar a conversão será exemplificado a seguir utilizando o Windows, porém é equivalente no Linux.
 
-1. Criar um diretório que contenha um diretório com os arquivos do DECK do NEWAVE e um script .bat que serve para chamar o modelo. Se preferir, o usuário pode chamar o modelo diretamente do _prompt_ de comando;
-2. Renomear o diretório contendo o DECK para “DadosEntradaNEWAVE” (não é case sensitive);
-3. Dentro do script, chamar o executável e o argumentos -nick **NOME** -deck NW -stop 1. Caso se opte por executar o deck em seguida, alterar para -stop 0.
-4. Por fim, dar dois cliques no arquivo de script para executá-lo. 
 
-> O **NOME** é o nome a ser adicionado à "DadosEntrada" para compor o diretório de referência. Por exemplo, ao se repassar “-nick MP” o modelo estará referenciado ao diretório de entrada “DadosEntradaMP”. Caso nenhum argumento seja repassado, o diretório de estrada a ser referenciado é “DadosEntrada”. Além de mudar a referência dos dados de entrada, uso de “-nick NOME” também implica que o diretório “DadosSaidaNOME” seja criado com os arquivos de saída do modelo. Caso o argumento não seja utilizado, o diretório padrão a ser criado para os dados de saída é “DadosSaida”.
+> É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
-> O argumento que acompanha -deck é
- 
-A imagem abaixo mostra no detalhe o script .bat:
 
-![script](https://user-images.githubusercontent.com/72265173/167718905-65457948-0bc0-41ec-85a2-34154acf58b5.PNG)
+**1.** Os DECKs do NEWAVE, DECOMP e DESSEM podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos;
 
-Se o método para execução do .bat foi o duplo clique, a janela de conversão fechará automaticamente ao se encerrar a execução do modelo e o status final da conversão pode ser visto no arquivo status.txt. Se for chamado via _prompt_, a janela de execução permanece aberta. De qualquer forma, ao se executar o modelo é mostrado o andamento da conversão, ao qual vai sendo atualizado atualizado. 
+
+**2.** A partir de um diretório raíz, criar um diretório chamado DadosEntrada**MODELO**. Onde MODELO é o tipo do deck (NEWAVE, DECOMP e DESSEM). Caso a conversão for de dados do NEWAVE, o nome deste diretório é DadosEntradaNEWAVE. Neste diretório, alocar os arquivos baixados;
+
+> Na conversão de um deck do Decomp, são necessários dois arquivos adicionais obrigatórios: patamar.dat (retirado de qualquer deck do NEWAVE do mesmo ano) e CadUsH.csv. Para obter este último, é necessário baixar o executável **hydroedit.exe**, disponibilizado pela [CCEE](https://www.ccee.org.br/portal/faces/pages_publico/o-que-fazemos/como_ccee_atua/precos/deck_de_precos?_afrLoop=47783447843288&_adf.ctrl-state=uv4skx8ns_96#!%40%40%3F_afrLoop%3D47783447843288%26_adf.ctrl-state%3Duv4skx8ns_100). Deste executável é possível gerar o arquivo mencionado ao se inserior o arquivo HIDR.dat como dado de entrada.
+
+**3.** A partir do diretório raíz, chamar o modelo SPTcpp e passar os seguintes argumentos:
+  ```
+    $ SPTWIN_APP.exe -nick NOME -deck TIPO -stop F
+  ```  
+> O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NOME** e o DadosSaida**NOME**
+
+> O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. Newave = **NW**, Decomp = **DC**, Dessem = **DS**.
+
+> O argumento que acompanha -stop é uma flag que informa se o modelo deve encerrar após a conversão ou seguir para a execução em sequencia. Caso deseja-se encerrar o modelo após a conversão, F = **1**.
+
+Ao se chamar o executável, no _prompt_ de comando é mostrado o andamento da conversão. No mesmo instante é criado um arquivo chamado **status.txt** que é atualizado conforme execução do modelo, neste caso da conversão de dados.
+
+> Por conveniência, é indicado ao usuário criar um arquivo script .bat com a linha de comando que chama o executável. No _prompt_ de comando é só chamar o arquivo .bat.
+
+## Janela de Execução
+Ao se iniciar a conversão dos dados, é mostrado na tela o andamento da execução do modelo. A captura de tela a seguir mostra a janela de execução de uma conversão de dados do NEWAVE.
 
 ![prompt_conversao](https://user-images.githubusercontent.com/72265173/167722781-ef89c13a-5cf6-41ae-85fe-cc5ec3bc8563.PNG)
 
-Na etapa de MP o modelo SPARHTACUS II gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo. Caso o usuário não tenha interesse em gerar uma nova árvore de cenários, a janela de execução pode ser fechada no instante que aparecer a mensagem de instanciamento de novo processo estocástico.
+No caso de eventual falha na conversão, é mostrado uma mensagem informando do erro. Mais detalhes estarão presentes no arquivo status.txt
 
-Os dados de entrada do médio prazo no formato SPT são adicionados no mesmo diretório raíz em uma pasta chamada “DadosEntradaMP”. A imagem abaixo ilustra como fica o diretório ao final destes 4 passos.
+> Na etapa de médio prazo o modelo SPTcpp gera uma árvore de cenários com 20 aberturas por estágio (por padrão). Entretanto um novo [processo estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#gerando-novo-processo-estoc%C3%A1stico-mp), com diferentes parametrizações, pode ser instanciado na hora de executar um estudo. Caso o usuário não tenha interesse em gerar uma nova árvore de cenários, a janela de execução pode ser fechada no instante que aparecer a mensagem de instanciamento de novo processo estocástico.
 
-![dados_pos_conv](https://user-images.githubusercontent.com/72265173/167721263-4474f57e-82ef-4070-94bd-bc70dbc6c776.PNG)
+## Arquivo Status.txt
+Esse arquivo informa o andamento da execução do modelo, podendo apresentar três tipos de mensagem. 
 
-
-Como é visto na imagem acima, o arquivo SPTMP_STATUS.txt é criado. Ele pode apresentar três tipos de mensagem, informando o status da execução do modelo, neste caso, a conversão de dados. Caso o modelo finalizar com exceção, ele apresentará uma pilha de exceções permitindo uma maior clareza do motivo do erro.
+* Status 0: Finalizado com exceção. Neste caso é apresentado uma pilha de exceções permitindo uma maior assertividade para correção do erro.
+* Status 1: Finalizado com sucesso. 
+* Status 2: Em execução.
 
 ![status](https://user-images.githubusercontent.com/72265173/167721414-6f57dc5b-4944-44ab-aa96-803e59382f00.png)
 
-Dentro do diretório "DadosEntrada" estão dispostos todos os arquivos do tipo Operacional, que entram diretamente na formulação do modelo, além de dois diretórios, um contendo o processo estocástico (se foi gerado) e o outro com os arquivos do tipo Premissa utilizados para gerar os arquivos operacionais e o próprio processo estocástico.
 
-## Curto Prazo
-A conversão de dados do DECOMP possui um procedimento similar à conversão do NEWAVE, porém alguns pontos devem ser ressaltados. Assim, de maneira geral o procedimento a ser realizado é o seguinte: 
-1. Criar um diretório que contenha uma pasta com o DECK do DECOMP referente à semana em estudo chamada de "DadosEntradaDECOMP" e um script .dat.
-2. São necessários dois arquivos adicionais obrigatórios: patamar.dat (retirado de qualquer deck do NEWAVE do mesmo ano) e CadUsH.csv. Para obter este último, é necessário baixar o executável **hydroedit.exe**, disponibilizado pela [CCEE](https://www.ccee.org.br/portal/faces/pages_publico/o-que-fazemos/como_ccee_atua/precos/deck_de_precos?_afrLoop=47783447843288&_adf.ctrl-state=uv4skx8ns_96#!%40%40%3F_afrLoop%3D47783447843288%26_adf.ctrl-state%3Duv4skx8ns_100). Deste executável é possível gerar o arquivo mencionado ao se inserior o arquivo HIDR.dat como dado de entrada.
-3. No script, chamar o executável junto com os argumentos -nick **NOME** -deck DC -stop 1.
+## Exemplo de Conversão
+Deseja-se fazer a conversão do deck do Decomp rev0-01/2020. Foram alocados no diretório DadosEntradaDECOMP os arquivos do deck baixado e os dados extras necessários para conversão do Decomp (patamar.dat e cadush.csv):
 
-No caso do curto prazo, a pasta ao final da conversão fica como mostrado abaixo. 
+![entrada_decomp](https://user-images.githubusercontent.com/72265173/168129991-cd6df90e-a31e-413d-9566-4c27efee1d0b.PNG)
 
-![pasta_cp](https://user-images.githubusercontent.com/72265173/167724939-04c58198-af6d-4510-a652-ef8c3ee887d9.PNG)
+O diretório raíz, com o arquivo .bat é mostrado a seguir:
 
-Nota-se que o diretório "DadosSaidaCP" é criado, ele contém as afluências naturais previstas para cada usina, além de sua realização na etapa mensal, que é estocástica. Neste diretório também estarão os resultados da otimização do modelo.
+![image](https://user-images.githubusercontent.com/72265173/168130234-65546b94-12aa-4914-ae5f-130e5fe2d0f8.png)
 
-### Dados Adicionais
+O script contém a linha `SPTWIN_app.exe -nick CP -deck DC -stop 1`
+
+No _prompt_ de comando é chamado o .bat e a conversão é realizada.
+
+![image](https://user-images.githubusercontent.com/72265173/168131030-13403d60-64d1-4404-8597-5346abd3b640.png)
+
+Ao final da conversão, no diretório raíz são criados os arquivos DadosEntradaCP e DadosSaidaCP. Apenas na conversão do DECOMP é criado o arquivo DadosSaida. Nos outros modelos, esse diretório é criado apenas na hora da execução de um estudo. No diretório DadosSaidaCP são gerados arquivos que contém as afluências naturais previstas para cada usina, além de sua realização na etapa mensal, que é estocástica.
+
+![pasta_cp](https://user-images.githubusercontent.com/72265173/168131953-3ab33e41-1e15-4af6-bb14-5e50fbf04931.PNG)
+
+
+# Dados Adicionais
 No âmbito do curto prazo o modelo pode receber dados adicionais que não constam no deck de entrada disponibilizado pelo CEPEL, como a função de produção das hidrelétricas (FPHs) modeladas por funções lineares por partes e o histórico de vazões passadas.
 
 Em relação à FPH, o modelo pode converter o deck do DECOMP e calcular as FPHs com produtibilidade constante ou então considerar as mesmas funções lineares por partes geradas pelo modelo oficial. Esta informação por sua vez está presente apenas no deck de saída, sendo necessário rodar o modelo oficial para ser obtida. 
