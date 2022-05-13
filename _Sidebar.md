@@ -29,8 +29,4 @@
 
 * [Execução de Estudos](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos)
 
-* [Auditabilidade](https://github.com/SPARHTACUS/SPTcpp/wiki/Auditabilidade)
-
-* [Funcionalidades](https://github.com/SPARHTACUS/SPTcpp/wiki/Funcionalidades)
-
 
