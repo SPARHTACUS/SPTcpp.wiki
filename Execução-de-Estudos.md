@@ -41,7 +41,7 @@ Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 * Ao se realizar a otimização de um estudo, o primeiro procedimento que o modelo faz é montar o modelo de otimização;
 * A seguir, o modelo faz uma simulação inicial e começa as iterações;
 * Ao final de cada iteração, é impresso na tela o tempo médio do solver no forward e backward, o custo superior e inferior, brecha de otimalidade e o tempo da iteração e o tempo total de otimização;
-* Se o tipo de estudo for otimização e simulação, ao final das iterações no processo de otimização o modelo importa os cortes automaticamente e faz a simulação do modelo. Resultados de tempo e custos são exibidos;
+* Se o tipo de estudo for otimização e simulação, ao terminar as iterações no processo de otimização, o modelo importa os cortes automaticamente e faz a simulação do modelo. Resultados de tempo e custos são exibidos;
 * Ao final da execução, o tempo total de otimização e de execução são mostrados e o modelo é encerrado.
 
 Abaixo é mostrado um exemplo de execução completa do modelo, com otimização e simulação.
