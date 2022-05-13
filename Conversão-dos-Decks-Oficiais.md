@@ -50,13 +50,15 @@ Esse arquivo informa o andamento da execução do modelo, podendo apresentar tr�
 
 
 ## Exemplo de Conversão
-Deseja-se fazer a conversão do deck do Decomp rev0-01/2020. Foram alocados no diretório DadosEntradaDECOMP os arquivos do deck baixado e os dados extras necessários para conversão do Decomp (patamar.dat e cadush.csv):
+Deseja-se fazer a conversão do deck do Decomp rev0-01/2020. O diretório raíz, com o arquivo .bat é mostrado a seguir:
+
+![image](https://user-images.githubusercontent.com/72265173/168130234-65546b94-12aa-4914-ae5f-130e5fe2d0f8.png)
+
+
+Foram alocados no diretório DadosEntradaDECOMP os arquivos do deck baixado e os dados extras necessários para conversão do Decomp (patamar.dat e cadush.csv):
 
 ![entrada_decomp](https://user-images.githubusercontent.com/72265173/168129991-cd6df90e-a31e-413d-9566-4c27efee1d0b.PNG)
 
-O diretório raíz, com o arquivo .bat é mostrado a seguir:
-
-![image](https://user-images.githubusercontent.com/72265173/168130234-65546b94-12aa-4914-ae5f-130e5fe2d0f8.png)
 
 O script contém a linha `SPTWIN_app.exe -nick CP -deck DC -stop 1`
 
