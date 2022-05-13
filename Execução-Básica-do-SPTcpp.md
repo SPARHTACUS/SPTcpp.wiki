@@ -8,13 +8,15 @@ Para uma execução do modelo, o fluxograma abaixo ilustra as opções do usuár
 
 De maneira geral, o fluxograma segue da seguinte maneira: 
 
-Se não possuir os dados de entrada no formato do SPT, é necessário realizar a [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) do deck oficial.
+> Se não possuir os dados de entrada no formato do SPT, é necessário realizar a [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) do deck oficial.
 
-No momento da conversão dos dados, é possível alterar e adicionar dados extras a partir de um diretório de pré-configuração. Através dele é possível sobrescrever arquivos e até mesmo inserir o parque hidrelétrico de etapas de menor horizonte de planejamento. Na [pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o), o usuário pode alterar a decomposição do problema, alterar o número de estágios, data inicial, entre outros atributos. No entando, estes dados também podem ser alterados nos arquivos gerados após a conversão do deck oficial. 
+> No momento da conversão dos dados, é possível alterar e adicionar dados extras a partir de um diretório de pré-configuração. Através dele é possível sobrescrever arquivos e até mesmo inserir o parque hidrelétrico de etapas de menor horizonte de planejamento. Na [pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o), o usuário pode alterar a decomposição do problema, alterar o número de estágios, data inicial, entre outros atributos. No entanto, estes dados também podem ser alterados nos arquivos gerados da conversão do deck. 
 
-Além disso, no âmbito do Curto Prazo, [dados adicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais) podem ser incluídos. Após a conversão os dados são impressos, podendo já ser executado em sequência ou não. O deck convertido pode ser acessado e devidas parametrizações nos dados de entrada podem ser feitas.
+> Além disso, no âmbito do Curto Prazo, [dados adicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais) podem ser incluídos. 
 
-Com os dados prontos, o usuário pode [executar o modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#execu%C3%A7%C3%A3o-de-casos), sendo possível paralelizar a resolução do problema.
+> Ao longo da conversão os dados são impressos em um diretório específico. Após a conversão, o modelo pode ser executado em sequência ou não. O deck convertido pode ser facilmente acessado e devidas parametrizações nos dados de entrada podem ser feitas antes da execução de um estudo.
+
+> Com os dados prontos, o usuário pode [executar o modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#execu%C3%A7%C3%A3o-de-casos), sendo possível paralelizar a resolução do problema.
 
 Sendo assim, existem basicamente três possíveis escolhas a se fazer dentro do escopo de execução do modelo.
 
