@@ -36,6 +36,8 @@ A seguir serão apresentados dois exemplos que relacionam estes dois tipos de ar
 
 Os arquivos premissa **TERMELETRICA_AttMatrizPremissa_PorPeriodoPorIdPatamarCarga** e **TERMELETRICA_AttVetorPremissa_PorPeriodo** contém respectivamente a potência mínima e disponibilidade de cada usina termelétrica. Eles formam o atributo **potencia_minima_disponivel** no arquivo **TERMELETRICA_AttMatrizOperacional_PorPeriodoPorIdPatamarCarga**. 
 
+Em ambos os exemplo, ou o usuário informa os arquivos de premissa ou os arquivos operacionais no diretório de entrada de dados. Caso sejam informados as premissas e os respectivos operacionais, o modelo encerrará a execução lançando uma exceção no arquivo de status.
+
 -------------------------------------------------------------------------------------------------------------------
 
 ## Tipos de Atributo
