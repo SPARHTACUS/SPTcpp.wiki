@@ -22,9 +22,9 @@ De maneira geral, a estrutura é composta por:
 
 **Exemplos**:
 
-      01/12/2020-13:55-semanal - representa um período do dia 01/12/2020 às 13:55 horas até 08/12/2020 e 13:55 horas;
-      01/12/2020-13:55-2dias - representa um período do dia 01/12/2020 às 13:55 horas até 03/12/2020 e 13:55 horas;
-      01/12/2020-13:55-meia_hora - representa um período do dia 01/12/2012 de 13:55 até 14:25 horas;
+      01/12/2020-13:55-semanal - representa um período do dia 01/12/2020 às 13:55 horas até 08/12/2020 às 13:54 horas;
+      01/12/2020-13:55-2dias - representa um período do dia 01/12/2020 às 13:55 horas até 03/12/2020 e 13:54 horas;
+      01/12/2020-13:55-meia_hora - representa um período do dia 01/12/2012 de 13:55 até 14:24 horas;
 
 
 **Abreviações**
