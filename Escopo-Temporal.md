@@ -13,7 +13,7 @@ Um **período** no escopo do SPTcpp refere-se à um intervalo de tempo que conte
 
 **Estrutura completa do período**: DD/MM/AAAA-hh:mm-**TIPO**
 
-De maneira geral, a estrutura essa estrutura é composta por: 
+De maneira geral, a estrutura é composta por: 
 1. “DD” correspondem a 2 dígitos numéricos para o dia; 
 2. “MM” correspondem a 2 dígitos numéricos para o mês; 
 3. “AAAA” correspondem a 4 dígitos numéricos para o ano; 
