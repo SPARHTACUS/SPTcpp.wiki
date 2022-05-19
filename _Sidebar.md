@@ -4,7 +4,7 @@
 
   * [Características e Inovações do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki#caracter%C3%ADsticas-e-inova%C3%A7%C3%B5es-do-modelo)
 
-* [Execução Básica do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-B%C3%A1sica-do-SPTcpp)
+* [Execução Básica do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki/Execucao-Basica)
 
 * [Escopo Temporal](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#escopos-temporais-do-modelo-sparhtacus)
 
