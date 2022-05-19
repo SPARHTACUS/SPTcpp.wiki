@@ -3,7 +3,7 @@ Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podend
 
 > Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
 
-Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020, mas ao se abrir o arquivo no Excel, ele muda a data automaticamente para jan/20, formato não suportado pelo modelo. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
+Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020 ou jan/2020. Ao se abrir e salvar o arquivo no Excel, ele muda a data automaticamente para jan/20. Esse formato, jan/20 não é suportado pelo modelo, pois o ano só possui 2 dígitos. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
 
 ## Operacional e Premissa
 
