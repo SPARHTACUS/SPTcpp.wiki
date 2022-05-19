@@ -19,9 +19,9 @@ Os valores de atributos premissas são utilizados quando, na ausência de valore
 
 Dessa forma, os dois tipos de arquivos no modelo são Operacional e Premissa.
 
-**Operacional**: São dados que de fato estão presentes nas formulações utilizadas pelo modelo. Ao se olhar para o problema, estes são os dados de entrada. Caso o usuário deseja saber todas as informações que foram utilizadas como _input_, deve-se acessar estes arquivos.
+> **Operacional**: São dados que de fato estão presentes nas formulações utilizadas pelo modelo. Ao se olhar para o problema, estes são os dados de entrada. Caso o usuário deseja saber todas as informações que foram utilizadas como _input_, deve-se acessar estes arquivos.
 
-**Premissa**: São dados de entrada que foram utilizados para calcular os dados do tipo Operacional. 
+> **Premissa**: São dados de entrada que foram utilizados para calcular os dados do tipo Operacional. 
 
 A seguir serão apresentados dois exemplos que relacionam estes dois tipos de arquivos.
 
@@ -31,9 +31,7 @@ A seguir serão apresentados dois exemplos que relacionam estes dois tipos de ar
  O arquivo (premissa) contendo o valor da demanda média em cada submercado e o arquivo (premissa) que contém o valor percentual de quanto essa demanda média varia em cada patamar de carga formam o arquivo (operacional) de demanda média por submercado e por patamar.
 
 
-
-<img src="https://user-images.githubusercontent.com/72265173/167696918-c7c242aa-93cf-48a7-b28f-d6ffad2b802b.png">
-
+![premissa operacional_RS](https://user-images.githubusercontent.com/72265173/169284761-df5c3516-bb24-48d9-ae2c-01d3cf5a5238.png)
 
 
 **Exemplo 2)** 
@@ -55,13 +53,13 @@ Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1
 
 **Exemplo 1)**: O arquivo DADOS_AttComumOperacional. Neste caso, a instância é "dados". A imagem é de um estudo de médio prazo.
 
-![dados_attcomum](https://user-images.githubusercontent.com/72265173/167902606-aad16dcd-681d-47b4-89fa-76d15b0a1296.PNG)
+
+![dados_attcomum_RS](https://user-images.githubusercontent.com/72265173/169284923-003bc904-365e-43a2-818e-89869487e4db.png)
 
 
 **Exemplo 2)**: O arquivo HIDRELETRICA_AttComumOperacional. Existem 163 instâncias no arquivo, que imprime diversos atributos das usinas hidrelétricas consideradas pelo modelo no MP. Em diferentes estudos como de MP e PD, as usinas hidrelétricas consideradas são diferentes, então estes atributos em seus respectivos arquivos e diretórios serão diferentes.
 
-![attcomum](https://user-images.githubusercontent.com/72265173/167697907-6b39672c-677f-4c4a-86ba-c85049d16d6c.PNG)
-
+![attcomum_RS](https://user-images.githubusercontent.com/72265173/169285154-0f7ff9ef-2a03-43dc-9302-65335503339b.png)
 
 
 **Atributo Vetor**
@@ -90,8 +88,8 @@ Cada instância recebe um ou mais atributo do tipo matriz de tamanho m _x_ n. É
 
 **Exemplo 2)**: Um exemplo de múltiplo instanciamento é o arquivo **HIDRELETRICA_FPH_AttMatrizOperacional_PorPeriodoPorInteiro.csv** onde cada hidrelétrica recebe os atributos matriciais "FC", "QH", "RHS", "SH" e "VH". Onde cada um possui múltiplos iteradores.
 
-![fph](https://user-images.githubusercontent.com/72265173/168076364-65f05cb9-b2cf-4200-9403-c5ad84a4e158.PNG)
 
+![fph_RS](https://user-images.githubusercontent.com/72265173/169285358-f137ad17-f42f-4e4e-99f5-b9f380189cd3.png)
 
 
 Assim como no formato vetorial, todos os atributos matriciais contidos em um arquivo devem possuir o mesmo tipo de iterador linha e mesmo tipo de iterador coluna.
