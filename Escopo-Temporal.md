@@ -70,7 +70,8 @@ Conforme mencionado, os períodos podem ser os iteradores dos atributos vetoriai
 No modelo SPT o usuário pode definir 3 diferentes escopos temporais:
   * Período de **otimização**: relacionado ao estágio e a decomposição do problema.
 
-  * Período de **estudo**: é a base temporal da tomada de decisão operacional. 
+  * Período de **estudo**: é a base temporal da tomada de decisão operacional.
+    * **Patamar de carga**: subdivisão de período de estudo em que patamares temporais não sequenciais podem ser utilizados.
 
   * Período do **processo estocástico**: base temporal de como realizam as variáveis aleatórias.
 
@@ -81,7 +82,7 @@ A seguir serão apresentados três exemplos de aplicação destes conceitos, par
 ![escopos_resize](https://user-images.githubusercontent.com/72265173/169283985-a17dc116-82d8-46e0-84f1-818f0a9c5d44.png)
 
 As barras pretas representam em como o problema é decomposto (2 estágios). As barras azuis representam os períodos de estudo. Sendo assim, no mesmo PL tem-se variáveis de diferentes períodos a serem definidas.
-As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros recebem um processo estocástico, os 2 últimos recebem outro e 1 período é proporcional aos dois processos.  
+As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros recebem um processo estocástico, os 2 últimos recebem outro e 1 período é proporcional aos dois processos. As barras dos períodos de estudo estão em coloração *dégradé* para representar que patamares de carga não sequenciais foram considerados nos períodos. Para a representação de patamares sequenciais, basta que os períodos de estudo sejam discretizados nos intervalos desejados e possuam um único patamar de carga por período.   
 
 
 **2)** A imagem abaixo mostra diferentes configurações de decomposição do problema: 
