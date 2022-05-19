@@ -27,7 +27,9 @@ De maneira geral, a estrutura é composta por:
       01/12/2020-13:55-meia_hora - representa um período do dia 01/12/2012 de 13:55 até 14:25 horas;
 
 
-Quando conveniente, abreviações podem ser usadas na estrutura de períodos para simpli-ficar a escrita. As seguintes abreviações são suportadas na estrutura de períodos:
+**Abreviações**
+
+Quando conveniente, abreviações podem ser usadas na estrutura de períodos para simplificar a escrita. As seguintes abreviações são suportadas na estrutura de períodos:
      
     1. Omissão dos campos “MM” e/ou “DD” e/ou “hh” e/ou “mm”:
 
