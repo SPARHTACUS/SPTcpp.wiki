@@ -9,7 +9,7 @@ A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** ap�
 
 Neste contexto, observa-se que o modelo aceita a entrada de um tipo especial de data. Essa estrutura de período temporal foi elaborada no projeto. 
 
-Um **período** no escopo do SPTcpp refere-se à um intervalo de tempo que contempla data inicial e sua duração. Os períodos podem ser valores de atributos ou iteradores de vetores e matrizes.
+Um **período** no escopo do SPTcpp refere-se à um intervalo de tempo que contempla o instante inicial e sua duração. Os períodos podem ser valores de atributos ou iteradores de vetores e matrizes.
 
 **Estrutura completa do período**: DD/MM/AAAA-hh:mm-**TIPO**
 
@@ -45,7 +45,7 @@ Quando conveniente, abreviações podem ser usadas na estrutura de períodos par
     01/12/2019-12 (supõe-se mm = 00 e TIPO = horario)
     01/12/2019-12:00 (supõe-se mm = 00 e TIPO = minuto)
 
-O SPT considera que o período mensal possui o número de horas referente à quantidade de dias. Sendo assim, meses como janeiro, fevereiro e abril têm horas de duração diferentes. Atualmente, no modelo Newave todos os meses tem duração de 730,5 horas.  
+O SPT considera que o período mensal inicia no instante informado e encerra um minuto antes do mesmo instante no mês seguinte. Além disso, períodos mensais como os iniciados em 31 de janeiro, encerrarão no dia 28 ou 29 de fevereiro (caso o ano seja bissexto). Importante notar que meses como janeiro, fevereiro e abril têm horas de duração diferentes. Atualmente, no modelo Newave todos os meses tem duração de 730,5 horas.  
 
 Conforme mencionado, os períodos podem ser os iteradores dos atributos vetoriais, além de iteradores linha e/ou coluna dos atributos matriciais. Para isso, os períodos nos iteradores precisam ser sequenciais, isto é, o instante de início do período seguinte deve ser um minuto (menor unidade de tempo) maior que o final do período anterior. Os tipos dos períodos iteradores não possuem quaisquer restrições.
 
