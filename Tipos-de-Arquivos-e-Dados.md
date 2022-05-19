@@ -47,7 +47,7 @@ De maneira geral, foram definidas três estruturas arquivos, aos quais diferem n
 2.  Atributo Vetor (AttVetor), para atributos vetoriais; 
 3.  Atributo Matriz (AttMatriz), para atributos matriciais.
 
-**Atributo Comum**
+### Atributo Comum
 
 Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1 para cada instância. Caso o arquivo possua apenas uma instância, os atributos estarão dispostos na vertical (Exemplo 1). Caso o arquivo possua mais de uma instância, os atributos estarão na horizontal (Exemplo 2).
 
@@ -62,7 +62,7 @@ Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1
 ![attcomum_RS](https://user-images.githubusercontent.com/72265173/169285154-0f7ff9ef-2a03-43dc-9302-65335503339b.png)
 
 
-**Atributo Vetor**
+### Atributo Vetor
 
 Para cada instância é atribuído um atributo (ou mais) do tipo vetor de tamanho 1 _x_ n. 
  
@@ -73,11 +73,11 @@ Para cada instância é atribuído um atributo (ou mais) do tipo vetor de tamanh
 
 **Exemplo 2)**: O arquivo TERMELETRICA_AttVetorOperacional_PorPeriodo mostra as instâncias **tipo_detalhamento_producao** e **disponibilidade** para cada usina considerada no estudo.
 
-![attvetor_2](https://user-images.githubusercontent.com/72265173/167699047-b4794d1b-0fd3-4570-ac42-816ad2c38c76.PNG)
+
+![attvetor_ute_rs](https://user-images.githubusercontent.com/72265173/169285755-ceec0c78-90b9-4774-a1b3-34cb6527eb2c.png)
 
 
-
-**Atributo Matriz**
+### Atributo Matriz
 
 Cada instância recebe um ou mais atributo do tipo matriz de tamanho m _x_ n. É caracterizado por considerar patamares de carga.
 
