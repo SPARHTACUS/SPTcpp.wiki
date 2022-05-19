@@ -2,6 +2,8 @@
 
 Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. O diretório com os dados do estudo deve ser nomeado como DadosEntrada**NOME**. 
 
+> É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um path nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+
 O procedimento de execução de um estudo é realizado no Windows, mas os passos são semelhantes no Linux.
 
 **1.** A partir do diretório raíz, chamar o MPIEXEC, o executável do SPTcpp e passar os seguintes argumentos:
