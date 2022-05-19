@@ -1,7 +1,5 @@
 # Tipos de Arquivos e Dados
-Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o Microsoft Excel. Vale salientar que isso não ocorre com os modelos oficiais (NEWAVE, DESSEM e DECOMP), sendo que na maioria dos casos cada modelo possui uma série de padrões específicos e, muitas vezes, os arquivos de entrada estão em formato binário. 
-
-Nos arquivos do modelo, **o separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. 
+Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podendo ser abertos por _softwares_ de planilha eletrônica, como o Microsoft Excel. Nos arquivos do SPT **o separador decimal é "." (ponto) e o separador de campo é ";" (ponto e vírgula)**. 
 
 > Para correta leitura dos dados no Excel, é necessário se alterar o separador decimal, que por padrão é "," (vírgula). Para isso, deve-se ir em: Arquivo>Opções>Avançado e em Separador decimal alterar para "." e Separador de milhar ",". 
 
