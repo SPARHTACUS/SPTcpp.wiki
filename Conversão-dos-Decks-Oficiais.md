@@ -22,7 +22,7 @@ O processo para realizar a conversão será exemplificado a seguir utilizando o 
   ```  
 > O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NOME** e o DadosSaida**NOME**
 
-> O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. Newave = **NW**, Decomp = **DC**, Dessem = **DS**.
+> O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. **NEWAVE** ou **NW**, **DECOMP** ou **DC** e **DESSEM** ou **DS**.
 
 > O argumento que acompanha -stop é uma flag que informa se o modelo deve encerrar após a conversão ou seguir para a execução em sequencia. Caso deseja-se encerrar o modelo após a conversão, F = **1**.
 
