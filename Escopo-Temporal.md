@@ -4,7 +4,7 @@ No modelo **SPTcpp** muitos dados de entrada são atrelados à períodos. O mode
 
 A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122022-rev0. Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. Na primeira linha, cada período é um iterador do atributo vetorial _horizonte_estudo_, que se refere à instância 'dados'. 
 
-<img src="https://user-images.githubusercontent.com/72265173/167682841-658afec9-5e9b-4b17-8f50-00aa5351e935.PNG">
+![escopo_temporal_periodo_resize](https://user-images.githubusercontent.com/72265173/169283849-0fd5c92b-31be-4646-aa2e-96f48849b504.png)
 
 
 Neste contexto, observa-se que o modelo aceita a entrada de um tipo especial de data. Essa estrutura de período temporal foi elaborada no projeto. 
@@ -76,8 +76,7 @@ A seguir serão apresentados três exemplos de aplicação destes conceitos, par
 
 **1)** Considerando o esquemático abaixo:
 
-
-<img src="https://user-images.githubusercontent.com/72265173/167687752-165a7589-90ec-44d4-b932-ca1ea808249b.png" width="550" height="380">
+![escopos_resize](https://user-images.githubusercontent.com/72265173/169283985-a17dc116-82d8-46e0-84f1-818f0a9c5d44.png)
 
 As barras pretas representam em como o problema é decomposto (2 estágios). As barras azuis representam os períodos de estudo. Sendo assim, no mesmo PL tem-se variáveis de diferentes períodos a serem definidas.
 As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros recebem um processo estocástico, os 2 últimos recebem outro e 1 período é proporcional aos dois processos.  
