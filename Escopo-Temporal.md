@@ -103,10 +103,10 @@ Os períodos com discretização diária tem apenas um processo estocástico, se
 
 **3)** O próximo exemplo aplica estes conceitos nos modelos oficiais de despacho.
 
-Supõe-se o modelo de Médio Prazo (Newave): seu período de **otimização** é mensal, com horizonte de 5 anos (60 estágios). No NEWAVE as decisões devem ser tomadas considerando três patamares de carga, leve, médio e pesado. Sendo assim, decisões devem ser tomadas se considerando cada um destes três patamares de carga. O período de cada patamar é uma fração do período de otimização, não-sequencial e varia mensalmente. O período do **processo estocástico** é mensal, visto que as realizações na árvore de cenários são tomadas em base mensal. 
+Supõe-se em estudo de Médio Prazo (originário do Newave): seu período de **otimização** é mensal, com horizonte de 5 anos (60 estágios). No NEWAVE as decisões devem ser tomadas também mensalmente (período de decisão) considerando três patamares de carga não sequenciais, leve, médio e pesado. O período do **processo estocástico** é mensal, visto que as realizações na árvore de cenários são tomadas em base mensal.
 
-Já no caso do modelo de Curto Prazo (Decomp): o período de **otimização** é semanal para o primeiro mês e mensal para o mês seguinte, tendo um horizonte de 2 meses. A tomada de decisão também é dividida por três patamares de carga. O período do **processo estocástico** segue o período de otimização, visto que as afluências são previstas também nesta base.
+Já no caso de estudo de Curto Prazo (originário do Decomp): o período de **otimização** é semanal para o primeiro mês e mensal para o mês seguinte, tendo um horizonte de 2 meses. A tomada de decisão também é dividida por três patamares de carga. O período do **processo estocástico** segue o período de otimização, visto que as afluências são previstas também nesta base.
 
-Na Programação Diária (Dessem): o período de **otimização** é semi horário no primeiro dia e diário para o restante do horizonte de 1 semana. A tomada de decisão tem a mesma base e o período do **processo estocástico** é diário.
+Na Programação Diária (originário do Dessem): o período de **otimização** é semanal (1 estágio, sem decomposição). A tomada de decisão é semi horária no primeiro dia e em períodos sequenciais (patamares sequenciais) para o restante do horizonte de 1 semana. O período do **processo estocástico** é diário.
 
 -------------------------------------------------------------------------------------------------------------------
