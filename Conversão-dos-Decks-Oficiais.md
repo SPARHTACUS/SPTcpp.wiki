@@ -46,7 +46,7 @@ Esse arquivo informa o andamento da execução do modelo, podendo apresentar tr�
 * Status 1: Finalizado com sucesso. 
 * Status 2: Em execução.
 
-![status](https://user-images.githubusercontent.com/72265173/167721414-6f57dc5b-4944-44ab-aa96-803e59382f00.png)
+![status_RS](https://user-images.githubusercontent.com/72265173/169289030-f9df5a3d-0ea8-4aae-aedd-be782d55b258.png)
 
 
 ## Exemplo de Conversão
@@ -64,7 +64,8 @@ O script contém a linha `SPTWIN_app.exe -nick CP -deck DC -stop 1`
 
 No _prompt_ de comando é chamado o .bat e a conversão é realizada.
 
-![image](https://user-images.githubusercontent.com/72265173/168131030-13403d60-64d1-4404-8597-5346abd3b640.png)
+![conversao_CP_RS](https://user-images.githubusercontent.com/72265173/169288805-0ea78021-cdd7-4af1-965f-3efab1e5e0a4.png)
+
 
 Ao final da conversão, no diretório raíz são criados os arquivos DadosEntradaCP e DadosSaidaCP. Apenas na conversão do DECOMP é criado o arquivo DadosSaida. Nos outros modelos, esse diretório é criado apenas na hora da execução de um estudo. No diretório DadosSaidaCP são gerados arquivos que contém as afluências naturais previstas para cada usina, além de sua realização na etapa mensal, que é estocástica.
 
@@ -106,7 +107,8 @@ Para se realizar a pré-configuração no momento da conversão de dados o usuá
 
 
 2. Os arquivos que podem ser inseridos no diretório são mostrados a seguir;
-![dados_preconfig](https://user-images.githubusercontent.com/72265173/168094474-331a6242-33e4-4bd5-829e-3e994390d4bc.PNG)
+
+![dados_preconfig_RS](https://user-images.githubusercontent.com/72265173/169287915-57f9ba4f-3a44-43bb-828d-c2e9247c82f3.png)
 
 3. Realizar a conversão dos dados.
 ## Exemplo de implementação
@@ -114,10 +116,10 @@ Um ponto crucial da pré-configuração é o acoplamento temporal entre as infor
 
 Abaixo é mostrado o arquivo HIDRELETRICA_DEFLUENCIA_AttVetorOperacional_PorPeriodo. Como é de se esperar, ele vai até o dia 27/12/2019.
 
-![vazao_defluente](https://user-images.githubusercontent.com/72265173/168098466-4af18802-490c-4633-a091-0ff4f201d2f0.PNG)
+![vazao_defluente_rs](https://user-images.githubusercontent.com/72265173/169287882-d41e59e3-86c3-4288-b548-f666656e5267.png)
 
 Abaixo é mostrado o arquivo TERMELETRICA_PRE_COMANDO_codigo_usina_15_AttVetorOperacional_PorPeriodo. O primeiro período tem início em 28/12/2019.
-![pre_comando](https://user-images.githubusercontent.com/72265173/168098529-2f05b2cb-31d2-4607-9fc8-2156b77277c0.PNG)
+![pre_comando_rs](https://user-images.githubusercontent.com/72265173/169287839-01502137-089d-45c4-87c9-38ac747d99e2.png)
 
 O usuário tem duas escolhas: Alterar o período inicial do estudo do MP, ou alterar os arquivos do CP para que iniciem na mesma data. Na primeira alternativa, ao acessar o arquivo **DADOS_AttComumOperacional** na pasta da pré-configuração, o atributo periodo_referencia deve ser alterado de 01/2020 para 28/12/2019-35dias. Os 35 dias são referentes ao período de 28/12/2019 à 31/01/2020.
 
