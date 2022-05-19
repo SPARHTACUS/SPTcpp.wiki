@@ -62,10 +62,6 @@ Conforme mencionado, os períodos podem ser os iteradores dos atributos vetoriai
 	Iterador 5: 10/12/2019-14:26.
 
 
-
-Acesse todos os **[[formatos de período|representações de duração]]** disponíveis no modelo.
-
-
 ***
 ## Escopos Temporais
  
