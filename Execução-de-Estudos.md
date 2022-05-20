@@ -41,16 +41,31 @@ O usuário tem liberdade para alterar vários atributos relacionados à otimiza�
 Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 
 * Ao se realizar a otimização de um estudo, o primeiro procedimento que o modelo faz é montar o modelo de otimização;
-* A seguir, o modelo faz uma simulação inicial e começa as iterações;
+* Se o usuário setou a iteração inicial como 0, o modelo faz uma simulação inicial e posteriormente começa as iterações;
 * Ao final de cada iteração, é impresso na tela o tempo médio do solver no forward e backward, o custo superior e inferior, brecha de otimalidade e o tempo da iteração e o tempo total de otimização;
 * Se o tipo de estudo for otimização e simulação, ao terminar as iterações no processo de otimização, o modelo importa os cortes automaticamente e faz a simulação do modelo. Resultados de tempo e custos são exibidos;
-* Ao final da execução, o tempo total de otimização e de execução são mostrados e o modelo é encerrado.
+* Ao final da execução, o tempo total de otimização e de execução é mostrado e o modelo é encerrado.
 
 Abaixo é mostrado um exemplo de execução completa do modelo, com otimização e simulação.
 ![janela_execucao](https://user-images.githubusercontent.com/72265173/168292822-3d3c466d-5962-4e52-82b6-8c0c7bca214f.png)
 
 
-
-A cada iteração feita na otimização de um problema, é exibido na janela de execução o Zinf, Zsup, 
-
 ## Gerando Novo Processo Estocástico MP
+
+O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvores de cenários no âmbito do médio prazo. Alguns pontos interessantes são:
+* Realização por bacia ou por usina hidrelétrica;
+* O número de aberturas por estágio é customizável;
+* Escolha de diferentes sementes tanto no sorteio da realização quanto no cenário de afluências sorteado;
+* Escolha da ordem máxima de correlação; entre outros.
+
+
+***
+A seguir é apresentado um exemplo prático de como se parametrizar um novo processo estocástico.
+
+### Exemplo
+Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos extras no diretório DadosEntrada, 
+*  HIDRELETRICA_AFLUENCIA_AttMatrizPremissa_PorCenarioPorPeriodo
+*  HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo 
+
+> Esses arquivos são criados ao se converter um deck do Newave ou do Decomp. 
+> Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada\Otimizacao\AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida\Otimizacao\AcoplamentoPosEstudo. Entretanto, dados adicionais de vazão devem ter sido utilizados no momento da conversão do deck oficial através do diretório de [DadosAdicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais).
