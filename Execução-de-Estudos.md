@@ -55,7 +55,7 @@ Abaixo é mostrado um exemplo de execução completa do modelo, com otimização
 O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvores de cenários no âmbito do médio prazo. Alguns pontos interessantes são:
 * Realização por bacia ou por usina hidrelétrica;
 * O número de aberturas por estágio é customizável;
-* Escolha de diferentes sementes tanto no sorteio da realização quanto no cenário de afluências sorteado;
+* Escolha de diferentes sementes tanto no sorteio da realização quanto nos cenários de afluências sorteados;
 * Escolha da ordem máxima de correlação; entre outros.
 
 
