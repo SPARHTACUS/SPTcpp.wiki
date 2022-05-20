@@ -16,6 +16,9 @@ O procedimento de execução de um estudo é realizado no Windows, mas os passos
 > O argumento que acompanha -nick **NOME** é o nome do estudo em questão.
 
 
+***
+
+
 ## Otimização, Simulação e Cortes
 Em relação à execução do estudo, o SPTcpp possibilita ao usuário escolher entre as opções:
 * Apenas otimização (otimizacao)
@@ -31,12 +34,17 @@ No caso de simulação o usuário deve informar o diretório dos cortes no atrib
 Em uma execução em cadeia de cada um dos modelos, o usuário pode fazer o acoplamento entre eles acoplando os cortes gerados e inserir o diretório no atributo _diretorio_importacao_pos_estudo_
 
 
+***
+
 ## Parametrizações do Estudo
 O usuário tem liberdade para alterar vários atributos relacionados à otimização/simulação do problema, todas elas no arquivo **DADOS_AttComumOperacional.csv**. Alguns atributos que o usuário pode escolher são:
 * A escolha do _solver_, feita no atributo _tipo_solver_ (gurobi ou clp). Bem como suas tolerâncias de otimalidade e viabilidade (_tolerancia_otimalidade_ e _tolerancia_viabilidade_);
 * Número máximo de iterações, feita no atributo _numero_maximo_iteracoes_;
 * Diversas _flags_, como imprimir os problemas de otimização de cada iteração e estágio (_imprimir_solver_), imprimir os cortes de cada iteração (imprimir_corte_por_iteracao), remover cortes dominados (_remover_cortes_dominados_), entre outros.
-  
+ 
+
+***
+
 ## Janela de Execução
 Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 
@@ -50,6 +58,8 @@ Abaixo é mostrado um exemplo de execução completa do modelo, com otimização
 ![janela_execucao](https://user-images.githubusercontent.com/72265173/168292822-3d3c466d-5962-4e52-82b6-8c0c7bca214f.png)
 
 
+***
+
 ## Gerando Novo Processo Estocástico MP
 
 O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvores de cenários no âmbito do médio prazo. Alguns pontos interessantes são:
@@ -59,7 +69,6 @@ O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvo
 * Escolha da ordem máxima de correlação; entre outros.
 
 
-***
 A seguir é apresentado um exemplo prático de como se parametrizar um novo processo estocástico.
 
 ### Exemplo
