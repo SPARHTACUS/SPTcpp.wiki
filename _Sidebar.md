@@ -6,6 +6,8 @@
 
 * [Execução Básica do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-B%C3%A1sica)
 
+  * [Organização dos Diretórios](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-B%C3%A1sica#organiza%C3%A7%C3%A3o-dos-diret%C3%B3rios)
+
 * [Escopo Temporal](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#escopos-temporais-do-modelo-sparhtacus)
 
   * [Periodo](https://github.com/SPARHTACUS/SPTcpp/wiki/Escopo-Temporal#per%C3%ADodo)
