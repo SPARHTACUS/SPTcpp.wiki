@@ -31,6 +31,8 @@
 
   * [Gerando um Processo Estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos/_edit#gerando-novo-processo-estoc%C3%A1stico-mp)
 
+  * [Simulação de um Estudo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#simula%C3%A7%C3%A3o-de-um-estudo)
+
 
 
 
