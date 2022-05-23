@@ -1,12 +1,19 @@
 # Execução de Estudos
 
-Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. O diretório com os dados do estudo deve ser nomeado como DadosEntrada**NOME**. 
+Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. 
 
 > É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um path nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 O procedimento de execução de um estudo é realizado no Windows, mas os passos são semelhantes no Linux.
 
-**1.** A partir do diretório raíz, chamar o MPIEXEC, o executável do SPTcpp e passar os seguintes argumentos:
+**1.** O diretório com os dados do estudo deve ser nomeado como DadosEntrada**NOME**. 
+
+
+![dadosMP](https://user-images.githubusercontent.com/72265173/169831357-94677686-f2a5-4f62-8768-b5cc9c59d938.png)
+
+
+
+**2.** A partir do diretório raíz, chamar o MPIEXEC, o executável do SPTcpp e passar os seguintes argumentos:
 
   ```
     $ mpiexec.exe -n X SPTWIN_app.exe -nick NOME
@@ -31,7 +38,7 @@ A escolha é feita se alterando o atributo _tipo_estudo_ do arquivo **DADOS_AttC
 
 No caso de simulação o usuário deve informar o diretório dos cortes no atributo _diretorio_importacao_cortes_. O usuário também pode importar cortes quando fazer a otimização do problema.
 
-Em uma execução em cadeia de cada um dos modelos, o usuário pode fazer o acoplamento entre eles acoplando os cortes gerados e inserir o diretório no atributo _diretorio_importacao_pos_estudo_
+Em uma execução em cadeia de cada uma das etapas de planejamento, o usuário pode fazer o acoplamento entre elas acoplando os cortes gerados e inserir o diretório no atributo _diretorio_importacao_pos_estudo_
 
 
 ***
@@ -78,3 +85,17 @@ Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos 
 
 > Esses arquivos são criados ao se converter um deck do Newave ou do Decomp. 
 > Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada\Otimizacao\AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida\Otimizacao\AcoplamentoPosEstudo. Entretanto, dados adicionais de vazão devem ter sido utilizados no momento da conversão do deck oficial através do diretório de [DadosAdicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais).
+
+Neste exemplo simples, deseja-se criar uma árvore de cenários com 5 estágios e 5 aberturas por estágio. Dessa estrutura, serão sorteados 100 cenários, que serão utilizados na geração dos cenários _forward_. Além disso, a realização da afluência será por bacia. O deck utilizado será o NW052022. Para parametrizar esta árvore, o usuário deve:
+* No arquivo **DADOS_AttComumOperacional** alterar o _estagio_final_ para _5_, alterar o _numero_cenarios_ para _100_ e definir o atributo _tipo_processo_estocastico_hidrologico_ como _hidrologico_bacia_. Como pode-se observar nos arquivos _HIDRELETRICA_AttComumOperacional_ (atributo _bacia_) e _BACIA_HIDROGRAFICA_AttComumOperacional_ são definidas 22 bacias hidrográficas;
+* No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ para 5 em cada um dos estágios.
+
+![n_aberturas](https://user-images.githubusercontent.com/72265173/169828106-cba55b90-7ce5-486b-948e-ce89fe351d77.png)
+
+Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). Ao se executar o modelo, ele irá gerar a árvore de cenários e iniciar a otimização do problema. Os arquivos deste processo estocástico gerado estarão no diretório DadosEntrada\Otimizacao\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico. 
+
+
+![processo_estocastico](https://user-images.githubusercontent.com/72265173/169829134-070a6910-b35f-4dbe-8a0a-b836e4a20e13.png)
+
+
+> Para utilizar este mesmo processo estocástico em um outro problema é necessário possuir o diretório ProcessoEstocasticoHidrologico dentro do diretório _DadosEntrada_. Entretanto, toda a informação a respeito do processo estocástico, advindas dos arquivos do tipo Dados devem estar conforme esta árvore de cenários, caso contrário o modelo irá gerar uma nova.
