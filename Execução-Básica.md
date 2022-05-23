@@ -34,5 +34,5 @@ A conversão de dados oficiais e execução de um estudo são feitas de maneira 
 
 A partir deste diretório é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). 
 
-No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos neste arquivo: Otimização, Simulação e ProcessoEstocasticoHidrologico.
+No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimização, Simulação e ProcessoEstocasticoHidrologico.
 
