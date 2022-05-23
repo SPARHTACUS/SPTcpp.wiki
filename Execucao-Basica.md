@@ -29,5 +29,6 @@ Sendo assim, existem basicamente três possíveis escolhas a se fazer dentro do 
 Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu na barra lateral deste documento
 ***
 
+# Organização dos Diretórios
 
 
