@@ -67,7 +67,7 @@ Abaixo é mostrado um exemplo de execução completa do modelo, com otimização
 
 ***
 
-## Gerando Novo Processo Estocástico MP
+# Gerando Novo Processo Estocástico MP
 
 O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvores de cenários no âmbito do médio prazo. Alguns pontos interessantes são:
 * Realização por bacia ou por usina hidrelétrica;
@@ -99,3 +99,16 @@ Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](http
 
 
 > Para utilizar este mesmo processo estocástico em um outro problema é necessário possuir o diretório ProcessoEstocasticoHidrologico dentro do diretório _DadosEntrada_. Entretanto, toda a informação a respeito do processo estocástico, advindas dos arquivos do tipo Dados devem estar conforme esta árvore de cenários, caso contrário o modelo irá gerar uma nova.
+
+
+# Simulação de um Estudo
+
+Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida\Otimizacao\IdIteracao**X**\Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
+
+Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Para isso, os seguintes passos devem ser seguidos:
+
+* No arquivo **DADOS_AttComumOperacional** alterar o _tipo_estudo_ para _simulação_, colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_, alterar o _numero_cenarios_ para _200_, definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado. Deve-se alterar as sementes de criação da árvore de cenários através dos atributos _semente_espaco_amostral_geracao_cenario_hidrologico_ e _semente_geracao_cenario_hidrologico_;
+
+* No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ conforme desejado.
+
+Ao se executar o modelo, uma nova árvore de cenários será criada, 
