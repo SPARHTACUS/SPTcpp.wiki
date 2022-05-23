@@ -30,9 +30,9 @@ Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu
 ***
 
 # Organização dos Diretórios
-A conversão de dados oficiais e execução de um estudo são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. 
+A conversão de dados oficiais e execução de um estudo são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. No caso de uma conversão o diretório com os dados de entrada deve ter um nome específico. Ao se converter este deck, o usuário escolhe um **nome** para o estudo em questão.
 
-A partir deste diretório é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos).
+A partir deste diretório é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). 
 
-No diretório DadosEntrada*NOME* (onde **NOME** é o nome do estudo em questão) estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. 
+No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização.
 
