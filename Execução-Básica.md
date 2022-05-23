@@ -30,9 +30,23 @@ Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu
 ***
 
 # Organização dos Diretórios
-A conversão de dados oficiais e execução de um estudo são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. No caso de uma conversão, o diretório com os dados de entrada deve ter um nome específico. Ao se converter este deck, o usuário escolhe um **nome** para o estudo em questão, ao qual pode ser alterador posteriormente.
+A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. No caso de uma conversão, o diretório com os dados de entrada deve ter um nome específico. Ao se converter este deck, o usuário escolhe um **nome** para o estudo em questão, ao qual pode ser alterador posteriormente.
 
 A partir deste diretório raíz é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). 
 
-No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimização, Simulação e ProcessoEstocasticoHidrologico.
+É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
+## DadosEntrada
+No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimizaçao, Simulacao e ProcessoEstocasticoHidrologico. Nos diretórios Otimizacao/Simulacao (depende do tipo de execução) estão outros dois diretórios: AtributosPremissasSPT e AtributosOperacionaisSPT. Os arquivos contidos nestes diretórios dependem também se é uma conversão de dados ou otimização de um problema.  
+
+Em uma **conversão de dados**, os seguintes diretórios são criados:
+* É criado o diretório Otimizacao\AtributosPremissasSPT. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional.
+* Se o processo estocástico for finalizado, ele estará no diretório ProcessoEstocasticoHidrologico.
+
+Em uma **otimização/simulação de estudos**, os seguintes diretórios são criados:
+* É criado o diretório Otimizacao\AtributosPremissasSPT e Otimizacao\AtributosOperacionaisSPT. Estes diretórios terão arquivos do tipo premissa e do tipo operacional que não entram diretamente no modelo de otimização.
+* Se o processo estocástico ainda não tiver sido instanciado, durante essa execução o modelo gera um novo e o aloca em Otimizacao\AtributosOperacionaisSPT.
+
+## DadosSaida
+* É criado o diretório Otimizacao\AtributosPremissasSPT e Otimizacao\AtributosOperacionaisSPT. Estes diretórios terão arquivos do tipo premissa e do tipo operacional que não entram diretamente no modelo de otimização.
+* Se o processo estocástico ainda não tiver sido instanciado, durante essa execução o modelo gera um novo e o aloca em Otimizacao\AtributosOperacionaisSPT.
