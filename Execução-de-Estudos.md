@@ -105,10 +105,17 @@ Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](http
 
 Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida\Otimizacao\IdIteracao**X**\Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
 
-Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Para isso, os seguintes passos devem ser seguidos:
+Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Estes cenários serão sorteados de uma árvore com 2000 aberturas por estágio. Para isso, os seguintes passos devem ser seguidos:
 
-* No arquivo **DADOS_AttComumOperacional** alterar o _tipo_estudo_ para _simulação_, colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_, alterar o _numero_cenarios_ para _200_, definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado. Deve-se alterar as sementes de criação da árvore de cenários através dos atributos _semente_espaco_amostral_geracao_cenario_hidrologico_ e _semente_geracao_cenario_hidrologico_;
+* No arquivo **DADOS_AttComumOperacional** alterar o _tipo_estudo_ para _simulação_, colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_, alterar o _numero_cenarios_ para _2000_, definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado. Deve-se alterar as sementes de criação da árvore de cenários através dos atributos _semente_espaco_amostral_geracao_cenario_hidrologico_ e _semente_geracao_cenario_hidrologico_;
 
-* No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ conforme desejado.
+* No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ para 2000.
 
-Ao se executar o modelo, uma nova árvore de cenários será criada, 
+Ao se executar o modelo, uma nova árvore de cenários será criada e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório DadosSaida\Simulacao\IdIteracao0\Forward\Resultados\geral. Os diretórios presentes neste endereço são mostrados a seguir:
+
+![arquivos_simu](https://user-images.githubusercontent.com/72265173/169845034-53f3437a-50a6-4488-9dc4-e8c9b6a47a03.png)
+
+Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **varPHDISP_4_primal**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período. No detalhe, o despacho da UHE de id 1 em 2 cenários gerados na simulação.
+
+![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
+
