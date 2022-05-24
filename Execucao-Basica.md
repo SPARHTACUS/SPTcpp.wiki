@@ -64,6 +64,6 @@ Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arqu
 
 Se o tipo de execução for **otimização e simulação**, no diretório _\Otimização\IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório _\Otimização\IdIteracao_**N+1** estarão os resultados da simulação.
 
-No caso de uma simulação, os resultados estarão no diretório _\Simulacao\IdIteracao_0_.
+No caso de uma **simulação**, os resultados estarão no diretório _\Simulacao\IdIteracao_0_.
 
 
