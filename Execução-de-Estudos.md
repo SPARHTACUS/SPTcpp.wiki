@@ -92,7 +92,7 @@ Neste exemplo simples, deseja-se criar uma árvore de cenários com 5 estágios 
 
 ![n_aberturas](https://user-images.githubusercontent.com/72265173/169828106-cba55b90-7ce5-486b-948e-ce89fe351d77.png)
 
-Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). Ao se executar o modelo, ele irá gerar a árvore de cenários e iniciar a otimização do problema. Os arquivos deste processo estocástico gerado estarão no diretório DadosEntrada\Otimizacao\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico. 
+Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). Ao se executar o modelo, ele irá gerar a árvore de cenários e iniciar a otimização do problema. Os arquivos deste processo estocástico gerado estarão no diretório _DadosEntrada\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico_. 
 
 
 ![processo_estocastico](https://user-images.githubusercontent.com/72265173/169829134-070a6910-b35f-4dbe-8a0a-b836e4a20e13.png)
