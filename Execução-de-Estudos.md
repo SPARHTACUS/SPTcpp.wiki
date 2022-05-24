@@ -111,7 +111,7 @@ Em posse do diretório de cortes o usuário pode realizar diversas simulações 
 
 * No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ para 2000.
 
-Ao se executar o modelo, uma nova árvore de cenários será criada e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório DadosSaida\Simulacao\IdIteracao0\Forward\Resultados\geral. Os diretórios presentes neste endereço são mostrados a seguir:
+Ao se executar o modelo, uma nova árvore de cenários será criada e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório _DadosSaida\Simulacao\IdIteracao0\Forward\Resultados\geral_. Os diretórios presentes neste endereço são mostrados a seguir:
 
 ![arquivos_simu](https://user-images.githubusercontent.com/72265173/169845034-53f3437a-50a6-4488-9dc4-e8c9b6a47a03.png)
 
