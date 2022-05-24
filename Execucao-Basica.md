@@ -1,3 +1,5 @@
+# Execução Básica do SPTcpp
+
 O modelo SPTcpp usa como referência os DECKs dos modelos oficiais disponibilizados pela [CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou pelo ONS através do [portal SINTEGRE](https://sintegre.ons.org.br). No entanto, o modelo utiliza uma estrutura de dados de entrada em [formato próprio](https://github.com/SPARHTACUS/SPTcpp/wiki/Tipos-de-Arquivos-e-Dados#tipos-de-arquivos-e-dados), sendo necessária a conversão dos DECKs oficiais.
 
 Em [sparhtacus.com/decks](https://sparhtacus.com/decks) são disponibilizados decks (datasets, dados de entrada) no formato SPT para o usuário realizar a execução de estudos. 
