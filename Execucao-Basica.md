@@ -47,7 +47,7 @@ Em uma **conversão de dados**, os seguintes diretórios são criados dentro de 
 * O diretório _\Otimizacao\AtributosPremissas_**Tipo**. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional contidos no diretório _DadosEntrada_.
 * Se a geração do processo estocástico for finalizada, seus arquivos estarão diretório _\ProcessoEstocasticoHidrologico_. Além disso, os dados utilizados como premissa para sua geração estarão em _\Otimizacao\AtributosPremissas_**Tipo**_\ProcessoEstocasticoHidrologico_
 
-Em uma **otimização/simulação de estudos**, os seguintes diretórios são criados:
+Em uma **otimização/simulação de estudos** (neste caso, otimização), os seguintes diretórios são criados:
 * São gerados os diretórios _\Otimizacao\AtributosPremissasSPT_ e _\Otimizacao\AtributosOperacionaisSPT_. Estes diretórios terão arquivos do tipo premissa e do tipo operacional que não entram diretamente no modelo de otimização. 
 * Se um novo processo estocástico for instanciado, ele será alocado em _\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico_.
 
