@@ -32,14 +32,16 @@ Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu
 ***
 
 # Organização dos Diretórios
-A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. No caso de uma conversão, o diretório com os dados de entrada deve ter um nome específico. Ao se converter este deck, o usuário escolhe um **nome** para o estudo em questão, ao qual pode ser alterador posteriormente.
+A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. A depender do tipo de execução, é gerado um diretório que contém dados de saída do modelo. Assim, basicamente existem dois diretórios principais no SPT, que são alocados no diretório raíz: _DadosEntrada_ e _DadosSaida_. 
+
+No caso de uma conversão de dados, o diretório com os dados de entrada deve ter um nome específico, que depende do modelo oficial do deck (Newave, Decomp ou Dessem). Esse diretório possui nomenclatura _DadosEntrada_**Tipo**  Ao se converter este deck, o usuário escolhe um **nome** específico para o estudo em questão, ao qual pode ser alterador posteriormente. Esse é o nome atribuído aos diretórios _DadosEntrada_**Nome** e _DadosSaida_**Nome**
 
 A partir deste diretório raíz é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). 
 
-É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+Além disso, é indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 ## DadosEntrada
-No diretório DadosEntrada**NOME** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimizaçao, Simulacao e ProcessoEstocasticoHidrologico. Nos diretórios Otimizacao/Simulacao (depende do tipo de execução) estão outros dois diretórios: AtributosPremissasSPT e AtributosOperacionaisSPT. Os arquivos contidos nestes diretórios dependem também se é uma conversão de dados ou otimização de um problema.  
+No diretório DadosEntrada**Nome** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo de otimização. Além destes arquivos, outros diretórios podem estar contidos: **Otimizaçao**, **Simulacao** e **ProcessoEstocasticoHidrologico**. Nos diretórios Otimizacao/Simulacao (depende do tipo de execução) estão outros dois diretórios: **AtributosPremissasSPT** e **AtributosOperacionaisSPT**. Os arquivos contidos nestes diretórios dependem também se é uma conversão de dados ou otimização de um problema. 
 
 Em uma **conversão de dados**, os seguintes diretórios são criados:
 * É criado o diretório Otimizacao\AtributosPremissasSPT. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional.
