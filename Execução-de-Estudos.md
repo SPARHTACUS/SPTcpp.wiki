@@ -78,8 +78,8 @@ O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvo
 
 A seguir é apresentado um exemplo prático de como se parametrizar um novo processo estocástico.
 
-### Exemplo
-Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos extras no diretório DadosEntrada, 
+## Exemplo
+Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos extras no diretório DadosEntrada:
 *  HIDRELETRICA_AFLUENCIA_AttMatrizPremissa_PorCenarioPorPeriodo
 *  HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo 
 
