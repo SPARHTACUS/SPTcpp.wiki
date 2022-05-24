@@ -32,7 +32,7 @@ Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu
 ***
 
 # Organização dos Diretórios
-A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. A depender do tipo de execução, é gerado um diretório que contém dados de saída do modelo. Assim, basicamente existem dois diretórios principais no SPT, que são alocados no diretório raíz: _DadosEntrada_ e _DadosSaida_. 
+A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. A depender do tipo de execução, é gerado um diretório que contém dados de saída do modelo. Assim, basicamente existem dois diretórios principais no contexto do modelo SPTcpp, que são alocados no diretório raíz: _DadosEntrada_ e _DadosSaida_. 
 
 No caso de uma conversão de dados, o diretório com os dados de entrada deve ter um nome específico, que depende do modelo oficial do deck (Newave, Decomp ou Dessem). Esse diretório possui nomenclatura _DadosEntrada_**Tipo**  Ao se converter este deck, o usuário escolhe um **nome** específico para o estudo em questão, ao qual pode ser alterado posteriormente. Esse é o nome atribuído aos diretórios _DadosEntrada_**Nome** e _DadosSaida_**Nome**
 
