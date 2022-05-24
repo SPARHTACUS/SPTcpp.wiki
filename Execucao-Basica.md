@@ -32,18 +32,13 @@ Para maiores detalhes das etapas, pode-se seguir os hiperlinks ou acessar o menu
 ***
 
 # Organização dos Diretórios
-A conversão de dados oficiais e execução de estudos são feitas de maneira semelhante, a partir de um diretório raíz. Nele, o diretório com os dados de entrada deve estar presente. A depender do tipo de execução, é gerado um diretório que contém os dados de saída do modelo. Assim, basicamente existem dois diretórios principais no contexto do modelo SPTcpp, que são alocados no diretório raíz: _DadosEntrada_ e _DadosSaida_. 
-
-No caso de uma conversão de dados, o diretório com os dados de entrada deve ter um nome específico, que depende do modelo oficial do deck (Newave, Decomp ou Dessem). Esse diretório possui nomenclatura _DadosEntrada_**Tipo**  Ao se converter este deck, o usuário escolhe um **nome** específico para o estudo em questão, ao qual pode ser alterado posteriormente. Esse é o nome atribuído aos diretórios _DadosEntrada_**Nome** e _DadosSaida_**Nome**
-
-A partir do diretório raíz é chamado o executável do modelo SPTcpp e são passados alguns argumentos, aos quais dependem do tipo de execução (conversão ou otimização) e da etapa de planejamento. Mais informações podem ser encontradas em [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) e [otimização](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). 
-
-> Além disso, é indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 ## DadosEntrada
-No diretório _DadosEntrada_**Nome** estão presentes todos os arquivos do tipo Operacional, que possuem os dados que entram diretamente no modelo matemático de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimizaçao, Simulacao e ProcessoEstocasticoHidrologico. Nos diretórios Otimizacao/Simulacao (depende do tipo de execução) podem estar compreendidos outros diretórios: _AtributosPremissasSPT_, _AtributosOperacionaisSPT_ e _AtributosPremissasTipo_. Os arquivos contidos nestes diretórios também dependem se é uma conversão de dados ou otimização de um problema. 
+O diretório _DadosEntrada_**Nick** é o local em que o programa irá ler os arquivos de dados (atributos comum, vetores e matrizes, operacionais ou premissas), sejam fornecidos pelo usuário ou resultantes de uma conversão de deck. No caso de atributos operacionais, os mesmos entrarão diretamente no modelo matemático de otimização. O termo **Nick** (opcional) é um apelido a ser atribuído ao estudo, sendo repassado ao programa via o argumento `-nick`.  
 
-Em uma **conversão de dados**, os seguintes diretórios são criados dentro de _DadosEntrada_**Nome** :
+Em _DadosEntrada_**Nome** podem estar contidos os subdiretórios: Otimizaçao e/ou Simulacao (a depender do tipo de estudo) e ProcessoEstocasticoHidrologico. Nos diretórios Otimizacao e/ou Simulacao podem estar compreendidos os diretórios: _AtributosOperacionaisSPT_ e _AtributosPremissas_**Origem**. Em _AtributosOperacionaisSPT_ constam os atributos operacionais calculados pelo programa, seja por: pré-processamento a partir dos atributos premissa em _DadosEntrada_**Nome**, ou para complementar os dados fornecidos pelo usuário. Em _AtributosPremissas_**Origem** constam os arquivos premissa fornecidos pelo programa (quando ausentes em _DadosEntrada_**Nome**) para o calculo de algum atributo operacional. A **Origem** pode ser **SPT**, quando as premissas foram automaticamente geradas pelo programa, ou **NEWAVE**, **DECOMP**, **DESSEM** quando obtidas dos decks dos respectivos modelos. 
+
+Em uma **conversão de dados**, os seguintes diretórios são criados dentro de _DadosEntrada_**Nome**:
 * O diretório _\Otimizacao\AtributosPremissas_**Tipo**. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional contidos no diretório _DadosEntrada_.
 * Se a geração do processo estocástico for finalizada, seus arquivos estarão no diretório _\ProcessoEstocasticoHidrologico_. Além disso, os dados utilizados como premissa para sua geração estarão em _\Otimizacao\AtributosPremissas_**Tipo**_\ProcessoEstocasticoHidrologico_
 
