@@ -44,14 +44,14 @@ A partir do diretório raíz é chamado o executável do modelo SPTcpp e são pa
 No diretório _DadosEntrada_**Nome** estão presentes todos os arquivos do tipo Operacional, que são os arquivos que entram diretamente no modelo matemático de otimização. Além destes arquivos, outros diretórios podem estar contidos: Otimizaçao, Simulacao e ProcessoEstocasticoHidrologico. Nos diretórios Otimizacao/Simulacao (depende do tipo de execução) podem estar compreendidos outros diretórios: _AtributosPremissasSPT_, _AtributosOperacionaisSPT_ e _AtributosPremissasTipo_. Os arquivos contidos nestes diretórios também dependem se é uma conversão de dados ou otimização de um problema. 
 
 Em uma **conversão de dados**, os seguintes diretórios são criados dentro de _DadosEntrada_**Nome** :
-* O diretório _Otimizacao\AtributosPremissas_**Tipo**. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional contidos no diretório _DadosEntrada_.
-* Se a geração do processo estocástico for finalizada, seus arquivos estarão diretório _\ProcessoEstocasticoHidrologico_. Além disso, os dados utilizados como premissa para sua geração estarão em _Otimizacao\AtributosPremissas_**Tipo**_\ProcessoEstocasticoHidrologico_
+* O diretório _\Otimizacao\AtributosPremissas_**Tipo**. Neste diretório, estão todos os arquivos do tipo Premissa utilizados no cálculo dos arquivos do tipo Operacional contidos no diretório _DadosEntrada_.
+* Se a geração do processo estocástico for finalizada, seus arquivos estarão diretório _\ProcessoEstocasticoHidrologico_. Além disso, os dados utilizados como premissa para sua geração estarão em _\Otimizacao\AtributosPremissas_**Tipo**_\ProcessoEstocasticoHidrologico_
 
 Em uma **otimização/simulação de estudos**, os seguintes diretórios são criados:
 * São gerados os diretórios _Otimizacao\AtributosPremissasSPT_ e _Otimizacao\AtributosOperacionaisSPT_. Estes diretórios terão arquivos do tipo premissa e do tipo operacional que não entram diretamente no modelo de otimização. 
 * Se um novo processo estocástico for instanciado, ele será alocado em Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico.
 
-> Para a formulação do problema, o modelo lê apenas os dados do tipo operacional contidos no diretório _DadosEntrada_**Nome**, além do processo estocástico no diretório _\ProcessoEstocasticoHidrologico_. Qualquer informação
+> Para a formulação do problema, o modelo lê apenas os dados do tipo operacional contidos no diretório _DadosEntrada_**Nome**, além do processo estocástico no diretório _\ProcessoEstocasticoHidrologico_. Qualquer informação dentro dos diretórios internos não é lida.
 
 ## DadosSaida
 No diretório _DadosSaida_**Nome** estão presentes arquivos de saída gerados pelo modelo. A depender do tipo de execução (otimização ou simulação), são criados os diretórios _Otimizacao_ e _Simulacao_
