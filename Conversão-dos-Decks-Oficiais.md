@@ -111,6 +111,10 @@ Para se realizar a pré-configuração no momento da conversão de dados o usuá
 ![dados_preconfig_RS](https://user-images.githubusercontent.com/72265173/169287915-57f9ba4f-3a44-43bb-828d-c2e9247c82f3.png)
 
 3. Realizar a conversão dos dados.
+
+
+***
+
 ## Exemplo de implementação
 Um ponto crucial da pré-configuração é o acoplamento temporal entre as informações. Para exemplificar isso, supõe-se que usuário deseja converter um deck do NW de 01/2020 e utilizar como pré-configuração a REV0 de 01/2020. Fica à sua escolha definir quais arquivos vão entrar e como alterá-los. Considera-se que o usuário irá inserir o parque hidráulico do CP e o pré-despacho das usinas termelétricas GNL. É importante notar que a data inicial da REV0 do mês em questão é 28/12/2019, sendo assim, deve-se fazer o acoplamento temporal entre as datas inicias dos dois modelos. 
 
