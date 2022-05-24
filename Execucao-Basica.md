@@ -56,14 +56,14 @@ Em uma **otimização/simulação de estudos**, os seguintes diretórios são cr
 ## DadosSaida
 No diretório _DadosSaida_**Nome** estão presentes arquivos de saída gerados pelo modelo. A depender do tipo de execução (otimização ou simulação), são criados os diretórios _Otimizacao_ e _Simulacao_. 
 
-Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos resultado_por_iteracao.csv e custos_inferior_e_superior.csv.
+Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos resultado_por_iteracao.csv e custos_inferior_e_superior.csv. Além disso, ao fim de cada iteração é impresso o diretório (_\IdIteracao_**X**), ao qual contém diversas informações relacionadas às etapas _forward_ e _backward_. As informações impressas aqui dependem de diversas _flags_ setadas nos dados de entrada.
 
-Os principais diretórios e arquivos criados durante uma **otimização** são:
-*  a
-*  b
 
-No caso de uma **simulação**, são criados os seguintes diretórios:
-*  c
-*  d
+![dados_saida](https://user-images.githubusercontent.com/72265173/170063311-640cdb2c-50d3-40f8-8e33-7e6fc53c2e16.png)
+
+
+Se o tipo de execução for **otimização e simulação**, no diretório _\Otimização\IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório _\Otimização\IdIteracao_**N+1** estarão os resultados da simulação.
+
+No caso de uma simulação, os resultados estarão no diretório _\Simulacao\IdIteracao_0_.
 
 
