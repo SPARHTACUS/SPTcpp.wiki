@@ -58,7 +58,7 @@ Para maximizar a performance computacional no caso da PDDE, o programa determina
 Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 
 * Ao se realizar a otimização de um estudo, o primeiro procedimento que o modelo faz é montar o modelo de otimização;
-* Se o usuário setou a iteração inicial como 0, o modelo faz uma simulação inicial e posteriormente começa as iterações;
+* Se o usuário setou a iteração inicial como 0, o modelo faz uma simulação inicial com todos os cenários e posteriormente começa as iterações;
 * Ao final de cada iteração, é impresso na tela o tempo médio do solver no forward e backward, o custo superior e inferior, brecha de otimalidade e o tempo da iteração e o tempo total de otimização;
 * Se o tipo de estudo for otimização e simulação, ao terminar as iterações no processo de otimização, o modelo importa os cortes automaticamente e faz a simulação do modelo. Resultados de tempo e custos são exibidos;
 * Ao final da execução, o tempo total de otimização e de execução é mostrado e o modelo é encerrado.
