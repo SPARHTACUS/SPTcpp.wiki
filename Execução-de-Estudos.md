@@ -2,32 +2,32 @@
 
 Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. 
 
-> É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um path nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+> O usuário pode adicionar um diretório contendo o executável do SPTcpp como um path nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 O procedimento de execução de um estudo é realizado no Windows, mas os passos são semelhantes no Linux.
 
-**1.** O diretório com os dados do estudo deve ser nomeado como DadosEntrada**NOME**. 
+**1.** O diretório com os dados do estudo é _DadosEntrada_**Nick**.
 
 
 ![dadosMP](https://user-images.githubusercontent.com/72265173/169831357-94677686-f2a5-4f62-8768-b5cc9c59d938.png)
 
 
 
-**2.** A partir do diretório raíz, chamar o MPIEXEC, o executável do SPTcpp e passar os seguintes argumentos:
+**2.** A partir do diretório raíz, chamar o MPIEXEC apontando para o executável do SPTcpp e passar os seguintes argumentos:
 
   ```
-    $ mpiexec.exe -n X SPTWIN_app.exe -nick NOME
+    $ mpiexec.exe -n X SPTWIN_app.exe -nick NICK
   ```  
-> O argumento que acompanha -n **X** é o número de processos que o usuário deseja utilizar para realizar a execução do problema. No caso de um problema determinístico, esse número deve ser 1.
+> O valor *X* que acompanha o argumento `-n` é o número de processos paralelos na resolução do problema. No caso de um problema determinístico, qualquer valor acima de 1 não surtirá efeito na resolução do problema.
 
-> O argumento que acompanha -nick **NOME** é o nome do estudo em questão.
+> O valor **NICK** que acompanha o argumento `-nick` é o apelido do estudo.
 
 
 ***
 
 
 ## Otimização, Simulação e Cortes
-Em relação à execução do estudo, o SPTcpp possibilita ao usuário escolher entre as opções:
+Em relação ao tipo do estudo, o SPTcpp possibilita ao usuário escolher entre as opções:
 * Apenas otimização (otimizacao)
 * Otimização e simulação (otimizacao_e_simulacao)
 * Apenas simulação (simulacao)
