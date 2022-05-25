@@ -36,9 +36,9 @@ A escolha é feita se alterando o atributo _tipo_estudo_ do arquivo **DADOS_AttC
 
 > Na verdade, muitas parametrizações do estudo são feitas alterando-se atributos do arquivo **DADOS_AttComumOperacional.csv**.
 
-No caso de simulação o usuário deve informar o diretório dos cortes no atributo _diretorio_importacao_cortes_. O usuário também pode importar cortes quando fazer a otimização do problema.
+No caso de simulação o usuário deve informar o diretório dos cortes no atributo _diretorio_importacao_cortes_ de **DADOS_AttComumOperacional.csv**. O usuário também pode importar cortes na otimização do problema, muito útil em caso de retomada do programa após um desligamento não programado, por exemplo.
 
-Em uma execução em cadeia de cada uma das etapas de planejamento, o usuário pode fazer o acoplamento entre elas acoplando os cortes gerados e inserir o diretório no atributo _diretorio_importacao_pos_estudo_
+Em uma execução em cadeia das etapas de planejamento, o usuário pode fazer o acoplamento entre elas apontando o diretório de cortes gerados pela etapa seguinte no atributo _diretorio_importacao_pos_estudo_ de **DADOS_AttComumOperacional.csv**. O modelo SPTcpp comporta o acoplamento estático (resolução uma por vez) e dinâmico (resolução simultânea) das etapas do planejamento eletroenergético.
 
 
 ***
@@ -49,6 +49,8 @@ O usuário tem liberdade para alterar vários atributos relacionados à otimiza�
 * Número máximo de iterações, feita no atributo _numero_maximo_iteracoes_;
 * Diversas _flags_, como imprimir os problemas de otimização de cada iteração e estágio (_imprimir_solver_), imprimir os cortes de cada iteração (imprimir_corte_por_iteracao), remover cortes dominados (_remover_cortes_dominados_), entre outros.
  
+Para maximizar a performance computacional no caso da PDDE, o programa determina automaticamente os cenários a serem visitados nas etapas forward do algoritmo com base no número total de cenários (atributo _numero_cenarios_), número máximo de iterações (atributo _numero_maximo_iteracoes_) e número de processadores a serem utilizados na paralelização. Ex.: Para _numero_cenarios_ = 9000 cenários distintos a serem visitados pelo algoritmo, 45 iterações e 10 processadores, o programa visitará 200 dos 9000 cenários a cada etapa _forward_ (e _backward_). Caso se utilizem 6 processadores, o programa visitará 198 cenários nas etapas forwards das 44 iterações iniciais e 288 cenários na iteração final.
+> Caso o atributo _visitar_todos_cenarios_por_iteracao_ = sim, todos os 9000 cenários do exemplo acima seriam visitados a cada etapa _forward_.
 
 ***
 
@@ -118,4 +120,3 @@ Ao se executar o modelo, uma nova árvore de cenários será criada e a simulaç
 Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **varPHDISP_4_primal**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período. No detalhe, o despacho da UHE de id 1 em 2 cenários gerados na simulação.
 
 ![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
-
