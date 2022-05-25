@@ -12,21 +12,27 @@ De maneira geral, o fluxograma segue da seguinte maneira:
 
 > Se não possuir os dados de entrada no formato do SPT, é necessário realizar a [conversão](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#convers%C3%A3o-dos-decks-oficiais) do deck oficial.
 
-> No momento da conversão dos dados, é possível alterar e adicionar dados extras a partir de um diretório de pré-configuração. Através dele é possível sobrescrever arquivos e até mesmo inserir o parque hidrelétrico de etapas de menor horizonte de planejamento. Na [pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o), o usuário pode alterar a decomposição do problema, alterar o número de estágios, data inicial, entre outros atributos. No entanto, estes dados também podem ser alterados nos arquivos gerados da conversão do deck. 
+> No momento da conversão dos dados, é possível alterar e adicionar dados extras a partir de um diretório de pré-configuração. Através dele é possível sobrescrever arquivos e até mesmo inserir o parque hidrelétrico de etapas de menor horizonte de planejamento. 
+> Na [pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o), o usuário pode alterar a decomposição do problema, alterar o número de estágios, data inicial, entre outros atributos. No entanto, estes dados também podem ser alterados nos arquivos gerados da conversão do deck. 
 
 > Além disso, no âmbito do Curto Prazo, [dados adicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais) podem ser incluídos. 
 
 > Ao longo da conversão os dados são impressos em um diretório específico. Após a conversão, o modelo pode ser executado em sequência ou não. O deck convertido pode ser facilmente acessado e devidas parametrizações nos dados de entrada podem ser feitas antes da execução de um estudo.
 
-> Com os dados prontos, o usuário pode [executar o modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%B5es#execu%C3%A7%C3%A3o-de-casos), sendo possível paralelizar a resolução do problema via _Message Passing Interface_ (MPI).
-
 Uma vez estabelecidos os dados oficiais e de pré-configuração, na pratica, ao chamar o SPT, o usuário pode optar por uma das seguintes opções:
 
-* Conversão do Deck oficial para o formato SPT e execução do modelo em seguida. Os arquivos oficiais devem estar no diretório _DadosEntrada_**DECK** e o seguinte argumento repassado na chamada do programa `-nick DECK` (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**).
-* Apenas a conversão dos Decks oficiais para o formato utilizado pelo SPT. Nesse caso os arquivos oficiais devem estar no diretório _DadosEntrada_**DECK** e os seguintes argumentos repassados na chamada do programa `-nick DECK` (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**) e `-stop 1` para a parada do programa após a conversão.  
+* Conversão do Deck oficial para o formato SPT e execução do modelo em seguida. Os arquivos oficiais devem estar no diretório _DadosEntrada_**DECK** e o seguinte argumento repassado na chamada do programa `-deck DECK` (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**).
+* Apenas a conversão dos Decks oficiais para o formato utilizado pelo SPT. Nesse caso os arquivos oficiais devem estar no diretório _DadosEntrada_**DECK** e os seguintes argumentos repassados na chamada do programa `-deck DECK` (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**) e `-stop 1` para a parada do programa após a conversão.  
 * Executar o estudo, no caso de já possuir os dados de entrada no formato SPT. Para isso, basta chamar o executável do programa que os dados no formato SPT serão lidos do diretório _DadosEntrada_.
 
-O nome do diretório _DadosEntrada_ dos arquivos no formato SPT pode ser incrementado com um apelido, conforme apresentado na seção seguinte. 
+> O nome do diretório _DadosEntrada_ dos arquivos no formato SPT pode ser incrementado com um apelido, conforme apresentado na seção seguinte. 
+
+Com os dados prontos, o usuário pode [executar o modelo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos), sendo possível paralelizar a resolução do problema via _Message Passing Interface_ (MPI) conforme:
+
+**Exemplo chamada MPIEXEC para paralelização em 10 processadores:**
+* Windows: `mpiexec -n 10 SPTWIN.exe`
+* Linux: `mpiexec -np 10 SPTLNX`
+
 
 # Organização dos Diretórios
 
