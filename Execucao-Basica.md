@@ -4,9 +4,9 @@ O modelo SPTcpp usa como referência os Decks dos modelos oficiais disponibiliza
 
 Em [sparhtacus.com/decks](https://sparhtacus.com/decks) são disponibilizados decks (datasets, dados de entrada) no formato SPT para o usuário realizar a execução de estudos. 
 
-Para uma execução do modelo, o fluxograma abaixo ilustra as opções do usuário: 
-
-<img src="https://user-images.githubusercontent.com/72265173/167463120-a0354ab3-0a2e-4b4b-8260-99156f9f45f5.PNG" width="699" height="407">
+Para uma execução do modelo, o fluxograma abaixo ilustra as opções do usuário:
+ 
+![fluxograma](https://user-images.githubusercontent.com/11076274/171036152-8b14e0a5-e6eb-4bdf-86e1-336c9ea79329.png)
 
 De maneira geral, o fluxograma segue da seguinte maneira: 
 
