@@ -12,15 +12,15 @@ O processo para realizar a conversão será exemplificado a seguir utilizando o 
 **1.** Os DECKs do NEWAVE, DECOMP e DESSEM podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos;
 
 
-**2.** A partir de um diretório raíz, criar um diretório chamado DadosEntrada**MODELO**. Onde MODELO é o tipo do deck (NEWAVE, DECOMP e DESSEM). Caso a conversão for de dados do NEWAVE, o nome deste diretório é DadosEntradaNEWAVE. Neste diretório, alocar os arquivos baixados;
+**2.** A partir de um diretório raíz, criar um diretório chamado DadosEntrada**DECK** - em que DECK é o tipo do deck (NEWAVE, DECOMP e DESSEM). Caso a conversão for de dados do NEWAVE, o nome deste diretório é DadosEntradaNEWAVE. Neste diretório, alocar os arquivos baixados;
 
-> Na conversão de um deck do Decomp, são necessários dois arquivos adicionais obrigatórios: patamar.dat (retirado de qualquer deck do NEWAVE do mesmo ano) e CadUsH.csv. Para obter este último, é necessário baixar o executável **hydroedit.exe**, disponibilizado pela [CCEE](https://www.ccee.org.br/portal/faces/pages_publico/o-que-fazemos/como_ccee_atua/precos/deck_de_precos?_afrLoop=47783447843288&_adf.ctrl-state=uv4skx8ns_96#!%40%40%3F_afrLoop%3D47783447843288%26_adf.ctrl-state%3Duv4skx8ns_100). Deste executável é possível gerar o arquivo mencionado ao se inserior o arquivo HIDR.dat como dado de entrada.
+> Na conversão de um deck do DECOMP, são necessários dois arquivos adicionais obrigatórios: patamar.dat (retirado de qualquer deck do NEWAVE do mesmo ano) e CadUsH.csv. Para obter este último, é necessário baixar o executável **hydroedit.exe**, disponibilizado pela [CCEE](https://www.ccee.org.br/portal/faces/pages_publico/o-que-fazemos/como_ccee_atua/precos/deck_de_precos?_afrLoop=47783447843288&_adf.ctrl-state=uv4skx8ns_96#!%40%40%3F_afrLoop%3D47783447843288%26_adf.ctrl-state%3Duv4skx8ns_100). Deste executável é possível gerar o arquivo mencionado ao se inserior o arquivo HIDR.dat como dado de entrada.
 
 **3.** A partir do diretório raíz, chamar o modelo SPTcpp e passar os seguintes argumentos:
   ```
-    $ SPTWIN_APP.exe -nick NOME -deck TIPO -stop F
+    $ SPTWIN_APP.exe -nick NOME -deck DECK -stop F
   ```  
-> O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NOME** e o DadosSaida**NOME**
+> O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NICK** e o DadosSaida**NICK**
 
 > O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. **NEWAVE** ou **NW**, **DECOMP** ou **DC** e **DESSEM** ou **DS**.
 
@@ -101,7 +101,7 @@ Outro ponto relevante na pré-configuração do MP é a informação de pré-des
 Para se realizar este procedimento, os arquivos a serem inseridos devem já estar no formato do modelo SPTcpp. Para se realizar a inserção do parque hidrelétrico, é necessário que na conversão do deck de CP, os [dados adicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais) de vazão tenham sido inseridos, para que o arquivo com o histórico de vazões do parque seja gerado.
 
 Para se realizar a pré-configuração no momento da conversão de dados o usuário deve seguir os seguintes passos:
-1. No diretório raíz criar um diretório nomeado “DadosEntrada**NOME**_PRECONFIG” (não é case sensitive);
+1. No diretório raíz criar um diretório nomeado “DadosEntrada**NICK**_PRECONFIG” (não é case sensitive);
 
 ![dir_preconfig](https://user-images.githubusercontent.com/72265173/168096817-4dc638c4-4d70-4cbb-ab97-0b75fdb7da07.PNG)
 
