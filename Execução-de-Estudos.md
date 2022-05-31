@@ -135,7 +135,7 @@ Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente
 
 ![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
 
-# Impressão de Subproblemas de Programação matemática
+# Impressão de Subproblemas de Programação Matemática
 
 O SPTcpp foi concebido de maneira a ser completamente "auditável" em relação à formulação e resultados dos subproblemas de programação matemática. Inclusive, nesse contexto, pode-se dizer que há certo comprometimento de performance computacional do programa em detrimento à transparência dada ao processo de resolução. Isso porque os problemas de otimização são formulados de maneira extensa, com dois objetivos:
 * A visualização direta dos valores dos atributos operacionais na formulação do problema (sem pré-processamento de informações após a leitura dos arquivos);
