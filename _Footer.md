@@ -1,3 +1,1 @@
-Contato - 
-
-Todos os direitos reservados.
+sparhtacus.com
