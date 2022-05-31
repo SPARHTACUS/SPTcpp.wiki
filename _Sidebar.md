@@ -35,6 +35,7 @@
 
   * [Simulação de um Estudo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#simula%C3%A7%C3%A3o-de-um-estudo)
 
+  * [Impressão Resolvedores Programação Matemática](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#simula%C3%A7%C3%A3o-de-um-estudo)
 
 
 
