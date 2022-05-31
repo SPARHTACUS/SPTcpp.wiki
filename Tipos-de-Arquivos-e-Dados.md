@@ -5,7 +5,10 @@ Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podend
 
 Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020 ou jan/2020. Ao se abrir e salvar o arquivo no Excel, ele muda a data automaticamente para jan/20. Esse formato, jan/20 não é suportado pelo modelo, pois o ano só possui 2 dígitos. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
 
-> **DICA**: Todo nome de atributo que inicia em verbo no infinitivo, ex. _visitar_todos_cenarios_por_iteracao_, é um atributo booleano e pode receber os valores: 0 **ou** 1, sim **ou** nao, s **ou** n, yes **ou** no, y **ou** n. 
+> **DICAS**:
+> * Todo nome de atributo que inicia em verbo no infinitivo, ex. _visitar_todos_cenarios_por_iteracao_, é um atributo booleano e pode receber os valores: 0 **ou** 1, sim **ou** nao, s **ou** n, yes **ou** no, y **ou** n.
+> * A leitura do programa não é _case sensitive_, logo o programa reconhecerá o atributo _visitar_todos_cenarios_por_iteracao_ estrito de diferentes formas, como _Visitar_Todos_cenarios_por_Iteracao_ e _VISITAR_TODOS_CENARIOS_POR_ITERACAO_. 
+
 
 ## Operacional e Premissa
 
