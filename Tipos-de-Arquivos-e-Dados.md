@@ -5,6 +5,8 @@ Os arquivos de entrada e saída do modelo SPTcpp são todos do tipo .csv, podend
 
 Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato da data. Por exemplo: o padrão do formato da data utilizado no SPARHTACUS é 01/2020 ou jan/2020. Ao se abrir e salvar o arquivo no Excel, ele muda a data automaticamente para jan/20. Esse formato, jan/20 não é suportado pelo modelo, pois o ano só possui 2 dígitos. Sendo assim, é necessário se atentar neste ponto, pois ele não irá fazer a execução do modelo com os dados neste formato.
 
+> **DICA**: Todo nome de atributo que inicia em verbo no infinitivo, ex. _visitar_todos_cenarios_por_iteracao_, é um atributo booleano e pode receber os valores: 0 **ou** 1, sim **ou** nao, s **ou** n, yes **ou** no, y **ou** n. 
+
 ## Operacional e Premissa
 
 Uma das maiores dificuldades na adoção de modelos computacionais de alta complexidade, como o caso do SPARHTACUS II, está na validação dos cálculos realizados. Por esse motivo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
