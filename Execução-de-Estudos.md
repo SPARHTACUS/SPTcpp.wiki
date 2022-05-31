@@ -26,7 +26,7 @@ O procedimento de execução de um estudo é realizado no Windows, mas os passos
 ***
 
 
-## Otimização, Simulação e Cortes
+## Otimização e Simulação
 Em relação ao tipo do estudo, o SPTcpp possibilita ao usuário escolher entre as opções:
 * Apenas otimização (otimizacao)
 * Otimização e simulação (otimizacao_e_simulacao)
@@ -134,3 +134,19 @@ Ao se executar o modelo, uma nova árvore de cenários será criada e a simulaç
 Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **varPHDISP_4_primal**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período. No detalhe, o despacho da UHE de id 1 em 2 cenários gerados na simulação.
 
 ![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
+
+# Impressão de Subproblemas de Programação matemática
+
+O SPTcpp foi concebido de maneira a ser completamente "auditável" em relação à formulação e resultados dos subproblemas de programação matemática. Inclusive, nesse contexto, pode-se dizer que há certo comprometimento de performance computacional do programa em detrimento à transparência dada ao processo de resolução. Isso porque os problemas de otimização são formulados de maneira extensa, com dois objetivos:
+* A visualização direta dos valores dos atributos operacionais na formulação do problema (sem pré-processamento de informações após a leitura dos arquivos);
+* A impressão com resultados oriundos diretamente dos resolvedores do problema (sem pós-processamento de informações após a obtenção dos resultados dos resolvedores). Conforme ilustrado na figura anterior, perceba que o nome dos diretórios e arquivos das variáveis é idêntico ao nome utilizado na formulação do problema.
+
+**Exemplo Médio prazo**
+
+Em uma execução de validação de resultados:
+* Para imprimir a formulação geral dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_solver_ deve receber _sim_.
+* Para imprimir os resultados dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_resultado_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _forward_ e o atributo _imprimir_resultado_por_estagio_por_cenario_por_realizacao_ deve receber _sim_ para impressão dos resultados da etapa _backward_.
+
+> Dependendo do número de cenários, aberturas e estágios do problema, a impressão da formulação e de todos os resultados dos resolvedores de programação matemática pode consumir um gigantesco espaço em disco.
+
+Outros atributos também podem ser ativados para um maior detalhamento da resolução do problema, como: _imprimir_estado_por_iteracao_, _imprimir_corte_por_iteracao_ e _imprimir_selecao_corte_por_iteracao_ (no caso da utilização de seleção de cortes).
