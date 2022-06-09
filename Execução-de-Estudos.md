@@ -2,9 +2,9 @@
 
 Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. 
 
-> O usuário pode adicionar um diretório contendo o executável do SPTcpp como um path nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+> Como sugestão, o usuário pode adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
-O procedimento de execução de um estudo é realizado no Windows, mas os passos são semelhantes no Linux.
+O procedimento de execução de um estudo é realizado no Windows, mas os passos são análogos no Linux.
 
 **1.** O diretório com os dados do estudo é _DadosEntrada_**Nick**.
 
@@ -32,7 +32,7 @@ Em relação ao tipo do estudo, o SPTcpp possibilita ao usuário escolher entre 
 * Otimização e simulação (otimizacao_e_simulacao)
 * Apenas simulação (simulacao)
 
-A escolha é feita se alterando o atributo _tipo_estudo_ do arquivo **DADOS_AttComumOperacional.csv**, devendo passar o dado indicado acima entre parênteses.
+A escolha é feita se alterando o atributo _tipo_estudo_ do arquivo **DADOS_AttComumOperacional.csv**, devendo ser passado o dado indicado acima entre parênteses.
 
 > Na verdade, muitas parametrizações do estudo são feitas alterando-se atributos do arquivo **DADOS_AttComumOperacional.csv**.
 
@@ -89,7 +89,7 @@ Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos 
 *  HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo 
 
 > Esses arquivos são criados ao se converter um deck do Newave ou do Decomp. 
-> Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada\Otimizacao\AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida\Otimizacao\AcoplamentoPosEstudo. Entretanto, dados adicionais de vazão devem ter sido utilizados no momento da conversão do deck oficial através do diretório de [DadosAdicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais).
+> Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada\Otimizacao\AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida\Otimizacao\AcoplamentoPosEstudo. Entretanto, as mesmas usinas devem ser instanciadas no MP e no CP, através da [Pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o)  Além disso, dados adicionais de vazão devem ter sido utilizados no momento da conversão do deck oficial através do diretório de [DadosAdicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais).
 
 Neste exemplo simples, deseja-se criar uma árvore de cenários com 5 períodos e 5 aberturas por período, sendo cada período do processo estocástico idêntico ao período de otimização do estágio. Dessa estrutura, serão sorteados **100 cenários** a serem percorridos pelo algoritmo **ao longo de 5 iterações** (nesse caso, 20 cenários _forward_ por iteração). Além disso, a vazão afluente do processo estocástico será gerada por bacia hidrográfica (Variável Aleatória) e decomposta em afluência incremental (Variável Aleatória Interna) para cada hidrelétrica do sistema. O deck utilizado será o NW052022. Para parametrizar esta árvore, o usuário deve:
 * No arquivo **DADOS_AttComumOperacional**:
@@ -134,6 +134,14 @@ Ao se executar o modelo, uma nova árvore de cenários será criada e a simulaç
 Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **varPHDISP_4_primal**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período. No detalhe, o despacho da UHE de id 1 em 2 cenários gerados na simulação.
 
 ![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
+
+# Acoplamento entre as Etapas de Planejamento
+
+O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio e curto prazo (análogo para outros acoplamentos):
+1. Supondo um deck do CP com início em janeiro, os cortes do MP do mês de março devem ser utilizados;
+2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
+![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
+3. 
 
 # Impressão de Subproblemas de Programação Matemática
 
