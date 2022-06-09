@@ -64,7 +64,7 @@ Com o deck _DadosEntrada_**MP** pronto, os seguintes diretórios serão criados 
 ## DadosSaida
 No diretório _DadosSaida_**NICK** estão presentes arquivos de saída gerados pelo modelo. A depender do tipo de estudo (otimização e/ou simulação), são criados os diretórios _Otimizacao_ e/ou _Simulacao_. 
 
-Ao se executar o modelo, nestes subdiretórios são impressos primeiramente os arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos resultado_por_iteracao.csv e custos_inferior_e_superior.csv. Além disso, ao fim de cada iteração é impresso o diretório (_\IdIteracao_**X**), ao qual contém diversas informações relacionadas às etapas _forward_ e _backward_. As informações impressas aqui dependem de diversas _flags_ setadas nos dados de entrada.
+Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos_resultado_por_iteracao.csv_ e _custos_inferior_e_superior.csv_. Além disso, ao fim de cada iteração é criado o diretório (_\IdIteracao_**X**), ao qual contém informações relacionadas às etapas _forward_ e _backward_. As informações impressas aqui dependem de _flags_ setadas nos dados de entrada.
 
 
 ![dados_saida](https://user-images.githubusercontent.com/72265173/170063311-640cdb2c-50d3-40f8-8e33-7e6fc53c2e16.png)
