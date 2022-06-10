@@ -148,6 +148,7 @@ A seguir é demonstrado como realizar o acoplamento estático entre as etapas de
 
 1. É necessário ter o acoplamento temporal entre as informações, portanto, os cortes do MP referentes ao período seguinte ao último período de otimização do CP devem ser utilizados, neste caso os cortes do mês de março;
 2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
+
 ![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
 
 3. Em posse dos arquivos ajustados, inserir o endereço do diretório no atributo _diretorio_importacao_pos_estudo_ do arquivo **DADOS_AttComumOperacional**.
