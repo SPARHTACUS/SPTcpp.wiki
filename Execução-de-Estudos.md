@@ -2,7 +2,7 @@
 
 Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. 
 
-> Como sugestão, o usuário pode adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
+> Como sugestão, o usuário pode adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente para facilitar na hora de chamá-lo.
 
 O procedimento de execução de um estudo é realizado no Windows, mas os passos são análogos no Linux.
 
@@ -138,10 +138,16 @@ Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente
 # Acoplamento entre as Etapas de Planejamento
 
 O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio e curto prazo (análogo para outros acoplamentos):
-1. Supondo um deck do CP com início em janeiro, os cortes do MP do mês de março devem ser utilizados;
+
+1. Supondo decks de médio (horizonte do Newave) e curto prazo (horizonte do Decomp) com início em janeiro, os cortes do MP referentes ao período seguinte ao último período do CP devem ser acoplados, neste caso os cortes do mês de março;
 2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
+
 ![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
-3. 
+
+3. É necessário ter compatibilidade entre os dados de entrada e os cortes. Caso CP seja decomposto em três estágios, o estágio indicado no arquivo de cortes também deve ser 3.
+
+
+ 
 
 # Impressão de Subproblemas de Programação Matemática
 
