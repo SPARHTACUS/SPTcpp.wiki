@@ -16,7 +16,7 @@ O procedimento de execução de um estudo é realizado no Windows, mas os passos
 **2.** A partir do diretório raíz, chamar o MPIEXEC apontando para o executável do SPTcpp e passar os seguintes argumentos:
 
   ```
-    $ mpiexec.exe -n X SPTWIN_app.exe -nick NICK
+    mpiexec.exe -n X SPTWIN_app.exe -nick NICK
   ```  
 > O valor *X* que acompanha o argumento `-n` é o número de processos paralelos na resolução do problema. No caso de um problema determinístico, qualquer valor acima de 1 não surtirá efeito na resolução do problema.
 
@@ -27,7 +27,7 @@ O procedimento de execução de um estudo é realizado no Windows, mas os passos
 
 
 ## Otimização e Simulação
-Em relação ao tipo do estudo, o SPTcpp possibilita ao usuário escolher entre as opções:
+Em relação ao tipo de execução, o SPTcpp possibilita ao usuário escolher entre:
 * Apenas otimização (otimizacao)
 * Otimização e simulação (otimizacao_e_simulacao)
 * Apenas simulação (simulacao)
@@ -122,10 +122,15 @@ Devido à quantidade de informação associada aos cenários hidrológicos de es
 Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida\Otimizacao\IdIteracao**X**\Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
 
 Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Estes cenários serão sorteados de uma árvore com 2000 aberturas por estágio. Para isso, os seguintes passos devem ser seguidos:
+**DADOS_AttComumOperacional**
+* Alterar o _tipo_estudo_ para _simulação_;
+* Colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_;
+* Alterar o _numero_cenarios_ para _2000_;
+* Definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado;
+* Deve-se alterar as sementes de criação da árvore de cenários através dos atributos _semente_espaco_amostral_geracao_cenario_hidrologico_ e _semente_geracao_cenario_hidrologico_.
 
-* No arquivo **DADOS_AttComumOperacional** alterar o _tipo_estudo_ para _simulação_, colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_, alterar o _numero_cenarios_ para _2000_, definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado. Deve-se alterar as sementes de criação da árvore de cenários através dos atributos _semente_espaco_amostral_geracao_cenario_hidrologico_ e _semente_geracao_cenario_hidrologico_;
-
-* No arquivo **DADOS_AttVetorOperacional_PorIdEstagio** alterar o atributo _numero_aberturas_ para 2000.
+**DADOS_AttVetorOperacional_PorIdEstagio** 
+* Alterar o atributo _numero_aberturas_ para 2000 em cada período.
 
 Ao se executar o modelo, uma nova árvore de cenários será criada e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório _DadosSaida\Simulacao\IdIteracao0\Forward\Resultados\geral_. Os diretórios presentes neste endereço são mostrados a seguir:
 
@@ -137,17 +142,17 @@ Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente
 
 # Acoplamento entre as Etapas de Planejamento
 
-O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio e curto prazo (análogo para outros acoplamentos):
+O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. 
 
-1. Supondo decks de médio (horizonte do Newave) e curto prazo (horizonte do Decomp) com início em janeiro, os cortes do MP referentes ao período seguinte ao último período do CP devem ser acoplados, neste caso os cortes do mês de março;
+A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio (horizonte do Newave) e curto prazo (horizonte do Decomp), sendo análogo para acoplamentos de outras etapas. Supondo decks de MP e CP com início em janeiro:
+
+1. É necessário ter o acoplamento temporal entre as informações, portanto, os cortes do MP referentes ao período seguinte ao último período de otimização do CP devem ser utilizados, neste caso os cortes do mês de março;
 2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
-
 ![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
 
-3. É necessário ter compatibilidade entre os dados de entrada e os cortes. Caso CP seja decomposto em três estágios, o estágio indicado no arquivo de cortes também deve ser 3.
+3. Em posse dos arquivos ajustados, inserir o endereço do diretório no atributo _diretorio_importacao_pos_estudo_ do arquivo **DADOS_AttComumOperacional**.
 
 
- 
 
 # Impressão de Subproblemas de Programação Matemática
 
