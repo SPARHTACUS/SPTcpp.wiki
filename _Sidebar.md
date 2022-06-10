@@ -33,6 +33,9 @@
 
   * [Gerando Novo Processo Estocástico](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#gerando-novo-processo-estoc%C3%A1stico)
 
+  * [Acoplamento entre as Etapas de Planejamento](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#acoplamento-entre-as-etapas-de-planejamento)
+
+
   * [Simulação de um Estudo](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#simula%C3%A7%C3%A3o-de-um-estudo)
 
   * [Impressão Resolvedores Programação Matemática](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#impress%C3%A3o-de-subproblemas-de-programa%C3%A7%C3%A3o-matem%C3%A1tica)
