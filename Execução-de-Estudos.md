@@ -117,11 +117,28 @@ Devido à quantidade de informação associada aos cenários hidrológicos de es
 
 > Para utilizar este mesmo processo estocástico em um outro problema, basta inserir o diretório ProcessoEstocasticoHidrologico dentro do diretório _DadosEntrada_ do problema de interesse. Entretanto, os parâmetros de solução do problema, como o atributo _numero_cenarios_, devem ser compatíveis com o número de cenários da árvore de cenários, caso contrário o modelo irá gerar (instanciar) um novo processo estocástico.
 
+***
+
+# Acoplamento entre as Etapas de Planejamento
+
+O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. 
+
+A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio (horizonte do Newave) e curto prazo (horizonte do Decomp), sendo análogo para acoplamentos de outras etapas. Supondo decks de MP e CP com início em janeiro:
+
+1. É necessário ter o acoplamento temporal entre as informações, portanto, os cortes do MP referentes ao período seguinte ao último período de otimização do CP devem ser utilizados, neste caso os cortes do mês de março;
+2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
+
+![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
+
+3. Em posse dos arquivos ajustados, inserir o endereço do diretório no atributo _diretorio_importacao_pos_estudo_ do arquivo **DADOS_AttComumOperacional**.
+
+***
 # Simulação de um Estudo
 
 Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida\Otimizacao\IdIteracao**X**\Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
 
 Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Estes cenários serão sorteados de uma árvore com 2000 aberturas por estágio. Para isso, os seguintes passos devem ser seguidos:
+
 **DADOS_AttComumOperacional**
 * Alterar o _tipo_estudo_ para _simulação_;
 * Colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_;
@@ -140,20 +157,8 @@ Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente
 
 ![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
 
-# Acoplamento entre as Etapas de Planejamento
 
-O SPTcpp possibilita dois tipos de acoplamento entre diferentes etapas de planejamento: estático e dinâmico. O primeiro deles segue o procedimento que atualmente é feito no setor: roda um problema de horizonte maior e acopla os cortes gerados com um problema de horizonte menor. O acoplamento dinâmico atualiza as funções de custo futuro e estados de maneira iterativa entre as diferentes etapas. 
-
-A seguir é demonstrado como realizar o acoplamento estático entre as etapas de médio (horizonte do Newave) e curto prazo (horizonte do Decomp), sendo análogo para acoplamentos de outras etapas. Supondo decks de MP e CP com início em janeiro:
-
-1. É necessário ter o acoplamento temporal entre as informações, portanto, os cortes do MP referentes ao período seguinte ao último período de otimização do CP devem ser utilizados, neste caso os cortes do mês de março;
-2. O nome dos arquivos de corte deve ser alterado, suprimindo o prefixo "IdEstagio_X_". A imagem abaixo mostra como fica o diretório de cortes:
-
-![image](https://user-images.githubusercontent.com/72265173/172939715-069dd2b1-4b1b-453d-aeb0-714204df0b86.png)
-
-3. Em posse dos arquivos ajustados, inserir o endereço do diretório no atributo _diretorio_importacao_pos_estudo_ do arquivo **DADOS_AttComumOperacional**.
-
-
+***
 
 # Impressão de Subproblemas de Programação Matemática
 
