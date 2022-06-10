@@ -140,7 +140,7 @@ Após realizar a otimização de um estudo, as políticas operativas (cortes) ob
 Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Estes cenários serão sorteados de uma árvore com 2000 aberturas por estágio. Para isso, os seguintes passos devem ser seguidos:
 
 **DADOS_AttComumOperacional**
-* Alterar o _tipo_estudo_ para _simulação_;
+* Alterar o _tipo_estudo_ para _simulacao_;
 * Colocar o diretório com os cortes no atributo _diretorio_importacao_cortes_;
 * Alterar o _numero_cenarios_ para _2000_;
 * Definir o atributo _tipo_processo_estocastico_hidrologico_ como desejado;
