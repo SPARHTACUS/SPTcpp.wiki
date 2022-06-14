@@ -1,6 +1,6 @@
 [![Sparhtacus](https://sparhtacus.com/wp-content/uploads/2020/12/spt-hzG.png)](https://sparhtacus.com/sobre/)
 
-O projeto SPARHTACUS II (**S**tochastic **P**rogramming **A**lgorithm fo**R** **H**ydro**T**ermal **A**llocation via **CU**ts and **S**ampling) foi um P&D ANEEL (PD-07427-0318/2018) desenvolvido pela Norus e pelo LABPLAN/UFSC e financiado pela Norte Energia S.A, em que resultou em um sistema computacional que incorpora técnicas de programação matemática para a resolução do problema do planejamento eletroenergético (programação hidrotérmica) brasileiro.
+O projeto SPARHTACUS II (**S**tochastic **P**rogramming **A**lgorithm fo**R** **H**ydro**T**ermal **A**llocation via **CU**ts and **S**ampling) foi um P&D ANEEL (PD-07427-0318/2018) desenvolvido pela Norus e pelo LABPLAN/UFSC e financiado pela Norte Energia S.A, contando com colaboração técnica do Operador Nacional do Sistema - ONS, em que resultou em um sistema computacional que incorpora técnicas de programação matemática para a resolução do problema do planejamento eletroenergético (programação hidrotérmica) brasileiro.
 
 Dentre os principais objetivos do projeto, podem-se destacar:
 * O desenvolvimento de modelo computacionais de alto desempenho e grande porte de programação estocástica multiestágio linear e programação determinística inteira-mista, em que decisões eletro-energéticas são tomadas ao se tratar todas as etapas de planejamento, incluindo a programação diária de maneira integrada.
