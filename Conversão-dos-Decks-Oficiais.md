@@ -18,7 +18,7 @@ O processo para realizar a conversão será exemplificado a seguir utilizando o 
 
 **3.** A partir do diretório raíz, chamar o modelo SPTcpp e passar os seguintes argumentos:
   ```
-    $ SPTWIN_APP.exe -nick NOME -deck DECK -stop F
+    SPTWIN_APP.exe -nick NOME -deck DECK -stop F
   ```  
 > O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NICK** e o DadosSaida**NICK**
 
