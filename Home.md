@@ -33,7 +33,7 @@ A seguir são citadas algumas inovações do modelo:
 * Diferentes estratégias para acoplar as etapas de planejamento, estaticamente e dinamicamente;
 * Sofisticado tratamento de períodos temporais;
 * Limite de tempo dos subproblemas da etapa recursiva da PDDE;
-* Confiabilidade: Na ocorrência de uma falha na hora da execução do modeo, uma pilha de exceções indicará todos os métodos e funções que foram chamadas durante o evento;
+* Confiabilidade: Na ocorrência de uma falha na hora da execução do modelo, uma pilha de exceções indicará todos os métodos e funções que foram chamadas durante o evento;
 * Pode ser executado em Windows e Linux. Em relação aos resolvedores, podem ser utilizados o COIN-CLP (open-source) e o Gurobi;
 * Representação individualizada das hidrelétricas já na etapa de médio prazo. Afluência por bacia hidrográfica ou por usina e função de produção hidrelétrica modelada por funções lineares por partes ou produtibilidade constante;
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
