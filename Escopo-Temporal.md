@@ -2,7 +2,7 @@
 
 No modelo **SPTcpp** muitos dados de entrada são atrelados à períodos. O modelo tem um formato especial para a representação de períodos no geral, ao qual é ilustrado no exemplo a seguir. 
 
-A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122022-rev0. Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. Na primeira linha, cada período é um iterador do atributo vetorial _horizonte_estudo_, que se refere à instância 'dados'. 
+A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122021-rev0. Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. Na primeira linha, cada período é um iterador do atributo vetorial _horizonte_estudo_, que se refere à instância 'dados'. 
 
 ![escopo_temporal_periodo_resize](https://user-images.githubusercontent.com/72265173/169283849-0fd5c92b-31be-4646-aa2e-96f48849b504.png)
 
