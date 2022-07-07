@@ -18,7 +18,11 @@ De maneira geral, a estrutura é composta por:
 2. “MM” correspondem a 2 dígitos numéricos para o mês; 
 3. “AAAA” correspondem a 4 dígitos numéricos para o ano; 
 4. “hh” correspondem a 2 dígitos numéricos para a hora;
-5. “mm” correspondem a 2 dígitos numéricos para o minuto. Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em português ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. O campo “TIPO” corresponde ao tipo do período, que pode ser “semanal”, “mensal, “horario” e muitos outros, os quais definem a duração do período. Os tipos de período são valores pré-estabelecidos.
+5. “mm” correspondem a 2 dígitos numéricos para o minuto. 
+
+Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em português ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. 
+
+6. O campo “TIPO” corresponde ao tipo do período, que pode ser “semanal”, “mensal, “horario” e muitos outros, os quais definem a duração do período. Os tipos de período são valores pré-estabelecidos.
 
 **Exemplos**:
 
