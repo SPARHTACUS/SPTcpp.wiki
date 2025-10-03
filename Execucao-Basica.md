@@ -68,8 +68,8 @@ Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arqu
 ![dados_saida](https://user-images.githubusercontent.com/72265173/170063311-640cdb2c-50d3-40f8-8e33-7e6fc53c2e16.png)
 
 
-Se o tipo de execução for **otimização e simulação**, no diretório _\Otimização\IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório _/Otimização/_Simulacao_ estarão os resultados da simulação.
+Se o tipo de execução for **otimização e simulação**, no diretório /_Otimização_/_IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório /_Otimização_/_Simulacao_ estarão os resultados da simulação.
 
-No caso de uma **simulação**, os resultados estarão no diretório _/Simulacao_.
+No caso de uma **simulação**, os resultados estarão no diretório /_Simulacao_.
 
 
