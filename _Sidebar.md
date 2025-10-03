@@ -1,6 +1,5 @@
 * [Home](https://github.com/SPARHTACUS/SPTcpp/wiki)
-* [Sobre o Projeto SPARHTACUS II](https://github.com/SPARHTACUS/SPTcpp/wiki#sobre-o-sparhtacus)
-  * [Visão Geral dos Resultados do Projeto](https://github.com/SPARHTACUS/SPTcpp/wiki#vis%C3%A3o-geral-dos-resultados-do-projeto)
+* [Sobre o Modelo Sparhtacus](https://github.com/SPARHTACUS/SPTcpp/wiki#sobre-o-sparhtacus)
 
   * [Características e Inovações do SPTcpp](https://github.com/SPARHTACUS/SPTcpp/wiki#caracter%C3%ADsticas-e-inova%C3%A7%C3%B5es-do-sptcpp)
 
