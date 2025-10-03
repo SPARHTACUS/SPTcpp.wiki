@@ -1,1 +1,1 @@
-Mantido por norus.com.br
+Mantido por Norus Tecnologia LTDA - Todos os direitos reservados - www.norus.com.br
