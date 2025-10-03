@@ -36,7 +36,7 @@ Com os dados prontos, o usuário pode [executar o modelo](https://github.com/SPA
 
 ## DadosEntrada
 
-O diretório _DadosEntrada_**DECK** (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**) é o diretório em que o programa buscará os dados dos Decks oficiais para a conversão no formato SPT. Para isso, argumento `-nick DECK` deve ser repassado na chamada do programa.
+O diretório _DadosEntrada_**DECK** (sendo **DECK = NEWAVE**, **DECOMP** ou **DESSEM**) é o diretório em que o programa buscará os dados dos Decks oficiais para a conversão no formato SPT. Para isso, argumento `-deck DECK` deve ser repassado na chamada do programa, em que `DECK` deve ser substituído pelo nome do modelo oficial compatível com os dados: `NEWAVE` ou `NW`, `DECOMP` ou `DC`.
 
 O diretório _DadosEntrada_**NICK** é o local em que o programa irá ler os arquivos de dados no formato SPT (atributos comum, vetores e matrizes, operacionais ou premissas), sejam fornecidos pelo usuário ou resultantes de uma conversão de deck. Vale mencionar que todos os atributos operacionais entrarão diretamente no modelo matemático de otimização e poderão ser consultados com a impressão da formulação dos subproblemas de otimização. O termo **NICK** (opcional) é um apelido a ser atribuído ao estudo, sendo repassado à chamada do programa via argumento `-nick NICK`.  
 
@@ -46,30 +46,30 @@ Em _DadosEntrada_**NICK** podem estar contidos os subdiretórios: _Otimizaçao_ 
 
 Em apenas uma **conversão de dados**, chamada com `-nick MP`, `-deck NEWAVE` e `-stop 1`, os seguintes diretórios serão criados:
 * _DadosEntrada_**MP**, contendo os arquivos de atributos operacionais oriundos de _DadosEntrada_**NEWAVE**.
-* _DadosEntrada_**MP**_\Otimizacao\AtributosPremissas_**NEWAVE** com os arquivos de atributos premissa utilizados no cálculo dos atributos operacionais de _DadosEntrada_**MP**.
-* _DadosEntrada_**MP**_\ProcessoEstocasticoHidrologico_, contendo os atributos operacionais do processo estocástico hidrológico. Além disso, os dados utilizados como premissa para sua geração estarão em _DadosEntrada_**MP**_\Otimizacao\AtributosPremissas_**NEWAVE**_\ProcessoEstocasticoHidrologico_
+* _DadosEntrada_**MP**_/Otimizacao\AtributosPremissas_**NEWAVE** com os arquivos de atributos premissa utilizados no cálculo dos atributos operacionais de _DadosEntrada_**MP**.
+* _DadosEntrada_**MP**_/ProcessoEstocasticoHidrologico_, contendo os atributos operacionais do processo estocástico hidrológico. Além disso, os dados utilizados como premissa para sua geração estarão em _DadosEntrada_**MP**_/Otimizacao/AtributosPremissas_**NEWAVE**_/ProcessoEstocasticoHidrologico_
 
 Com o deck _DadosEntrada_**MP** pronto, os seguintes diretórios serão criados na execução de um estudo do tipo **otimização** chamado apenas com `-nick MP`:
-* _DadosEntrada_**MP**_\Otimizacao\AtributosOperacionaisSPT_. Diretório criado caso o programa necessite calcular algum atributo operacional que não esteja no diretório _DadosEntrada_**MP**. Nesse caso, os valores dos atributos são calculados, escritos em arquivos, apagados da memória do programa e relidos a partir dos arquivos previamente escritos.
-* _DadosEntrada_**MP**_\Otimizacao\AtributosPremissasSPT_. Diretório criado com as premissas utilizadas no cálculo de atributos operacionais em _DadosEntrada_**MP**_\Otimizacao\AtributosOperacionaisSPT_. Além disso, o diretório também é criado para exibir ao usuário informações (arquivos com inicial **_info_**) de pré-processamento de atributos operacionais. Os arquivos **_info_** não são lidos pelo programa.
+* _DadosEntrada_**MP**_/Otimizacao/AtributosOperacionaisSPT_. Diretório criado caso o programa necessite calcular algum atributo operacional que não esteja no diretório _DadosEntrada_**MP**. Nesse caso, os valores dos atributos são calculados, escritos em arquivos, apagados da memória do programa e relidos a partir dos arquivos previamente escritos.
+* _DadosEntrada_**MP**_/Otimizacao/AtributosPremissasSPT_. Diretório criado com as premissas utilizadas no cálculo de atributos operacionais em _DadosEntrada_**MP**_/Otimizacao/AtributosOperacionaisSPT_. Além disso, o diretório também é criado para exibir ao usuário informações (arquivos com inicial **_info_**) de pré-processamento de atributos operacionais. Os arquivos **_info_** não são lidos pelo programa.
 * Em caso de:
-  * 1. ausência do diretório _DadosEntrada_**MP**_\ProcessoEstocasticoHidrologico_;
-  * 2. ausência de dados e/ou arquivos em _DadosEntrada_**MP**_\ProcessoEstocasticoHidrologico_ e;
-  * 3. incompatibilidade dos parâmetros do estudo com o processo estocástico informado em _DadosEntrada_**MP**_\ProcessoEstocasticoHidrologico_;
+  * 1. ausência do diretório _DadosEntrada_**MP**_/ProcessoEstocasticoHidrologico_;
+  * 2. ausência de dados e/ou arquivos em _DadosEntrada_**MP**_/ProcessoEstocasticoHidrologico_ e;
+  * 3. incompatibilidade dos parâmetros do estudo com o processo estocástico informado em _DadosEntrada_**MP**_/ProcessoEstocasticoHidrologico_;
   
-  Um novo processo estocástico será instanciado em _DadosEntrada_**MP**_\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico_ e _DadosEntrada_**MP**_\Otimizacao\AtributosPremissasSPT\ProcessoEstocasticoHidrologico_.
+  Um novo processo estocástico será instanciado em _DadosEntrada_**MP**_/Otimizacao/AtributosOperacionaisSPT/ProcessoEstocasticoHidrologico_ e _DadosEntrada_**MP**_/Otimizacao/AtributosPremissasSPT/ProcessoEstocasticoHidrologico_.
 
 ## DadosSaida
 No diretório _DadosSaida_**NICK** estão presentes arquivos de saída gerados pelo modelo. A depender do tipo de estudo (otimização e/ou simulação), são criados os diretórios _Otimizacao_ e/ou _Simulacao_. 
 
-Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos_resultado_por_iteracao.csv_ e _custos_inferior_e_superior.csv_. Além disso, ao fim de cada iteração é criado o diretório (_\IdIteracao_**X**), ao qual contém informações relacionadas às etapas _forward_ e _backward_. As informações impressas aqui dependem de _flags_ setadas nos dados de entrada.
+Ao se executar o modelo, nestes subdiretórios são impressos primeiramente arquivos com as variáveis de estado de todos os estágios contemplados no estudo. Ao longo da execução, são atualizados os arquivos_resultado_por_iteracao.csv_ e _custos_inferior_e_superior.csv_. Além disso, ao fim de cada iteração é criado o diretório (_/IdIteracao_**X**), ao qual contém informações relacionadas às etapas _forward_ e _backward_. As informações impressas aqui dependem de _flags_ setadas nos dados de entrada.
 
 
 ![dados_saida](https://user-images.githubusercontent.com/72265173/170063311-640cdb2c-50d3-40f8-8e33-7e6fc53c2e16.png)
 
 
-Se o tipo de execução for **otimização e simulação**, no diretório _\Otimização\IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório _\Otimização\IdIteracao_**N+1** estarão os resultados da simulação.
+Se o tipo de execução for **otimização e simulação**, no diretório _\Otimização\IdIteracao_**N** (última iteração) estarão os cortes gerados na etapa de otimização e no diretório _/Otimização/_Simulacao_ estarão os resultados da simulação.
 
-No caso de uma **simulação**, os resultados estarão no diretório _\Simulacao\IdIteracao_0_.
+No caso de uma **simulação**, os resultados estarão no diretório _/Simulacao_.
 
 
