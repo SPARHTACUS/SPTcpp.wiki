@@ -86,8 +86,8 @@ A seguir serão apresentados três exemplos de aplicação destes conceitos, par
 
 ![escopos_resize](https://user-images.githubusercontent.com/72265173/169283985-a17dc116-82d8-46e0-84f1-818f0a9c5d44.png)
 
-As barras pretas representam em como o problema é decomposto (2 estágios). As barras azuis representam os períodos de estudo. Sendo assim, no mesmo PL tem-se variáveis de diferentes períodos a serem definidas.
-As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros recebem um processo estocástico, os 2 últimos recebem outro e 1 período é proporcional aos dois processos. As barras dos períodos de estudo estão em coloração *dégradé* para representar que patamares de carga não sequenciais foram considerados nos períodos. Para a representação de patamares sequenciais, basta que os períodos de estudo sejam discretizados nos intervalos desejados e possuam um único patamar de carga por período.   
+As barras pretas representam os dois períodos em que o problema é decomposto/formulado (dois estágios). As barras azuis representam os períodos de estudo em que a demanda deve ser atendida, por exemplo. Sendo assim, percebe-se que em um subproblema (estágio) variáveis de diferentes períodos de estudo podem ser definidas.
+As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros se associam ao primeiro período do processo estocástico, os 2 últimos ao segundo período e o período de estudo intermediário é proporcional aos dois períodos iniciais do processo estocástico. As barras dos períodos de estudo estão em coloração *dégradé* para representar que patamares de carga não sequenciais foram considerados nos períodos. Para a representação de patamares sequenciais, basta que os períodos de estudo sejam discretizados nos intervalos desejados e possuam um único patamar de carga por período.   
 
 
 **2)** A imagem abaixo mostra diferentes configurações de decomposição do problema: 
