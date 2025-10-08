@@ -70,31 +70,25 @@ Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1
 
 Para cada instância é atribuído um atributo (ou mais) do tipo vetor de tamanho 1 _x_ n. 
  
-**Exemplo 1)**: O arquivo **HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo**, em que cada instância recebe o vetor **natural_histórico** contendo a série histórica de afluências com início em jan/1931.
+**Exemplo 1)**: Parte do arquivo **HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo**, em que cada instância recebe o vetor **natural_histórico** contendo a série histórica de afluências com início em jan/1931.
 
-![attvetor](https://user-images.githubusercontent.com/72265173/167699025-76aeb2e0-3c1b-417c-b3a9-f43fcd3b5100.PNG)
+<img width="1103" height="237" alt="atributos_vetor_afluencia" src="https://github.com/user-attachments/assets/32303e7f-0252-43be-9498-8dd427589a5b" />
 
+**Exemplo 2)**: Parte do arquivo TERMELETRICA_AttVetorOperacional_PorPeriodo mostra os atributos vetor **representacao_discreta_producao** e **disponibilidade** para cada instancia de termelétrica considerada no estudo.
 
-**Exemplo 2)**: O arquivo TERMELETRICA_AttVetorOperacional_PorPeriodo mostra as instâncias **tipo_detalhamento_producao** e **disponibilidade** para cada usina considerada no estudo.
-
-
-![attvetor_ute_rs](https://user-images.githubusercontent.com/72265173/169285755-ceec0c78-90b9-4774-a1b3-34cb6527eb2c.png)
-
+<img width="1170" height="302" alt="atributos_vetor_ute" src="https://github.com/user-attachments/assets/127deed0-0cfe-471f-bf6d-3f02994f46df" />
 
 ### Atributo Matriz
 
 Cada instância recebe um ou mais atributo do tipo matriz de tamanho m _x_ n. É caracterizado por considerar patamares de carga.
 
-**Exemplo 1)**: O arquivo **SUBMERCADO_AttMatrizOperacional_PorPeriodoPorIdPatamarCarga**. Cada submercado irá receber o atributo **demanda** que consiste de uma matriz com os valores de demanda em três patamares de carga para cada período de estudo.
+**Exemplo 1)**: Parte do arquivo **SUBMERCADO_AttMatrizOperacional_PorPeriodoPorIdPatamarCarga**. Cada submercado irá receber o atributo matriz **demanda** que consiste de uma matriz com os valores de demanda em três patamares de carga para cada período de estudo.
 
-![attmatriz](https://user-images.githubusercontent.com/72265173/167699283-9ac22ea6-19d9-44fa-9b9c-9dd4e1099229.PNG)
+<img width="759" height="340" alt="atributos_matriz_sse" src="https://github.com/user-attachments/assets/5f1ea787-f87c-4f36-a821-e5dccf74c2cb" />
 
+**Exemplo 2)**: Parte do arquivo **HIDRELETRICA_FPH_AttMatrizOperacional_PorPeriodoPorInteiro.csv** onde cada hidrelétrica recebe os atributos matriciais "FC", "QH", "RHS", "SH" e "VH". Cada atributo possui iteradores por período (do estudo) e por inteiro (número da aproximação linear ou corte da fph).
 
-**Exemplo 2)**: Um exemplo de múltiplo instanciamento é o arquivo **HIDRELETRICA_FPH_AttMatrizOperacional_PorPeriodoPorInteiro.csv** onde cada hidrelétrica recebe os atributos matriciais "FC", "QH", "RHS", "SH" e "VH". Onde cada um possui múltiplos iteradores.
-
-
-![fph_RS](https://user-images.githubusercontent.com/72265173/169285358-f137ad17-f42f-4e4e-99f5-b9f380189cd3.png)
-
+<img width="1854" height="206" alt="attMatriz_fph" src="https://github.com/user-attachments/assets/99169212-ded2-4145-81fe-e2279fc6a39c" />
 
 Assim como no formato vetorial, todos os atributos matriciais contidos em um arquivo devem possuir o mesmo tipo de iterador linha e mesmo tipo de iterador coluna.
 
