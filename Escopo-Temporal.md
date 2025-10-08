@@ -86,9 +86,10 @@ A seguir serão apresentados três exemplos de aplicação destes conceitos, par
 
 ![escopos_resize](https://user-images.githubusercontent.com/72265173/169283985-a17dc116-82d8-46e0-84f1-818f0a9c5d44.png)
 
-As barras pretas representam os dois períodos em que o problema é decomposto/formulado (dois estágios). As barras azuis representam os períodos de estudo em que a demanda deve ser atendida, por exemplo. Sendo assim, percebe-se que em um subproblema (estágio) variáveis de diferentes períodos de estudo podem ser definidas.
+As barras pretas representam os dois períodos em que o problema é decomposto/formulado (dois estágios). As barras azuis representam os períodos de estudo (ou períodos de decisão) em que a demanda deve ser atendida, por exemplo. Sendo assim, percebe-se que em um subproblema (estágio) variáveis de diferentes períodos de estudo podem ser definidas.
 As barras verdes representam a base em que o processo estocástico é realizado. Portanto no primeiro estágio o problema é composto por 5 períodos de estudo em que os 2 primeiros se associam ao primeiro período do processo estocástico, os 2 últimos ao segundo período e o período de estudo intermediário é proporcional aos dois períodos iniciais do processo estocástico. As barras dos períodos de estudo estão em coloração *dégradé* para representar que patamares de carga não sequenciais foram considerados nos períodos. Para a representação de patamares sequenciais, basta que os períodos de estudo sejam discretizados nos intervalos desejados e possuam um único patamar de carga por período.   
 
+É importante observar que períodos de estudo e do processo estocástico sempre devem iniciar e encerrar com o período de decomposição associado. Um período de estudo e/ou do processo estocástico não pode iniciar antes de um determinado estágio e encerrar durante ou após esse estágio.
 
 **2)** A imagem abaixo mostra diferentes configurações de decomposição do problema: 
 
@@ -97,21 +98,12 @@ As barras verdes representam a base em que o processo estocástico é realizado.
 
 Cada círculo representa um período de estudo e o quadrado por fora mostra o período de otimização do problema. No caso b) tem-se apenas um estágio, contendo 11 períodos de estudo no mesmo PL. No último caso, tem-se apenas um período de estudo por estágio.
 
-A próxima imagem exemplifica o período do processo estocástico:
-
-<img src="https://user-images.githubusercontent.com/72265173/167688972-235bfe1a-5a4b-438e-a3c7-ce5a9e413d15.PNG" width="550" height="250">
-
-
-
-Os períodos com discretização diária tem apenas um processo estocástico, sendo assim, as respectivas equações de balanço hídrico receberão o mesmo valor de afluência.
-
-
 **3)** O próximo exemplo aplica estes conceitos nos modelos oficiais de despacho.
 
-Supõe-se em estudo de Médio Prazo (originário do Newave): seu período de **otimização** é mensal, com horizonte de 5 anos (60 estágios). No NEWAVE as decisões devem ser tomadas também mensalmente (período de decisão) considerando três patamares de carga não sequenciais, leve, médio e pesado. O período do **processo estocástico** é mensal, visto que as realizações na árvore de cenários são tomadas em base mensal.
+Supõe-se em estudo de Médio Prazo (originário do Newave): seu período de **otimização** é mensal, com horizonte de 5 anos (60 estágios). No NEWAVE as decisões devem ser tomadas também mensalmente (período de estudo) considerando três patamares de carga não sequenciais, leve, médio e pesado. O período do **processo estocástico** é mensal, visto que as realizações na árvore de cenários são tomadas em base mensal.
 
-Já no caso de estudo de Curto Prazo (originário do Decomp): o período de **otimização** é semanal para o primeiro mês e mensal para o mês seguinte, tendo um horizonte de 2 meses. A tomada de decisão também é dividida por três patamares de carga. O período do **processo estocástico** segue o período de otimização, visto que as afluências são previstas também nesta base.
+Já no caso de estudo de Curto Prazo (originário do Decomp): o período de **otimização** é semanal para as semanas do primeiro mês e mensal para o mês seguinte, tendo um horizonte de 2 meses. A tomada de decisão também é dividida por três patamares de carga. O período do **processo estocástico** segue o período de otimização, visto que as afluências são previstas também nesta base.
 
-Na Programação Diária (originário do Dessem): o período de **otimização** é semanal (1 estágio, sem decomposição). A tomada de decisão é semi horária no primeiro dia e em períodos sequenciais (patamares sequenciais) para o restante do horizonte de 1 semana. O período do **processo estocástico** é diário.
+Na Programação Diária (originário do Dessem): o período de **otimização** é semanal (1 estágio). A tomada de decisão é semi horária no primeiro dia e em períodos sequenciais (patamares sequenciais) para o restante do horizonte de 1 semana. O período do **processo estocástico** é diário.
 
 -------------------------------------------------------------------------------------------------------------------
