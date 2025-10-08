@@ -3,26 +3,26 @@
 O modelo SPTcpp utiliza como base os decks oficiais do CEPEL, porém em formato próprio. A partir dos decks oficiais, o usuário pode realizar a conversão para compatibilidade com o modelo SPTcpp. O procedimento para conversão é simples e análoga para os três modelos da cadeia, sendo necessário apenas o deck oficial e o executável do modelo. 
 
 
-O processo para realizar a conversão será exemplificado a seguir utilizando o Windows, porém é equivalente no Linux.
+O processo para realizar a conversão será exemplificado a seguir utilizando o Windows, porém é equivalente no Linux. No Linux, o nome de todos os arquivos dos decks oficiais devem estar em MAIUSCULO, ex. _hidr.dat_ deve ser alterado para _HIDR.DAT_.
 
 
 > É indicado ao usuário adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente, para facilitar na hora de chamá-lo.
 
 
-**1.** Os DECKs do NEWAVE, DECOMP e DESSEM podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos;
+**1.** Os DECKs do NEWAVE ou DECOMP podem ser baixados diretamente do [site da CCEE](https://www.ccee.org.br/acervo-ccee?periodo=365&fc=39789%2C39792) ou no [portal SINTEGRE](https://sintegre.ons.org.br) que também possui os decks dos modelos energéticos;
 
 
-**2.** A partir de um diretório raíz, criar um diretório chamado DadosEntrada**DECK** - em que DECK é o tipo do deck (NEWAVE, DECOMP e DESSEM). Caso a conversão for de dados do NEWAVE, o nome deste diretório é DadosEntradaNEWAVE. Neste diretório, alocar os arquivos baixados;
+**2.** A partir de um diretório raíz, criar um diretório chamado DadosEntrada**DECK** - em que DECK é o tipo do deck (NEWAVE, DECOMP). Caso a conversão for de dados do NEWAVE, o nome deste diretório é DadosEntradaNEWAVE. Neste diretório, alocar os arquivos baixados;
 
-> Na conversão de um deck do DECOMP, são necessários dois arquivos adicionais obrigatórios: patamar.dat (retirado de qualquer deck do NEWAVE do mesmo ano) e CadUsH.csv. Para obter este último, é necessário baixar o executável **hydroedit.exe**, disponibilizado pela [CCEE](https://www.ccee.org.br/portal/faces/pages_publico/o-que-fazemos/como_ccee_atua/precos/deck_de_precos?_afrLoop=47783447843288&_adf.ctrl-state=uv4skx8ns_96#!%40%40%3F_afrLoop%3D47783447843288%26_adf.ctrl-state%3Duv4skx8ns_100). Deste executável é possível gerar o arquivo mencionado ao se inserior o arquivo HIDR.dat como dado de entrada.
+> Na conversão de um deck do DECOMP, são necessários dois arquivos adicionais obrigatórios a serem informados no diretório _DadosEntradaDECOMP/DadosAdicionais_: _prevs.rvX_ e _vazoes.dat_, ambos utilizados pelo modelo GVAZP.
 
 **3.** A partir do diretório raíz, chamar o modelo SPTcpp e passar os seguintes argumentos:
   ```
-    SPTWIN_APP.exe -nick NOME -deck DECK -stop F
+    SPTWIN.exe -nick NOME -deck DECK -stop F
   ```  
 > O argumento que acompanha -nick refere-se à um nome ao estudo em questão. A partir desse nome, será criado o diretório DadosEntrada**NICK** e o DadosSaida**NICK**
 
-> O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. **NEWAVE** ou **NW**, **DECOMP** ou **DC** e **DESSEM** ou **DS**.
+> O argumento que acompanha -deck refere-se ao deck oficial que está sendo convertido. O usuário deve informar sua sigla. **NEWAVE** ou **NW**, **DECOMP** ou **DC**.
 
 > O argumento que acompanha -stop é uma flag que informa se o modelo deve encerrar após a conversão ou seguir para a execução em sequencia. Caso deseja-se encerrar o modelo após a conversão, F = **1**.
 
