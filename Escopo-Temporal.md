@@ -23,7 +23,7 @@ De maneira geral, a estrutura é composta por:
 
 Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em português ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. 
 
-6. O campo “TIPO” corresponde ao tipo do período, que pode ser “m” quando expresso em minutos, “h” quando horário, “d” quando diário e “M” quando mensal, podendo ser composto por números inteiros na forma “30m” para 30 minutos, “7d” para uma semana e “36h” para um dia e doze horas. A menor fração de um período a ser interpretado pelo modelo é de um minuto, seja “m” ou “1m”.
+6. O campo “TIPO” corresponde ao tipo do período, que pode ser “m” quando expresso em minutos, “h” quando horário, “d” quando diário e “M” quando mensal, e "a" quando anual, podendo ser composto por números inteiros na forma “30m” para 30 minutos, “7d” para uma semana e “36h” para um dia e doze horas. A menor fração de um período a ser interpretado pelo modelo é de um minuto, seja “m” ou “1m”.
 
 **Exemplos**:
 
@@ -38,31 +38,31 @@ Quando conveniente, abreviações podem ser usadas na estrutura de períodos par
      
     1. Omissão dos campos “MM” e/ou “DD” e/ou “hh” e/ou “mm”:
 
-    01/12/2019-semanal (supõe-se hh = 00 e mm = 00)
-    12/2019-semanal (supõe-se DD = 01, hh = 00 e mm = 00)
-    2019-semanal (supõe-se MM = 01, DD = 01, hh = 00 e mm = 00)
+    01/12/2019-7d(supõe-se hh = 00 e mm = 00)
+    12/2019-7d (supõe-se DD = 01, hh = 00 e mm = 00)
+    2019-7d(supõe-se MM = 01, DD = 01, hh = 00 e mm = 00)
 
     2.	Omissão do campo “TIPO” (combinada ou não com abreviação 1.)
 
-    2019 (supõe-se MM = 01, DD = 01, hh = 00, mm = 00 e TIPO = anual)
-    12/2019 (supõe-se DD = 01, hh = 00, mm = 00 e TIPO = mensal)
-    01/12/2019 (supõe-se hh = 00, mm = 00 e TIPO = diario)
-    01/12/2019-12 (supõe-se mm = 00 e TIPO = horario)
-    01/12/2019-12:00 (supõe-se mm = 00 e TIPO = minuto)
+    2019 (supõe-se MM = 01, DD = 01, hh = 00, mm = 00 e TIPO = a)
+    12/2019 (supõe-se DD = 01, hh = 00, mm = 00 e TIPO = M)
+    01/12/2019 (supõe-se hh = 00, mm = 00 e TIPO = d)
+    01/12/2019-12 (supõe-se mm = 00 e TIPO = h)
+    01/12/2019-12:00 (supõe-se mm = 00 e TIPO = m)
 
-O SPT considera que o período mensal inicia no instante informado e encerra um minuto antes do mesmo instante no mês seguinte. Além disso, períodos mensais como os iniciados em 31 de janeiro, encerrarão no dia 28 ou 29 de fevereiro (caso o ano seja bissexto). Importante notar que meses como janeiro, fevereiro e abril têm horas de duração diferentes. Atualmente, no modelo Newave todos os meses tem duração de 730,5 horas.  
+O SPT considera que o período mensal inicia no instante informado e encerra um minuto antes do mesmo instante no mês seguinte. Além disso, períodos mensais como os iniciados em 31 de janeiro, encerrarão no dia 28 ou 29 de fevereiro (caso o ano seja bissexto).  
 
 Conforme mencionado, os períodos podem ser os iteradores dos atributos vetoriais, além de iteradores linha e/ou coluna dos atributos matriciais. Para isso, os períodos nos iteradores precisam ser sequenciais, isto é, o instante de início do período seguinte deve ser um minuto (menor unidade de tempo) maior que o final do período anterior. Os tipos dos períodos iteradores não possuem quaisquer restrições.
 
 
-**Exemplo:**
+**Exemplo de iteradores em um vetor:**
 
 
- 	Iterador 1: 01/12/2019-13:55-semanal
+ 	Iterador 1: 01/12/2019-13:55-7d
 
-	Iterador 2: 08/12/2019-13:55-meia_hora
+	Iterador 2: 08/12/2019-13:55-30m
 
-	Iterador 3: 08/12/2019-14:25-2dias
+	Iterador 3: 08/12/2019-14:25-2d
 
 	Iterador 4: 10/12/2019-14:25
 
