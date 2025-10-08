@@ -66,23 +66,12 @@ Ao final da conversão, no diretório raíz são criados os arquivos com dados d
 <img width="329" height="274" alt="spt_exec_3" src="https://github.com/user-attachments/assets/7ff82194-eb1c-403f-bb5b-7e888d1f6456" />
 
 
-# Dados Adicionais
-No âmbito do curto prazo o modelo pode receber dados adicionais que não constam no deck de entrada disponibilizado pelo CEPEL, como a função de produção das hidrelétricas (FPHs) modeladas por funções lineares por partes e o histórico de vazões passadas.
+# Dados Adicionais em _DadosEntradaDECK_/_DadosAdicionais_
+O modelo pode receber dados adicionais que não constam no deck de entrada disponibilizado pelo CEPEL. No curto prazo, além dos já mencionados prevs.RVx e vazoes.dat, também é possível incluir a função de produção das hidrelétricas (arquivo avl_cortesfpha_dec.RVx) e os cortes do modelo NEWAVE (arquivo nwlistcf.rel, quando inseridos no subdiretório específico _DadosEntradaDECK_/_DadosAdicionais_/_Cortes_NEWAVE_).
 
-Em relação à FPH, o modelo pode converter o deck do DECOMP e calcular as FPHs com produtibilidade constante ou então considerar as mesmas funções lineares por partes geradas pelo modelo oficial. Esta informação por sua vez está presente apenas no deck de saída, sendo necessário rodar o modelo oficial para ser obtida. 
+<img width="577" height="470" alt="spt_exec_4" src="https://github.com/user-attachments/assets/5d70d2ac-02dc-473a-b2ba-8a4b32426fd9" />
 
-Em relação às afluências, em uma conversão “simples” no diretório DadosSaida é gerado um arquivo contendo as afluências de cada usina hidrelétrica, conforme presente no deck original. Dados adicionais de vazão podem ser lidos pelo modelo ao se realizar a conversão de um deck. Dessa forma, serão impressos um arquivo com a tendência hidrológica e previsão de vazão e outro com o registro do histórico de vazões passadas. 
-
-> Esse procedimento é **primordial** para estudos com acoplamento entre o CP e MP, através da pré-configuração. No modelo SPTcpp, o Médio Prazo pode utilizar o parque hidrelétrico do Curto Prazo (ou da Programação Diária), mas para isso precisa do histórico de afluência de todas as usinas, para que o processo estocástico seja gerado.
-
-Os arquivos utilizados para fazer os procedimentos descritos são:
-* avl_cortespha_dec.rvX - considerar FPH do DECOMP
-* vazoes.dat e prevs.RVx - gerar arquivos com a tendência hidrológica e histórico de afluências
-
-Para entrar com estes dados adicionais, é necessário ter o respectivo arquivo em um diretório chamado DadosAdicionais, dentro do diretório raíz (DadosEntradaDECOMP).
-
-![dados_adicionais_ pasta](https://user-images.githubusercontent.com/72265173/168077527-793947c1-85ae-4395-97e9-3cb90298bca8.PNG)
-
+Caso o arquivo adicional avl_cortesfpha_dec.RVx não seja informado em conversão de Decomp, as FPHs serão calculadas com produtibilidade constante.
 
 
 # Pré-configuração
