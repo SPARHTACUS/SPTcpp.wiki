@@ -2,7 +2,7 @@
 
 No modelo **SPTcpp** muitos dados de entrada são atrelados à períodos. O modelo tem um formato especial para a representação de períodos no geral, ao qual é ilustrado no exemplo a seguir. 
 
-A imagem é retirada do arquivo **HIDRELETRICA_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC092023-rev0. Este arquivo possui informações das hidrelétricas, os quais variam de acordo com os períodos do horizonte de estudo. Na primeira linha, cada período é um iterador dos atributos vetoriais: _regularizacao_, _vazao_turbinada_minima_, _vazao_turbinada_maxima_, _vazao_defluente_minima_, _potencia_minima_, _potencia_maxima_, _vazao_retirada_ e _disponibilidade_ associados à hidrelétrica '1_CAMARGOS'. 
+A imagem é retirada do arquivo **HIDRELETRICA_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC092023-rev0. Este arquivo possui informações das hidrelétricas, as quais variam de acordo com os períodos do horizonte de estudo. Na primeira linha, cada período é um iterador dos atributos vetoriais: _regularizacao_, _vazao_turbinada_minima_, _vazao_turbinada_maxima_, _vazao_defluente_minima_, _potencia_minima_, _potencia_maxima_, _vazao_retirada_ e _disponibilidade_ associados à hidrelétrica '1_CAMARGOS'. 
 
 
 <img width="1674" height="311" alt="atributos_vetor_uhe" src="https://github.com/user-attachments/assets/230b916c-acfb-446f-a188-061e5eff9ba3" />
