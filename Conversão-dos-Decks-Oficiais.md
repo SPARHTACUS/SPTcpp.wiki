@@ -33,7 +33,8 @@ Ao se chamar o executável, no _prompt_ de comando é mostrado o andamento da co
 ## Janela de Execução
 Ao se iniciar a conversão dos dados, é mostrado na tela o andamento da execução do modelo. A captura de tela a seguir mostra a janela de execução de uma conversão de dados do NEWAVE.
 
-![prompt_conversao](https://user-images.githubusercontent.com/72265173/167722781-ef89c13a-5cf6-41ae-85fe-cc5ec3bc8563.PNG)
+
+<img width="1647" height="744" alt="spt_exec_1" src="https://github.com/user-attachments/assets/aabb0d87-37ef-4062-92dd-5103b3b6531e" />
 
 No caso de eventual falha na conversão, é mostrado uma mensagem informando do erro. Mais detalhes estarão presentes no arquivo status.txt
 
@@ -50,26 +51,19 @@ Esse arquivo informa o andamento da execução do modelo, podendo apresentar tr�
 
 
 ## Exemplo de Conversão
-Deseja-se fazer a conversão do deck do Decomp rev0-01/2020. O diretório raíz, com o arquivo .bat é mostrado a seguir:
+Deseja-se fazer a conversão do deck do Decomp rev0-09/2023. Foram alocados no diretório DadosEntradaDECOMP os arquivos do deck baixado e os dados extras necessários para conversão do Decomp (vazoes.dat e prevs.rv0):
 
-![image](https://user-images.githubusercontent.com/72265173/168130234-65546b94-12aa-4914-ae5f-130e5fe2d0f8.png)
-
-
-Foram alocados no diretório DadosEntradaDECOMP os arquivos do deck baixado e os dados extras necessários para conversão do Decomp (patamar.dat e cadush.csv):
-
-![entrada_decomp](https://user-images.githubusercontent.com/72265173/168129991-cd6df90e-a31e-413d-9566-4c27efee1d0b.PNG)
+<img width="245" height="520" alt="spt_exec_2" src="https://github.com/user-attachments/assets/7b80e08e-831a-447a-9366-902a528a0669" />
 
 
-O script contém a linha `SPTWIN_app.exe -nick CP -deck DC -stop 1`
-
-No _prompt_ de comando é chamado o .bat e a conversão é realizada.
-
-![conversao_CP_RS](https://user-images.githubusercontent.com/72265173/169288805-0ea78021-cdd7-4af1-965f-3efab1e5e0a4.png)
+O comando `SPTWIN.exe -nick CP -deck DC -stop 1` é executado no prompt de comando.
 
 
-Ao final da conversão, no diretório raíz são criados os arquivos DadosEntradaCP e DadosSaidaCP. Apenas na conversão do DECOMP é criado o arquivo DadosSaida. Nos outros modelos, esse diretório é criado apenas na hora da execução de um estudo. No diretório DadosSaidaCP são gerados arquivos que contém as afluências naturais previstas para cada usina, além de sua realização na etapa mensal, que é estocástica.
 
-![pasta_cp](https://user-images.githubusercontent.com/72265173/168131953-3ab33e41-1e15-4af6-bb14-5e50fbf04931.PNG)
+
+Ao final da conversão, no diretório raíz são criados os arquivos com dados de entrada em DadosEntradaCP e informações de afluências para eventual uso em pré-configuração de médio prazo em DadosSaidaCP. Apenas na conversão do DECOMP é criado o diretório DadosSaidaCP.
+
+<img width="329" height="274" alt="spt_exec_3" src="https://github.com/user-attachments/assets/7ff82194-eb1c-403f-bb5b-7e888d1f6456" />
 
 
 # Dados Adicionais
