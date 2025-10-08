@@ -12,13 +12,13 @@ Além disso, ao se modificar algum arquivo no Excel, o programa muda o formato d
 
 ## Operacional e Premissa
 
-Uma das maiores dificuldades na adoção de modelos computacionais de alta complexidade, como o caso do SPARHTACUS II, está na validação dos cálculos realizados. Por esse motivo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
+Uma das maiores dificuldades na adoção de modelos computacionais de alta complexidade, como o caso do SPARHTACUS, está na validação dos cálculos realizados. Por esse motivo, neste projeto se teve atenção especial ao requisito “auditabilidade” do modelo. Um esquema elaborado de organização de dados e padronização da formulação matemática foi montado para que esse requisito fosse alcançado. 
 
 Nesse contexto, os pontos fundamentais a serem assimilados pelo usuário são: 
 1. Toda a entrada de dados na formulação do modelo é proveniente dos atributos chamados “Operacionais”; 
 2. A entrada de dados na formulação é íntegra, sem manipulação ou pré-processamento. 
 
-Os valores de atributos premissas são utilizados quando, na ausência de valores de um determinado atributo operacional, o usuário deseja que o modelo realize um pré-cálculo para a composição do valor do atributo operacional não lido. Nesse processo, o modelo realiza o pré-calculo e imprime um arquivo com os valores a comporem os atributos operacionais desejados.
+Os valores de atributos chamados “Premissas” são utilizados quando, na ausência de valores de um determinado atributo operacional, o usuário deseja que o modelo realize um pré-cálculo para a composição do valor do atributo operacional não lido. Nesse processo, o modelo realiza o pré-calculo e imprime um arquivo com os valores a comporem os atributos operacionais desejados.
 
 Dessa forma, os dois tipos de arquivos no modelo são Operacional e Premissa.
 
@@ -56,15 +56,14 @@ De maneira geral, foram definidas três estruturas arquivos, aos quais diferem n
 
 Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1 para cada instância. Caso o arquivo possua apenas uma instância, os atributos estarão dispostos na vertical (Exemplo 1). Caso o arquivo possua mais de uma instância, os atributos estarão na horizontal (Exemplo 2).
 
-**Exemplo 1)**: O arquivo DADOS_AttComumOperacional. Neste caso, a instância é "dados". A imagem é de um estudo de médio prazo.
+**Exemplo 1)**: Parte do arquivo DADOS_AttComumOperacional. Neste caso, a instância é "dados". A imagem é de um estudo de médio prazo.
 
+<img width="1344" height="370" alt="atributos_comum" src="https://github.com/user-attachments/assets/b40d2e4f-88d6-4262-999c-fe16689f57cb" />
 
-![dados_attcomum_RS](https://user-images.githubusercontent.com/72265173/169284923-003bc904-365e-43a2-818e-89869487e4db.png)
+**Exemplo 2)**: Parte do arquivo HIDRELETRICA_AttComumOperacional. Existem dezenas de hidrelétricas no arquivo no arquivo, em que cada linha representa uma instância de hidrelétrica. As colunas delimitam a representação dos atributos comum de cada hidrelétrica.
 
+<img width="1190" height="367" alt="atributos_comum_uhe" src="https://github.com/user-attachments/assets/ddcb19f1-b603-470a-9220-6339ac886c68" />
 
-**Exemplo 2)**: O arquivo HIDRELETRICA_AttComumOperacional. Existem 163 instâncias no arquivo, que imprime diversos atributos das usinas hidrelétricas consideradas pelo modelo no MP. Em diferentes estudos como de MP e PD, as usinas hidrelétricas consideradas são diferentes, então estes atributos em seus respectivos arquivos e diretórios serão diferentes.
-
-![attcomum_RS](https://user-images.githubusercontent.com/72265173/169285154-0f7ff9ef-2a03-43dc-9302-65335503339b.png)
 
 
 ### Atributo Vetor
