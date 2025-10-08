@@ -2,12 +2,13 @@
 
 No modelo **SPTcpp** muitos dados de entrada são atrelados à períodos. O modelo tem um formato especial para a representação de períodos no geral, ao qual é ilustrado no exemplo a seguir. 
 
-A imagem é retirada do arquivo **DADOS_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC122021-rev0. Este arquivo informa a decomposição do problema, indicando o estágio de cada período de tomada de decisão. Na primeira linha, cada período é um iterador do atributo vetorial _horizonte_estudo_, que se refere à instância 'dados'. 
-
-![escopo_temporal_periodo_resize](https://user-images.githubusercontent.com/72265173/169283849-0fd5c92b-31be-4646-aa2e-96f48849b504.png)
+A imagem é retirada do arquivo **HIDRELETRICA_AttVetorOperacional_PorPeriodo.csv** após conversão do deck DC092023-rev0. Este arquivo possui informações das hidrelétricas, os quais variam de acordo com os períodos do horizonte de estudo. Na primeira linha, cada período é um iterador dos atributos vetoriais: _regularizacao_, _vazao_turbinada_minima_, _vazao_turbinada_maxima_, _vazao_defluente_minima_, _potencia_minima_, _potencia_maxima_, _vazao_retirada_ e _disponibilidade_ associados à hidrelétrica '1_CAMARGOS'. 
 
 
-Neste contexto, observa-se que o modelo aceita a entrada de um tipo especial de data. Essa estrutura de período temporal foi elaborada no projeto. 
+<img width="1674" height="311" alt="atributos_vetor_uhe" src="https://github.com/user-attachments/assets/230b916c-acfb-446f-a188-061e5eff9ba3" />
+
+
+Observa-se assim que o modelo possui uma formato específico para a entrada de períodos temporais. 
 
 Um **período** no escopo do SPTcpp refere-se à um intervalo de tempo que contempla o instante inicial e sua duração. Os períodos podem ser valores de atributos ou iteradores de vetores e matrizes.
 
@@ -22,13 +23,13 @@ De maneira geral, a estrutura é composta por:
 
 Excepcionalmente o campo “MM” pode conter mais caracteres desde que indiquem os meses do ano, com nome completo ou abreviações de 3 caracteres, em português ou inglês, conforme: “dezembro”, “dez”, “december”, “dec”. Os caracteres “/”, “-“ e “:” são os separadores/delimitadores do formato. 
 
-6. O campo “TIPO” corresponde ao tipo do período, que pode ser “semanal”, “mensal, “horario” e muitos outros, os quais definem a duração do período. Os tipos de período são valores pré-estabelecidos.
+6. O campo “TIPO” corresponde ao tipo do período, que pode ser “m” quando expresso em minutos, “h” quando horário, “d” quando diário e “M” quando mensal, podendo ser composto por números inteiros na forma “30m” para 30 minutos, “7d” para uma semana e “36h” para um dia e doze horas. A menor fração de um período a ser interpretado pelo modelo é de um minuto, seja “m” ou “1m”.
 
 **Exemplos**:
 
-      01/12/2020-13:55-semanal - representa um período do dia 01/12/2020 às 13:55 horas até 08/12/2020 às 13:54 horas;
+      01/12/2020-13:55-2M - representa um período do dia 01/12/2020 às 13:55 horas até 01/02/2021 às 13:54 horas;
       01/12/2020-13:55-2dias - representa um período do dia 01/12/2020 às 13:55 horas até 03/12/2020 e 13:54 horas;
-      01/12/2020-13:55-meia_hora - representa um período do dia 01/12/2012 de 13:55 até 14:24 horas;
+      01/12/2020-13:55-30m - representa um período do dia 01/12/2012 de 13:55 até 14:24 horas;
 
 
 **Abreviações**
