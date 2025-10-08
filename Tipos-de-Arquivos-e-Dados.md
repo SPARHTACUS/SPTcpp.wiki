@@ -52,7 +52,7 @@ De maneira geral, foram definidas três estruturas arquivos, aos quais diferem n
 2.  Atributo Vetor (AttVetor), para atributos vetoriais; 
 3.  Atributo Matriz (AttMatriz), para atributos matriciais.
 
-### Atributo Comum
+### Atributo Comum (AttComum)
 
 Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1 para cada instância. Caso o arquivo possua apenas uma instância, os atributos estarão dispostos na vertical (Exemplo 1). Caso o arquivo possua mais de uma instância, os atributos estarão na horizontal (Exemplo 2).
 
@@ -66,7 +66,7 @@ Tem a característica de ser atribuído um atributo (ou mais) de tamanho 1 _x_ 1
 
 
 
-### Atributo Vetor
+### Atributo Vetor (AttVetor)
 
 Para cada instância é atribuído um atributo (ou mais) do tipo vetor de tamanho 1 _x_ n. 
  
@@ -78,7 +78,7 @@ Para cada instância é atribuído um atributo (ou mais) do tipo vetor de tamanh
 
 <img width="1170" height="302" alt="atributos_vetor_ute" src="https://github.com/user-attachments/assets/127deed0-0cfe-471f-bf6d-3f02994f46df" />
 
-### Atributo Matriz
+### Atributo Matriz (AttMatriz)
 
 Cada instância recebe um ou mais atributo do tipo matriz de tamanho m _x_ n. É caracterizado por considerar patamares de carga.
 
