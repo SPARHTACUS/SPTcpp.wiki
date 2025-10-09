@@ -2,22 +2,21 @@
 
 Com os dados de entrada no formato do SPTcpp, a execução de um estudo é feita de maneira simples. 
 
-> Como sugestão, o usuário pode adicionar um diretório contendo o executável do SPTcpp como um _path_ nas variáveis de ambiente para facilitar na hora de chamá-lo.
-
 O procedimento de execução de um estudo é realizado no Windows, mas os passos são análogos no Linux.
 
 **1.** O diretório com os dados do estudo é _DadosEntrada_**Nick**.
 
-
-![dadosMP](https://user-images.githubusercontent.com/72265173/169831357-94677686-f2a5-4f62-8768-b5cc9c59d938.png)
-
-
-
-**2.** A partir do diretório raíz, chamar o MPIEXEC apontando para o executável do SPTcpp e passar os seguintes argumentos:
+**2.** A partir do diretório raíz, chamar o MPI apontando para o executável do SPTcpp e passar os seguintes argumentos:
 
   ```
-    mpiexec.exe -n X SPTWIN_app.exe -nick NICK
+    mpiexec.exe -n X SPTWIN.exe -nick NICK
   ```  
+ou em Linux:
+  ```
+    mpirun -np X ./SPTLNX -nick NICK
+  ```  
+
+
 > O valor *X* que acompanha o argumento `-n` é o número de processos paralelos na resolução do problema. No caso de um problema determinístico, qualquer valor acima de 1 não surtirá efeito na resolução do problema.
 
 > O valor **NICK** que acompanha o argumento `-nick` é o apelido do estudo.
