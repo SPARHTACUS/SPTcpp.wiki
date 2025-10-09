@@ -39,5 +39,5 @@
 
   * [Impressão de Resultados e Subproblemas de Programação Matemática](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#impress%C3%A3o-de-resultados-e-subproblemas-de-programa%C3%A7%C3%A3o-matem%C3%A1tica)
 
-
+* [Glossário de Variáveis e Restrições](https://github.com/user-attachments/files/22804077/Glossario_SPTv2.5.docx)
 
