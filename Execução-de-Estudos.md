@@ -62,8 +62,8 @@ O programa determina automaticamente os cenários a serem visitados por iteraç�
 Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 
 * Ao se realizar a otimização de um estudo, o primeiro procedimento que o modelo faz é montar o modelo de otimização;
-* Se o usuário setou a iteração inicial como 0, o modelo faz uma simulação inicial com todos os cenários e posteriormente começa as iterações;
-* Ao final de cada iteração, é impresso na tela o tempo médio do solver no forward e backward, o custo superior e inferior, brecha de otimalidade e o tempo da iteração e o tempo total de otimização;
+* Se o usuário atribuiu a iteração inicial como 0, o modelo faz uma simulação inicial (apenas etapa _forward_) com todos os cenários. A partir da iteração 1 o programa realiza as iterações com _forward_ e _backward_;
+* Ao final de cada iteração, é impresso na tela o tempo médio do solver no forward e backward, o custo superior e inferior, brecha de otimalidade, o tempo da iteração, o tempo total de otimização e os tempos médios do solver nas etapas _forward_ e _backward_;
 * Se o tipo de estudo for otimização e simulação, ao terminar as iterações no processo de otimização, o modelo importa os cortes automaticamente e faz a simulação do modelo. Resultados de tempo e custos são exibidos;
 * Ao final da execução, o tempo total de otimização e de execução é mostrado e o modelo é encerrado.
 
