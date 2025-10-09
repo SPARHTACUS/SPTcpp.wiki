@@ -85,9 +85,9 @@ Iteração final com impressão de resultados.
 
 # Gerando Novo Processo Estocástico
 
-O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvores de cenários no âmbito do médio prazo. Alguns pontos interessantes são:
+O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação processos estocásticos hidrológicos no âmbito do médio prazo. Alguns pontos interessantes são:
 * Realização por bacia ou por usina hidrelétrica;
-* O número de aberturas por estágio é customizável;
+* O tamanho do espaço amostral é definido pelo número de aberturas por estágio, o qual é customizável;
 * Escolha de diferentes sementes tanto no sorteio da realização quanto nos cenários de afluências sorteados;
 * Escolha da ordem máxima de correlação; entre outros.
 
@@ -98,34 +98,31 @@ O modelo SPTcpp permite ao usuário uma alta flexibilidade na criação de árvo
 A seguir é apresentado um exemplo prático de como se parametrizar um novo processo estocástico.
 
 ## Exemplo de Médio Prazo (MP)
-Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos extras no diretório DadosEntrada:
-*  HIDRELETRICA_AFLUENCIA_AttMatrizPremissa_PorCenarioPorPeriodo
-*  HIDRELETRICA_AFLUENCIA_AttVetorPremissa_PorPeriodo 
+Com os dados de entrada no padrão SPT, o usuário deve adicionar dois arquivos extras no diretório DadosEntradaNICK:
+*  HIDRELETRICA_AFLUENCIA_NATURAL_HISTORICO_AttVetorPremissa_PorPeriodo
+*  HIDRELETRICA_AFLUENCIA_NATURAL_TENDENCIA_AttVetorPremissa_PorPeriodo
 
-> Esses arquivos são criados ao se converter um deck do Newave ou do Decomp. 
-> Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada\Otimizacao\AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida\Otimizacao\AcoplamentoPosEstudo. Entretanto, as mesmas usinas devem ser instanciadas no MP e no CP, através da [Pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o)  Além disso, dados adicionais de vazão devem ter sido utilizados no momento da conversão do deck oficial através do diretório de [DadosAdicionais](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#dados-adicionais).
+> Esses arquivos podem ser obtidos na conversão de um deck do Newave ou do Decomp. 
+> Ao se converter um deck do NW, os arquivos estarão no diretório DadosEntrada/Otimizacao/AtributosPremissasNEWAVE juntamente com os outros arquivos Premissa. No caso do DC, esses dados estarão no diretório DadosSaida/Otimizacao/AcoplamentoPosEstudo. Entretanto, as mesmas usinas devem ser instanciadas no MP e no CP, através da [Pré-configuração](https://github.com/SPARHTACUS/SPTcpp/wiki/Convers%C3%A3o-dos-Decks-Oficiais#pr%C3%A9-configura%C3%A7%C3%A3o)  
 
-Neste exemplo simples, deseja-se criar uma árvore de cenários com 5 períodos e 5 aberturas por período, sendo cada período do processo estocástico idêntico ao período de otimização do estágio. Dessa estrutura, serão sorteados **100 cenários** a serem percorridos pelo algoritmo **ao longo de 5 iterações** (nesse caso, 20 cenários _forward_ por iteração). Além disso, a vazão afluente do processo estocástico será gerada por bacia hidrográfica (Variável Aleatória) e decomposta em afluência incremental (Variável Aleatória Interna) para cada hidrelétrica do sistema. O deck utilizado será o NW052022. Para parametrizar esta árvore, o usuário deve:
+Neste exemplo simples, deseja-se criar um processo estocástico com 5 períodos e 5 aberturas por período, sendo cada período do processo estocástico idêntico ao período estágio. Dessa estrutura, serão sorteados **100 cenários** a serem percorridos pelo algoritmo **ao longo de 5 iterações** (nesse caso, 20 cenários _forward_ por iteração). Além disso, a vazão afluente do processo estocástico será gerada por bacia hidrográfica (Variável Aleatória) e decomposta em afluência incremental (Variável Aleatória Interna) para cada hidrelétrica do sistema. Para parametrizar este processo estocástico, o usuário deve:
 * No arquivo **DADOS_AttComumOperacional**:
   * Alterar o _estagio_final_ para _5_
   * Alterar o _numero_cenarios_ para _100_
   * Alterar os atributos relacionados às sementes dos sorteios (opcional)
-  * Definir o atributo _tipo_processo_estocastico_hidrologico_ como _hidrologico_bacia_. Como pode-se observar nos arquivos _HIDRELETRICA_AttComumOperacional_ (atributo _bacia_) e _BACIA_HIDROGRAFICA_AttComumOperacional_ são definidas (por padrão) 22 bacias hidrográficas;
+  * Definir o atributo _tipo_processo_estocastico_geracao_cenario_hidrologico_ como _hidrologico_bacia_. Como pode-se observar nos arquivos _HIDRELETRICA_AttComumOperacional_ (atributo _bacia_) e _BACIA_HIDROGRAFICA_AttComumOperacional_ são pré-definidas algumas bacias hidrográficas;
   * Caso se deseje gerar um processo estocástico não autoregressivo (ou seja, sem autocorrelação temporal) o valor 0 deve ser atribuído ao atributo  _ordem_maxima_auto_correlacao_geracao_cenario_hidrologico_.
 * No arquivo **DADOS_AttVetorOperacional_PorIdEstagio**:
   * Alterar o atributo _numero_aberturas_ para 5 em cada um dos estágios. O número de aberturas irá definir o tamanho da amostra do espaço amostral para aquele período. Por padrão, o modelo SPTcpp gera diferentes amostras por período. Caso o usuário prefira manter a mesma amostra para cada período, basta editar o arquivo de resíduos do processo estocástico. 
 
-![n_aberturas](https://user-images.githubusercontent.com/72265173/169828106-cba55b90-7ce5-486b-948e-ce89fe351d77.png)
 
-Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). Ao se executar o modelo, ele irá gerar a árvore de cenários e iniciar a otimização do problema. Os arquivos deste processo estocástico gerado estarão no diretório _DadosEntrada\Otimizacao\AtributosOperacionaisSPT\ProcessoEstocasticoHidrologico_. 
+Por último o usuário deve executar o modelo SPTcpp no modo [_execução_](https://github.com/SPARHTACUS/SPTcpp/wiki/Execu%C3%A7%C3%A3o-de-Estudos#execu%C3%A7%C3%A3o-de-estudos). Ao se executar o modelo, ele irá gerar o processo estocástico e iniciar a otimização do problema. Os arquivos deste processo estocástico gerado estarão no diretório _DadosEntrada/Otimizacao/AtributosOperacionaisSPT/ProcessoEstocasticoHidrologico_. 
 
-![processo_estocastico](https://user-images.githubusercontent.com/72265173/169829134-070a6910-b35f-4dbe-8a0a-b836e4a20e13.png)
-
-Devido à quantidade de informação associada aos cenários hidrológicos de estudos plurianuais, os arquivos a serem lidos pelo programa (exibidos na figura acima) fornecem apenas as informações fundamentais para a construção dos cenários hidrológicos. Entretanto, existem algumas maneiras do usuário informar ao programa que compute e exiba a informação completa dos cenários hidrológicos. Para isso no arquivo **DADOS_AttComumOperacional**:
+Devido à quantidade de informação associada aos cenários hidrológicos de estudos plurianuais, os arquivos a serem lidos pelo programa fornecem apenas as informações fundamentais para a construção dos cenários hidrológicos. Entretanto, existem algumas maneiras do usuário informar ao programa que compute e exiba a informação completa dos cenários hidrológicos. Para isso no arquivo **DADOS_AttComumOperacional**:
 * Ao gerar um novo processo estocástico:
-  * Definir/adicionar o atributo _imprimir_geracao_cenario_hidrologico_ como _1_. Desse modo, todas as informações (além das fundamentais) sobre a geração dos cenários do processo estocástico será exibida em DadosEntrada\Otimizacao\AtributosPremissasSPT\ProcessoEstocasticoHidrologico.
+  * Definir/adicionar o atributo _imprimir_geracao_cenario_hidrologico_ como _1_. Desse modo, todas as informações (além das fundamentais) sobre a geração dos cenários do processo estocástico será exibida em DadosEntrada/Otimizacao/AtributosPremissasSPT/ProcessoEstocasticoHidrologico.
 * Execução com processo estocástico já estabelecido:
-  * Definir/adicionar o atributo _imprimir_exportacao_pos_estudo_ como _1_. Nesse caso, todos os cenários hidrológicos **(cuidado, arquivos gigantes!)** serão impressos no diretório definido em _diretorio_importacao_pos_estudo_ no formato de arquivo de tendência hidrológica _HIDRELETRICA_AFLUENCIA_AttMatrizPremissa_PorCenarioPorPeriodo_.
+  * Definir/adicionar o atributo _imprimir_exportacao_pos_estudo_ como _1_. Nesse caso, todos os cenários hidrológicos **(cuidado, arquivos gigantes!)** serão impressos no diretório definido em _diretorio_importacao_pos_estudo_.
   * Definir/adicionar o atributo _imprimir_cenario_hidrologico_pre_otimizacao_ como _1_. Com isso o programa irá imprimir, iterativamente, os cenários visitados pelo algoritmo. 
 
 
