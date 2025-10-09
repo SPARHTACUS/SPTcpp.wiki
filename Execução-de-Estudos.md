@@ -177,11 +177,11 @@ O SPTcpp foi concebido de maneira a ser completamente "auditável" em relação 
 * A visualização direta dos valores dos atributos operacionais na formulação do problema (sem pré-processamento de informações após a leitura dos arquivos);
 * A impressão com resultados oriundos diretamente dos resolvedores do problema (sem pós-processamento de informações após a obtenção dos resultados dos resolvedores). Conforme ilustrado na figura anterior, perceba que o nome dos diretórios e arquivos das variáveis é idêntico ao nome utilizado na formulação do problema.
 
-**Exemplo Médio prazo**
-
 Em uma execução de validação de resultados:
 * Para imprimir a formulação geral dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_solver_ deve receber _sim_.
-* Para imprimir os resultados dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_resultado_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _forward_ e o atributo _imprimir_resultado_por_estagio_por_cenario_por_realizacao_ deve receber _sim_ para impressão dos resultados da etapa _backward_.
+* Para imprimir as variáveis de decisão dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_variavel_decisao_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _forward_ e o atributo _imprimir_variavel_decisao_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _backward_.
+* Para imprimir as restrições dos resolvedores de programação matemática durante a execução do programa, no arquivo **DADOS_AttComumOperacional.csv** o atributo _imprimir_restricao_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _forward_ e o atributo _imprimir_restricao_por_estagio_por_cenario_ deve receber _sim_ para impressão dos resultados da etapa _backward_.
+
 
 > Dependendo do número de cenários, aberturas e estágios do problema, a impressão da formulação e de todos os resultados dos resolvedores de programação matemática pode consumir um gigantesco espaço em disco.
 
