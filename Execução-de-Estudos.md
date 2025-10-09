@@ -189,4 +189,6 @@ Outros atributos também podem ser ativados para um maior detalhamento da resolu
 
 Para auxiliar na identificação das variáveis e restrições do modelo, o seguinte glossário pode ser consultado:
 
-[Glossario_SPTv2.5.docx](https://github.com/user-attachments/files/22804077/Glossario_SPTv2.5.docx)
+
+[Glossario_SPTv2.5.pdf](https://github.com/user-attachments/files/22804136/Glossario_SPTv2.5.pdf)
+
