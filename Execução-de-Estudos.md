@@ -146,7 +146,7 @@ A seguir é demonstrado como realizar o acoplamento estático entre as etapas de
 ***
 # Simulação de um Estudo
 
-Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida\Otimizacao\IdIteracao**X**\Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
+Após realizar a otimização de um estudo, as políticas operativas (cortes) obtidas estarão no diretório DadosSaida/Otimizacao/IdIteracao**X**/Backward (Onde **X** é a última iteração). Se a realização da variável aleatória (afluência) for por bacia, na última iteração o modelo irá fornecer políticas por bacia e também discretizadas por usina hidrelétrica. Desta forma, ao se realizar simulações com esta política operativa obtida, o usuário pode gerar afluências tanto por bacia quanto por UHE.
 
 Em posse do diretório de cortes o usuário pode realizar diversas simulações em diferentes cenários de afluência.  Neste exemplo, deseja-se simular as políticas operativas obtidas em 2000 cenários de afluência _out-of-sample_. Estes cenários serão sorteados de uma árvore com 2000 aberturas por estágio. Para isso, os seguintes passos devem ser seguidos:
 
@@ -160,13 +160,13 @@ Em posse do diretório de cortes o usuário pode realizar diversas simulações 
 **DADOS_AttVetorOperacional_PorIdEstagio** 
 * Alterar o atributo _numero_aberturas_ para 2000 em cada período.
 
-Ao se executar o modelo, uma nova árvore de cenários será criada e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório _DadosSaida\Simulacao\IdIteracao0\Forward\Resultados\geral_. Os diretórios presentes neste endereço são mostrados a seguir:
+Ao se executar o modelo, um novo processo estocástico será criado e a simulação será realizada em sequencia. Os arquivos resultantes da simulação estarão no diretório _DadosSaida/Simulacao/Resultados/geral_. Todas as variáveis de decisão são impressas, cada uma em seu respectivo diretório, conforme:
 
-![arquivos_simu](https://user-images.githubusercontent.com/72265173/169845034-53f3437a-50a6-4488-9dc4-e8c9b6a47a03.png)
+<img width="1842" height="1039" alt="saida" src="https://github.com/user-attachments/assets/00b568ce-2479-4e31-acd7-f000553d96f8" />
 
-Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **varPHDISP_4_primal**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período. No detalhe, o despacho da UHE de id 1 em 2 cenários gerados na simulação.
+Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente lidos e podem ser plotados com pouco esforço. A seguir é mostrado o arquivo **VarDecisaoPHDISP_IdEstagio_Periodo_IdPatamarCarga_IdHidreletrica**, ao qual mostra o despacho das hidrelétricas por patamar de carga e por período.
 
-![dado_saida_phdisp](https://user-images.githubusercontent.com/72265173/169846363-80e0442c-9c70-49b9-aaa7-08255802a337.png)
+<img width="1566" height="302" alt="phdisp" src="https://github.com/user-attachments/assets/ea83452d-6c8b-41ca-bf3d-506882fc756b" />
 
 
 ***
