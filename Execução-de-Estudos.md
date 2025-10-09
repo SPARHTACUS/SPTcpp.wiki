@@ -31,13 +31,17 @@ Em relação ao tipo de execução, o SPTcpp possibilita ao usuário escolher en
 * Otimização e simulação (otimizacao_e_simulacao)
 * Apenas simulação (simulacao)
 
+**Otimização** implica na execução do método de resolução a fim de se obter as políticas de operação, ou cortes da função de custo futuro, para o horizonte em decomposição. Ao final do processo, haverá um conjunto de cortes para cada estágio.
+
+**Simulação** é a operação ótima do sistema guiada por políticas de operação. A simulação é um processo mais rápido que a otimização e é onde se tende a extrair os resultados das decisões do modelo como: geração, preço, volumes, déficit.
+
 A escolha é feita se alterando o atributo _tipo_estudo_ do arquivo **DADOS_AttComumOperacional.csv**, devendo ser passado o dado indicado acima entre parênteses.
 
 > Na verdade, muitas parametrizações do estudo são feitas alterando-se atributos do arquivo **DADOS_AttComumOperacional.csv**.
 
 No caso de simulação o usuário deve informar o diretório dos cortes no atributo _diretorio_importacao_cortes_ de **DADOS_AttComumOperacional.csv**. O usuário também pode importar cortes na otimização do problema, muito útil em caso de retomada do programa após um desligamento não programado, por exemplo.
 
-Em uma execução em cadeia das etapas de planejamento, o usuário pode fazer o acoplamento entre elas apontando o diretório de cortes gerados pela etapa seguinte no atributo _diretorio_importacao_pos_estudo_ de **DADOS_AttComumOperacional.csv**. O modelo SPTcpp comporta o acoplamento estático (resolução uma por vez) e dinâmico (resolução simultânea) das etapas do planejamento eletroenergético.
+Em uma execução em cadeia das etapas de planejamento, o usuário pode fazer o acoplamento entre elas apontando o diretório de cortes gerados pela etapa seguinte no atributo _diretorio_importacao_pos_estudo_ de **DADOS_AttComumOperacional.csv**.
 
 
 ***
