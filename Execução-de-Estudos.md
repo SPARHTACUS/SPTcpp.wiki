@@ -68,7 +68,17 @@ Ao se executar o modelo SPTcpp, o andamento da execução é mostrado na tela.
 * Ao final da execução, o tempo total de otimização e de execução é mostrado e o modelo é encerrado.
 
 Abaixo é mostrado um exemplo de execução completa do modelo, com otimização e simulação.
-![janela_execucao](https://user-images.githubusercontent.com/72265173/168292822-3d3c466d-5962-4e52-82b6-8c0c7bca214f.png)
+
+<img width="1368" height="1381" alt="exec_1" src="https://github.com/user-attachments/assets/4b21508d-c0e3-4675-9b39-5e02d6ad0191" />
+Formulação do modelo e simulação inicial (iteração 0).
+
+
+<img width="951" height="1215" alt="exec_2" src="https://github.com/user-attachments/assets/e2bd5e03-96f7-4eeb-b17b-b57e27f8a893" />
+Iterações 1 e 2.
+
+
+<img width="948" height="793" alt="exec_3" src="https://github.com/user-attachments/assets/cfd2c308-72ec-446c-a8c9-5777470eb8db" />
+Iteração final com impressão de resultados.
 
 
 ***
