@@ -52,8 +52,9 @@ O usuário tem liberdade para alterar vários atributos relacionados à otimiza�
 * Número máximo de iterações, feita no atributo _numero_maximo_iteracoes_;
 * Diversas _flags_, como imprimir os problemas de otimização de cada iteração e estágio (_imprimir_solver_), imprimir os cortes de cada iteração (imprimir_corte_por_iteracao), remover cortes dominados (_remover_cortes_dominados_), entre outros.
  
-Para maximizar a performance computacional no caso da PDDE, o programa determina automaticamente os cenários a serem visitados nas etapas forward do algoritmo com base no número total de cenários (atributo _numero_cenarios_), número máximo de iterações (atributo _numero_maximo_iteracoes_) e número de processadores a serem utilizados na paralelização. Ex.: Para _numero_cenarios_ = 9000 cenários distintos a serem visitados pelo algoritmo, 45 iterações e 10 processadores, o programa visitará 200 dos 9000 cenários a cada etapa _forward_ (e _backward_). Caso se utilizem 6 processadores, o programa visitará 198 cenários nas etapas forwards das 44 iterações iniciais e 288 cenários na iteração final.
-> Caso o atributo _visitar_todos_cenarios_por_iteracao_ = sim, todos os 9000 cenários do exemplo acima seriam visitados a cada etapa _forward_.
+Para maximizar a performance computacional no caso da PDDE, o programa determina automaticamente os cenários a serem visitados nas etapas forward do algoritmo com base no número total de cenários (atributo _numero_cenarios_), número máximo de iterações (atributo _numero_maximo_iteracoes_). Ex.: Para _numero_cenarios_ = 9000 cenários a serem visitados pelo algoritmo ao longo do processo iterativo e _numero_maximo_iteracoes_ = 45 iterações, o programa visitará 200 dos 9000 cenários a cada etapa _forward_ (e _backward_) sendo: cenários 1 a 200 na iteração 1, 201 a 400 na iteração 2, ..., até 8801 a 9000 na iteração 45. Caso os 9000 cenários do processo estocástico sejam distintos (o que por padrão é verdade para a geração de cenários do SPARHTACUS), esse processamento de distintos cenários (logo distintas amostras) por iteração também é conhecido como "resampling". 
+
+> Caso o atributo _visitar_todos_cenarios_por_iteracao_ = sim, todos os 9000 cenários do exemplo acima seriam visitados a cada iteração.
 
 ***
 
