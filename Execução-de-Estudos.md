@@ -171,7 +171,7 @@ Cada diretório possui um arquivo do tipo '.csv'. Estes arquivos são facilmente
 
 ***
 
-# Impressão de Subproblemas de Programação Matemática
+# Impressão de Resultados e Subproblemas de Programação Matemática
 
 O SPTcpp foi concebido de maneira a ser completamente "auditável" em relação à formulação e resultados dos subproblemas de programação matemática. Inclusive, nesse contexto, pode-se dizer que há certo comprometimento de performance computacional do programa em detrimento à transparência dada ao processo de resolução. Isso porque os problemas de otimização são formulados de maneira extensa, com dois objetivos:
 * A visualização direta dos valores dos atributos operacionais na formulação do problema (sem pré-processamento de informações após a leitura dos arquivos);
@@ -186,3 +186,7 @@ Em uma execução de validação de resultados:
 > Dependendo do número de cenários, aberturas e estágios do problema, a impressão da formulação e de todos os resultados dos resolvedores de programação matemática pode consumir um gigantesco espaço em disco.
 
 Outros atributos também podem ser ativados para um maior detalhamento da resolução do problema, como: _imprimir_estado_por_iteracao_, _imprimir_corte_por_iteracao_ e _imprimir_selecao_corte_por_iteracao_ (no caso da utilização de seleção de cortes).
+
+Para auxiliar na identificação das variáveis e restrições do modelo, o seguinte glossário pode ser consultado:
+
+[Glossario_SPTv2.5.docx](https://github.com/user-attachments/files/22804077/Glossario_SPTv2.5.docx)
